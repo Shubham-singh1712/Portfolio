@@ -9,7 +9,62 @@
 (function () {
   "use strict";
 
+  const THEME_STORAGE_KEY = "pf_theme";
   const reduceMotionQuery = window.matchMedia("(prefers-reduced-motion: reduce)");
+
+  const readSavedTheme = () => {
+    try {
+      const saved = window.localStorage.getItem(THEME_STORAGE_KEY);
+      return saved === "light" ? "light" : "dark";
+    } catch {
+      return "dark";
+    }
+  };
+
+  let themeAnimTimer = 0;
+  const applyPortfolioTheme = (theme, options = {}) => {
+    const next = theme === "light" ? "light" : "dark";
+    const animate = Boolean(options.animate) && !reduceMotionQuery.matches;
+    if (animate) {
+      document.documentElement.classList.add("pf-theme-transitioning");
+      window.clearTimeout(themeAnimTimer);
+      themeAnimTimer = window.setTimeout(() => {
+        document.documentElement.classList.remove("pf-theme-transitioning");
+      }, 420);
+    }
+
+    if (next === "light") {
+      document.documentElement.setAttribute("data-theme", "light");
+    } else {
+      document.documentElement.removeAttribute("data-theme");
+    }
+
+    if (options.persist !== false) {
+      try {
+        window.localStorage.setItem(THEME_STORAGE_KEY, next);
+      } catch {
+        // Ignore storage restrictions
+      }
+    }
+
+    window.dispatchEvent(new CustomEvent("pf:themechange", { detail: { theme: next } }));
+    return next;
+  };
+
+  // Apply saved theme immediately on load and across cross-tab / BFCache changes
+  applyPortfolioTheme(readSavedTheme(), { persist: false, animate: false });
+
+  window.getPortfolioTheme = () =>
+    document.documentElement.getAttribute("data-theme") === "light" ? "light" : "dark";
+
+  window.setPortfolioTheme = (theme, options = {}) =>
+    applyPortfolioTheme(theme, { persist: true, animate: options.animate !== false });
+
+  window.addEventListener("storage", (e) => {
+    if (e.key === THEME_STORAGE_KEY) {
+      applyPortfolioTheme(e.newValue === "light" ? "light" : "dark", { persist: false, animate: false });
+    }
+  });
 
   // Visiting any internal route means the visitor is already inside the portfolio,
   // so navigating back to Home must not replay the initial splash curtain.
@@ -23,9 +78,10 @@
     // Ignore storage restrictions
   }
 
-  // Clear route-leaving class if restored from Back/Forward cache
+  // Clear route-leaving class & re-sync persisted theme if restored from Back/Forward cache
   window.addEventListener("pageshow", () => {
     document.body.classList.remove("pf-route-leaving");
+    applyPortfolioTheme(readSavedTheme(), { persist: false, animate: false });
   });
 
   function initNavigationControls() {

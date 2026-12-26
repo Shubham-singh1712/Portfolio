@@ -11,6 +11,9 @@
   <script>
     (function () {
       try {
+        if (window.localStorage.getItem("pf_theme") === "light") {
+          document.documentElement.setAttribute("data-theme", "light");
+        }
         if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
           document.documentElement.classList.add("hp-js-anim");
         }
@@ -201,6 +204,53 @@
           <!-- V5.1 SCROLL-DRIVEN CHARCOAL TRANSITION VEIL (OPACITY 0 AT REST) -->
           <div class="hv4-recede-veil" aria-hidden="true"></div>
 
+          <!-- PHYSICAL TWO-STRING HANGING THEME SWITCH (UPPER-RIGHT HERO) -->
+          <div class="hp-cords" id="hp-cords" role="group" aria-label="Theme pull cords">
+            <button type="button" class="hp-cord hp-cord-light" id="hp-cord-light" data-theme-target="light"
+              aria-label="Pull cord for light theme" aria-pressed="false" title="Pull for Light Theme">
+              <span class="hp-cord-mount" aria-hidden="true"></span>
+              <span class="hp-cord-rig" aria-hidden="true">
+                <svg class="hp-cord-rope" viewBox="0 0 18 96" width="18" height="96">
+                  <path d="M9 0 C8.2 26, 9.8 62, 9 94" stroke="url(#hpRopeLight)" stroke-width="2.4" fill="none" stroke-linecap="round" />
+                  <path d="M9 4 C8.2 26, 9.8 62, 9 92" stroke="rgba(255,255,255,0.42)" stroke-width="0.95" stroke-dasharray="2.5 3.5" fill="none" />
+                  <defs>
+                    <linearGradient id="hpRopeLight" x1="0" y1="0" x2="0" y2="1">
+                      <stop offset="0%" stop-color="#d4b475" />
+                      <stop offset="50%" stop-color="#f3e8d2" />
+                      <stop offset="100%" stop-color="#c89d47" />
+                    </linearGradient>
+                  </defs>
+                </svg>
+                <span class="hp-cord-fob hp-cord-fob-light">
+                  <span class="hp-cord-collar"></span>
+                  <span class="hp-cord-weight"></span>
+                </span>
+              </span>
+            </button>
+
+            <button type="button" class="hp-cord hp-cord-dark is-active" id="hp-cord-dark" data-theme-target="dark"
+              aria-label="Pull cord for dark theme" aria-pressed="true" title="Pull for Dark Theme">
+              <span class="hp-cord-mount" aria-hidden="true"></span>
+              <span class="hp-cord-rig" aria-hidden="true">
+                <svg class="hp-cord-rope" viewBox="0 0 18 120" width="18" height="120">
+                  <path d="M9 0 C9.9 32, 8.1 76, 9 118" stroke="url(#hpRopeDark)" stroke-width="2.4" fill="none" stroke-linecap="round" />
+                  <path d="M9 4 C9.9 32, 8.1 76, 9 116" stroke="rgba(251,191,36,0.32)" stroke-width="0.95" stroke-dasharray="2.5 3.5" fill="none" />
+                  <defs>
+                    <linearGradient id="hpRopeDark" x1="0" y1="0" x2="0" y2="1">
+                      <stop offset="0%" stop-color="#52525b" />
+                      <stop offset="55%" stop-color="#a1a1aa" />
+                      <stop offset="100%" stop-color="#3f3f46" />
+                    </linearGradient>
+                  </defs>
+                </svg>
+                <span class="hp-cord-fob hp-cord-fob-dark">
+                  <span class="hp-cord-collar"></span>
+                  <span class="hp-cord-weight"></span>
+                </span>
+              </span>
+            </button>
+          </div>
+
           <div class="hp-stage-grid">
 
             <!-- LEFT — PERSONAL IDENTITY -->
@@ -215,26 +265,60 @@
                 <span class="hp-name-last pf-em-gold">Singh</span>
               </h1>
 
-              <!-- Stationary Spiral-Bound Notepad with Individual 3D Turning Paper Pages -->
+              <!-- Stationary Spiral-Bound Notepad with 4 Pre-Mounted Role Sheets -->
               <div class="hp-notepad" id="hp-notepad" aria-label="Roles: Developer, AI Builder, Product Creator, Founder">
                 <span class="hp-notepad-shadow" aria-hidden="true"></span>
                 <div class="hp-notepad-backing" aria-hidden="true"></div>
+                <span class="hp-notepad-cast" id="hp-notepad-cast" aria-hidden="true"></span>
 
-                <!-- Stationary Underneath Sheet (Next Role Revealed as Top Page Lifts) -->
-                <div class="hp-notepad-sheet hp-notepad-base-page" aria-hidden="true">
-                  <span class="hp-notepad-holes" aria-hidden="true"></span>
-                  <span class="hp-notepad-accent" aria-hidden="true"></span>
-                  <span class="hp-notepad-cast" aria-hidden="true"></span>
-                  <span class="hp-notepad-text" id="hp-notepad-base">AI Builder</span>
-                </div>
-
-                <!-- Active Turning Paper Sheet Hinged at Top Spiral Binding -->
-                <div class="hp-notepad-turn-page" id="hp-notepad-turn-page">
+                <div class="hp-notepad-page is-current" data-role-idx="0">
                   <div class="hp-notepad-sheet hp-notepad-turn-front">
                     <span class="hp-notepad-holes" aria-hidden="true"></span>
                     <span class="hp-notepad-accent" aria-hidden="true"></span>
                     <span class="hp-notepad-fold-light" aria-hidden="true"></span>
-                    <span class="hp-notepad-text" id="hp-notepad-front">Developer</span>
+                    <span class="hp-notepad-text">Developer</span>
+                  </div>
+                  <div class="hp-notepad-sheet hp-notepad-turn-back" aria-hidden="true">
+                    <span class="hp-notepad-holes" aria-hidden="true"></span>
+                    <span class="hp-notepad-accent" aria-hidden="true"></span>
+                    <span class="hp-notepad-fold-back" aria-hidden="true"></span>
+                  </div>
+                </div>
+
+                <div class="hp-notepad-page is-next" data-role-idx="1" aria-hidden="true">
+                  <div class="hp-notepad-sheet hp-notepad-turn-front">
+                    <span class="hp-notepad-holes" aria-hidden="true"></span>
+                    <span class="hp-notepad-accent" aria-hidden="true"></span>
+                    <span class="hp-notepad-fold-light" aria-hidden="true"></span>
+                    <span class="hp-notepad-text">AI Builder</span>
+                  </div>
+                  <div class="hp-notepad-sheet hp-notepad-turn-back" aria-hidden="true">
+                    <span class="hp-notepad-holes" aria-hidden="true"></span>
+                    <span class="hp-notepad-accent" aria-hidden="true"></span>
+                    <span class="hp-notepad-fold-back" aria-hidden="true"></span>
+                  </div>
+                </div>
+
+                <div class="hp-notepad-page" data-role-idx="2" aria-hidden="true">
+                  <div class="hp-notepad-sheet hp-notepad-turn-front">
+                    <span class="hp-notepad-holes" aria-hidden="true"></span>
+                    <span class="hp-notepad-accent" aria-hidden="true"></span>
+                    <span class="hp-notepad-fold-light" aria-hidden="true"></span>
+                    <span class="hp-notepad-text">Product Creator</span>
+                  </div>
+                  <div class="hp-notepad-sheet hp-notepad-turn-back" aria-hidden="true">
+                    <span class="hp-notepad-holes" aria-hidden="true"></span>
+                    <span class="hp-notepad-accent" aria-hidden="true"></span>
+                    <span class="hp-notepad-fold-back" aria-hidden="true"></span>
+                  </div>
+                </div>
+
+                <div class="hp-notepad-page" data-role-idx="3" aria-hidden="true">
+                  <div class="hp-notepad-sheet hp-notepad-turn-front">
+                    <span class="hp-notepad-holes" aria-hidden="true"></span>
+                    <span class="hp-notepad-accent" aria-hidden="true"></span>
+                    <span class="hp-notepad-fold-light" aria-hidden="true"></span>
+                    <span class="hp-notepad-text">Founder</span>
                   </div>
                   <div class="hp-notepad-sheet hp-notepad-turn-back" aria-hidden="true">
                     <span class="hp-notepad-holes" aria-hidden="true"></span>
@@ -285,11 +369,19 @@
 
               <div class="hp-portrait-wrap" id="hp-portrait-wrap">
                 <img src="portrait-shubham.jpg" alt="Portrait of Shubham Singh"
-                  class="hp-portrait-img hp-portrait-img-mono"
-                  width="1280" height="720" fetchpriority="high" />
+                  class="hp-portrait-img hp-portrait-img-mono hp-portrait-dark"
+                  width="1672" height="941" fetchpriority="high" />
                 <img src="portrait-shubham.jpg" alt="" aria-hidden="true"
-                  class="hp-portrait-img hp-portrait-img-color"
-                  width="1280" height="720" fetchpriority="high" />
+                  class="hp-portrait-img hp-portrait-img-color hp-portrait-dark"
+                  width="1672" height="941" fetchpriority="high" />
+
+                <img src="portrait-shubham-light.jpg" alt="Portrait of Shubham Singh"
+                  class="hp-portrait-img hp-portrait-img-mono hp-portrait-light"
+                  width="1344" height="756" fetchpriority="high" />
+                <img src="portrait-shubham-light.jpg" alt="" aria-hidden="true"
+                  class="hp-portrait-img hp-portrait-img-color hp-portrait-light"
+                  width="1344" height="756" fetchpriority="high" />
+
                 <div class="hp-portrait-feather" aria-hidden="true"></div>
               </div>
             </div>
@@ -951,68 +1043,250 @@
           splashBodyObserver.observe(document.body, { attributes: true, attributeFilter: ["class"] });
         }
 
-        // Individual Paper Page-Turn Sequence Over Stationary Spiral Notepad
+        // Pre-Rendered 4-Sheet Fast Page-Turn Loop (540ms CSS 3D turn, zero text rewrites)
         const notepadEl = document.getElementById("hp-notepad");
-        const turnPage = document.getElementById("hp-notepad-turn-page");
-        const frontText = document.getElementById("hp-notepad-front");
-        const baseText = document.getElementById("hp-notepad-base");
-        if (notepadEl && turnPage && frontText && baseText) {
-          const roles = ["Developer", "AI Builder", "Product Creator", "Founder"];
-          if (reduceMotionQuery.matches) {
-            frontText.textContent = roles[0];
-            baseText.textContent = roles[1];
-          } else {
-            let roleIdx = 0;
+        const notepadPages = notepadEl ? [...notepadEl.querySelectorAll(".hp-notepad-page")] : [];
+        if (notepadEl && notepadPages.length > 1) {
+          if (!reduceMotionQuery.matches) {
+            let curIdx = 0;
             let holdTimer = 0;
-            let fallbackTimer = 0;
-            let turning = false;
+            let turnTimer = 0;
+            let isTurning = false;
 
-            frontText.textContent = roles[0];
-            baseText.textContent = roles[1];
+            const turnDurationMs = 540;
+            const holdDurationMs = 1650;
 
-            const turnDurationMs = 960;
-            const holdDurationMs = 2150;
-
-            const finishTurn = (nextIdx) => {
-              if (!turning) return;
-              turning = false;
-              window.clearTimeout(fallbackTimer);
-              roleIdx = nextIdx;
-              frontText.textContent = roles[roleIdx];
-              notepadEl.classList.remove("is-turning");
-
-              window.requestAnimationFrame(() => {
-                baseText.textContent = roles[(roleIdx + 1) % roles.length];
+            const syncLayerStates = (idx) => {
+              const nextIdx = (idx + 1) % notepadPages.length;
+              notepadPages.forEach((pg, i) => {
+                pg.classList.remove("is-turning", "is-current", "is-next");
+                if (i === idx) {
+                  pg.classList.add("is-current");
+                  pg.removeAttribute("aria-hidden");
+                } else {
+                  pg.setAttribute("aria-hidden", "true");
+                  if (i === nextIdx) pg.classList.add("is-next");
+                }
               });
-              scheduleNextTurn(holdDurationMs);
             };
 
-            const scheduleNextTurn = (delay) => {
-              holdTimer = window.setTimeout(() => {
-                if (turning) return;
-                const nextIdx = (roleIdx + 1) % roles.length;
-                baseText.textContent = roles[nextIdx];
-                turning = true;
-                notepadEl.classList.add("is-turning");
+            const finishTurn = (activePage, nextIdx) => {
+              if (!isTurning) return;
+              isTurning = false;
+              window.clearTimeout(turnTimer);
+              notepadEl.classList.remove("is-turning");
+              activePage.classList.remove("is-turning");
+              curIdx = nextIdx;
+              syncLayerStates(curIdx);
+              if (!document.hidden) scheduleTurn(holdDurationMs);
+            };
 
-                const onAnimEnd = (e) => {
-                  if (e.target !== turnPage) return;
-                  turnPage.removeEventListener("animationend", onAnimEnd);
-                  finishTurn(nextIdx);
+            const scheduleTurn = (delay) => {
+              window.clearTimeout(holdTimer);
+              holdTimer = window.setTimeout(() => {
+                if (document.hidden || isTurning) return;
+                const activePage = notepadPages[curIdx];
+                const nextIdx = (curIdx + 1) % notepadPages.length;
+                isTurning = true;
+                notepadEl.classList.add("is-turning");
+                activePage.classList.add("is-turning");
+
+                const onEnd = (e) => {
+                  if (e.target !== activePage) return;
+                  activePage.removeEventListener("animationend", onEnd);
+                  finishTurn(activePage, nextIdx);
                 };
-                turnPage.addEventListener("animationend", onAnimEnd);
-                fallbackTimer = window.setTimeout(() => {
-                  turnPage.removeEventListener("animationend", onAnimEnd);
-                  finishTurn(nextIdx);
-                }, turnDurationMs + 80);
+                activePage.addEventListener("animationend", onEnd);
+                turnTimer = window.setTimeout(() => {
+                  activePage.removeEventListener("animationend", onEnd);
+                  finishTurn(activePage, nextIdx);
+                }, turnDurationMs + 50);
               }, delay);
             };
 
-            scheduleNextTurn(1650);
+            syncLayerStates(0);
+            scheduleTurn(1350);
+
+            document.addEventListener("visibilitychange", () => {
+              if (document.hidden) {
+                window.clearTimeout(holdTimer);
+                window.clearTimeout(turnTimer);
+                notepadEl.classList.remove("is-turning");
+                isTurning = false;
+                syncLayerStates(curIdx);
+              } else {
+                scheduleTurn(1200);
+              }
+            });
+
             window.addEventListener("pagehide", () => {
               window.clearTimeout(holdTimer);
-              window.clearTimeout(fallbackTimer);
+              window.clearTimeout(turnTimer);
             }, { once: true });
+          }
+        }
+
+        // Physical Two-String Hanging Theme Switch (Elastic Damped Spring + Idle Sway)
+        const lightCordBtn = document.getElementById("hp-cord-light");
+        const darkCordBtn = document.getElementById("hp-cord-dark");
+        const cordButtons = [lightCordBtn, darkCordBtn].filter(Boolean);
+
+        const syncCordStates = (theme) => {
+          const isLight = theme === "light";
+          if (lightCordBtn) {
+            lightCordBtn.classList.toggle("is-active", isLight);
+            lightCordBtn.setAttribute("aria-pressed", String(isLight));
+          }
+          if (darkCordBtn) {
+            darkCordBtn.classList.toggle("is-active", !isLight);
+            darkCordBtn.setAttribute("aria-pressed", String(!isLight));
+          }
+        };
+
+        const initTheme = window.getPortfolioTheme ? window.getPortfolioTheme() :
+          (document.documentElement.getAttribute("data-theme") === "light" ? "light" : "dark");
+        syncCordStates(initTheme);
+        window.addEventListener("pf:themechange", (e) => syncCordStates(e.detail?.theme));
+
+        if (cordButtons.length) {
+          const cordStates = cordButtons.map((btn, idx) => ({
+            btn,
+            rig: btn.querySelector(".hp-cord-rig"),
+            theme: btn.getAttribute("data-theme-target"),
+            y: 0,
+            vy: 0,
+            angle: 0,
+            vAngle: 0,
+            dragging: false,
+            startX: 0,
+            startY: 0,
+            dragged: false,
+            triggeredThisDrag: false,
+            phase: idx * 2.1
+          }));
+
+          const triggerThemeSwitch = (theme) => {
+            if (window.setPortfolioTheme) {
+              window.setPortfolioTheme(theme, { animate: true });
+            } else {
+              if (theme === "light") document.documentElement.setAttribute("data-theme", "light");
+              else document.documentElement.removeAttribute("data-theme");
+              try { window.localStorage.setItem("pf_theme", theme); } catch {}
+              syncCordStates(theme);
+            }
+          };
+
+          let springRaf = 0;
+          const runSpringStep = (now) => {
+            let keepAlive = false;
+            cordStates.forEach((st, idx) => {
+              if (!st.rig) return;
+              if (!st.dragging) {
+                // Vertical harmonic spring recoil + lateral pendulum swing
+                const ay = -0.22 * st.y;
+                st.vy = (st.vy + ay) * 0.81;
+                st.y += st.vy;
+
+                const aa = -0.14 * st.angle;
+                st.vAngle = (st.vAngle + aa) * 0.88;
+                st.angle += st.vAngle;
+
+                if (Math.abs(st.y) > 0.08 || Math.abs(st.vy) > 0.08 || Math.abs(st.angle) > 0.08 || Math.abs(st.vAngle) > 0.08) {
+                  keepAlive = true;
+                } else {
+                  st.y = 0;
+                  st.vy = 0;
+                  st.angle = 0;
+                  st.vAngle = 0;
+                }
+              } else {
+                keepAlive = true;
+              }
+
+              // Subtle organic idle air breeze sway layered smoothly when resting
+              const idleSway = reduceMotionQuery.matches
+                ? 0
+                : Math.sin(now * 0.00125 + st.phase) * 0.9 + Math.cos(now * 0.00072 + idx) * 0.35;
+              const stretch = Math.max(1, 1 + st.y / 210);
+              const totalAngle = st.angle + idleSway;
+              st.rig.style.transform = `translate3d(0, ${st.y.toFixed(2)}px, 0) rotate(${totalAngle.toFixed(2)}deg) scaleY(${stretch.toFixed(3)})`;
+            });
+
+            if (!reduceMotionQuery.matches || keepAlive) {
+              springRaf = window.requestAnimationFrame(runSpringStep);
+            } else {
+              springRaf = 0;
+            }
+          };
+
+          const ensureSpringLoop = () => {
+            if (!springRaf) {
+              springRaf = window.requestAnimationFrame(runSpringStep);
+            }
+          };
+
+          cordStates.forEach((st, idx) => {
+            const triggerImpulse = (fromDragY) => {
+              if (!reduceMotionQuery.matches) {
+                st.y = Math.max(fromDragY || 0, 26);
+                st.vy = 2.6;
+                st.vAngle += idx === 0 ? -1.85 : 1.85;
+                ensureSpringLoop();
+              }
+              triggerThemeSwitch(st.theme);
+            };
+
+            st.btn.addEventListener("pointerdown", (e) => {
+              if (e.button !== 0 && e.pointerType === "mouse") return;
+              st.dragging = true;
+              st.dragged = false;
+              st.triggeredThisDrag = false;
+              st.startX = e.clientX;
+              st.startY = e.clientY;
+              try { st.btn.setPointerCapture(e.pointerId); } catch {}
+              st.btn.classList.add("is-pulled");
+              ensureSpringLoop();
+            });
+
+            st.btn.addEventListener("pointermove", (e) => {
+              if (!st.dragging) return;
+              const dy = Math.max(0, Math.min(42, e.clientY - st.startY));
+              const dx = Math.max(-10, Math.min(10, (e.clientX - st.startX) * 0.16));
+              if (dy > 4) st.dragged = true;
+              st.y = dy;
+              st.angle = -dx * 0.65;
+              if (dy >= 16 && !st.triggeredThisDrag) {
+                st.triggeredThisDrag = true;
+                triggerThemeSwitch(st.theme);
+              }
+            });
+
+            const releaseCord = () => {
+              if (!st.dragging) return;
+              st.dragging = false;
+              st.btn.classList.remove("is-pulled");
+              const dragDistance = st.y;
+              if (!st.triggeredThisDrag) {
+                triggerImpulse(dragDistance);
+              } else {
+                st.vy = -1.6;
+                st.vAngle += idx === 0 ? -1.4 : 1.4;
+              }
+            };
+
+            st.btn.addEventListener("pointerup", releaseCord);
+            st.btn.addEventListener("pointercancel", releaseCord);
+
+            st.btn.addEventListener("keydown", (e) => {
+              if (e.key === "Enter" || e.key === " ") {
+                e.preventDefault();
+                triggerImpulse(0);
+              }
+            });
+          });
+
+          if (!reduceMotionQuery.matches) {
+            ensureSpringLoop();
           }
         }
 

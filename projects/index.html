@@ -10,6 +10,9 @@
   <script>
     (function () {
       try {
+        if (window.localStorage.getItem("pf_theme") === "light") {
+          document.documentElement.setAttribute("data-theme", "light");
+        }
         if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
           document.documentElement.classList.add("wk-js-anim");
         }
