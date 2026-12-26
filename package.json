@@ -1,0 +1,10 @@
+{
+  "name": "shubham-singh-portfolio",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Shubham Singh — Personal Portfolio & Interactive Editorial Project Archive",
+  "scripts": {
+    "dev": "node -e \"const http=require('http'),fs=require('fs'),path=require('path');const port=process.env.PORT||3000;const mime={'.html':'text/html; charset=utf-8','.css':'text/css; charset=utf-8','.js':'application/javascript; charset=utf-8','.json':'application/json','.png':'image/png','.jpg':'image/jpeg','.jpeg':'image/jpeg','.svg':'image/svg+xml','.pdf':'application/pdf','.ico':'image/x-icon'};http.createServer((req,res)=>{let u=decodeURIComponent(req.url.split('?')[0]);let p=path.join(process.cwd(),u);if(fs.existsSync(p)&&fs.statSync(p).isDirectory())p=path.join(p,'index.html');if(!fs.existsSync(p)&&fs.existsSync(p+'.html'))p=p+'.html';fs.readFile(p,(err,data)=>{if(err){res.writeHead(404,{'Content-Type':'text/plain'});res.end('404 Not Found');return;}const ext=path.extname(p).toLowerCase();res.writeHead(200,{'Content-Type':mime[ext]||'application/octet-stream','Cache-Control':'no-cache'});res.end(data);});}).listen(port,()=>{console.log('Portfolio dev server running at http://localhost:'+port);console.log('Projects Archive: http://localhost:'+port+'/projects/index.html');});\""
+  }
+}
+

@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AutoSpend AI — Building a Local-First AI Expense Tracker | The Build Log</title>
+  <meta name="description" content="How AutoSpend AI pairs a Python backend and SQLite (autospend.db) with receipt OCR and an explicit AI Review queue." />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="AutoSpend AI — Building a Local-First AI Expense Tracker" />
+  <meta property="og:image" content="https://shubham1712portfolio.vercel.app/screenshots/autospend.png.png" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%2309090b'/><text x='50%25' y='65%25' text-anchor='middle' font-size='56' font-family='sans-serif' font-weight='bold' fill='%23f59e0b'>S</text></svg>" />
+  <link rel="stylesheet" href="../../styles.css" />
+  <link rel="stylesheet" href="../../design-system.css" />
+  <link rel="stylesheet" href="../build-log.css" />
+</head>
+<body class="bl-body">
+
+  <nav class="ds-nav" aria-label="Primary Navigation">
+    <div class="ds-container ds-nav-inner">
+      <a href="../../index.html#top" class="ds-nav-brand">S.Singh</a>
+      <div class="ds-nav-links">
+        <a href="../../index.html#top" class="ds-nav-link">Home</a>
+        <a href="../../projects/index.html" class="ds-nav-link">Work</a>
+        <a href="../../journey/index.html" class="ds-nav-link">Journey</a>
+        <a href="../../studio/index.html" class="ds-nav-link is-studio">Studio</a>
+        <div class="ds-more-wrap">
+          <button type="button" class="ds-more-btn" id="ds-more-toggle" aria-expanded="false" aria-controls="ds-more-menu" style="color: var(--ds-light);">More ▾</button>
+          <div class="ds-more-menu" id="ds-more-menu" role="menu">
+            <a href="../../certifications/index.html" class="ds-more-item" role="menuitem"><span>Certifications</span><span class="ds-more-tag">Proof</span></a>
+            <a href="../index.html" class="ds-more-item" role="menuitem"><span>The Build Log</span><span class="ds-more-tag">Active</span></a>
+            <a href="../../index.html#about" class="ds-more-item" role="menuitem"><span>About</span><span class="ds-more-tag">Bio</span></a>
+            <a href="../../index.html#contact" class="ds-more-item" role="menuitem"><span>Contact</span><span class="ds-more-tag">3 Paths</span></a>
+          </div>
+        </div>
+      </div>
+      <div class="ds-nav-actions">
+        <a href="../../Shubham_singh_Resume.pdf" target="_blank" rel="noopener" class="ds-nav-resume">Resume ↗</a>
+        <button type="button" class="ds-menu-toggle menu-toggle" aria-label="Toggle Mobile Menu" aria-expanded="false" aria-controls="ds-mobile-drawer">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <div class="ds-mobile-drawer mobile-menu-overlay" id="ds-mobile-drawer">
+    <div class="ds-mobile-list">
+      <a href="../../index.html#top"><span>Home</span><span class="ds-mobile-num">01</span></a>
+      <a href="../../projects/index.html"><span>Work</span><span class="ds-mobile-num">02</span></a>
+      <a href="../../journey/index.html"><span>Journey</span><span class="ds-mobile-num">03</span></a>
+      <a href="../../studio/index.html" style="color: var(--ds-amber-bright);"><span>ALTIORA Studio</span><span class="ds-mobile-num">04</span></a>
+      <a href="../../certifications/index.html"><span>Certifications</span><span class="ds-mobile-num">05</span></a>
+      <a href="../index.html"><span>The Build Log</span><span class="ds-mobile-num">06</span></a>
+      <a href="../../index.html#about"><span>About</span><span class="ds-mobile-num">07</span></a>
+      <a href="../../index.html#contact"><span>Contact</span><span class="ds-mobile-num">08</span></a></div><div style="padding-top:1.5rem;"><a href="../../Shubham_singh_Resume.pdf" target="_blank" rel="noopener" class="ds-btn ds-btn-primary-dark" style="width:100%;">Open Resume PDF ↗</a></div></div>
+
+  <header class="bl-article-header">
+    <div class="ds-container">
+      <div class="bl-article-wrap">
+        <a href="../index.html" style="font-family: var(--ds-font-mono); font-size: 0.74rem; color: var(--ds-amber-bright); display: inline-block; margin-bottom: 1.25rem;">
+          ← Back to The Build Log
+        </a>
+        <div class="ds-kicker ds-kicker-dark" style="margin-bottom: 0.5rem;">Entry 02 · Local-First &amp; Receipt OCR</div>
+        <h1 class="bl-title" style="color: var(--ds-light);">AutoSpend AI — Building a Local-First AI Expense Tracker</h1>
+        <p style="font-size: 0.96rem; color: var(--ds-light-muted);">
+          Why AutoSpend AI stores transactions locally in SQLite (autospend.db), puts an explicit AI Review gate between OCR and analytics, and won 1st Place at Skill Hunt.
+        </p>
+      </div>
+    </div>
+  </header>
+
+  <main class="bl-prose">
+    <div class="ds-container">
+      <article class="bl-article-wrap">
+        <h2>The friction problem in personal expense tracking</h2>
+        <p>
+          Most expense apps fail on day four because logging every small UPI transfer or crumpled receipt manually is tedious. On the other hand, blindly importing raw OCR strings corrupts your spending categories whenever a screenshot includes wallet balance numbers or phone UI clutter.
+        </p>
+
+        <figure class="bl-figure">
+          <img src="../../screenshots/autospend.png.png" alt="AutoSpend AI dashboard with Data Intake, AI Review, and category analytics" />
+          <figcaption class="bl-figcaption">AutoSpend AI workspace showing Data Intake, AI Review, Drive Sync modules, and live spend summary.</figcaption>
+        </figure>
+
+        <h2>Local-first Python + SQLite (<code>autospend.db</code>)</h2>
+        <p>
+          AutoSpend AI uses a Python backend backed by a local-first SQLite database (<code>autospend.db</code>) so transaction records remain fast, portable, and directly inspectable without mandatory cloud database lock-in.
+        </p>
+        <ul>
+          <li><span style="color: var(--ds-amber-bright);">→</span> <span><strong>Receipt &amp; Screenshot Parsing:</strong> Incoming receipts, payment screenshots, and short text inputs are processed through OCR and AI extraction to pull vendor, amount, date, and suggested category.</span></li>
+          <li><span style="color: var(--ds-amber-bright);">→</span> <span><strong>AI Review Workflow:</strong> Extracted entries can pass through an explicit <em>AI Review</em> step instead of silently overwriting ledger balances when text confidence is ambiguous.</span></li>
+          <li><span style="color: var(--ds-amber-bright);">→</span> <span><strong>Scope Distinction on Drive Sync:</strong> While Google Drive ingestion and sync are designed into the repository and represented in the sidebar, running live cloud folder sync requires configuring Google OAuth credentials on the backend.</span></li>
+        </ul>
+
+        <div class="bl-callout">
+          <strong>Outcome:</strong> AutoSpend AI earned <strong>1st Place at the Skill Hunt Tech Challenge</strong>—reinforcing that clear data hygiene and practical end-to-end UX outperform over-engineered cloud complexity.
+        </div>
+
+        <div style="display: flex; gap: 0.75rem; flex-wrap: wrap; margin-top: 2rem;">
+          <a href="../../projects/autospend-ai/index.html" class="ds-btn ds-btn-primary-dark">Open AutoSpend AI Case Study →</a>
+          <a href="../index.html" class="ds-btn ds-btn-ghost-dark">All Build Log Entries</a>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <footer class="ds-footer">
+    <div class="ds-container">
+      <div class="ds-footer-bottom" style="padding-top: 0;">
+        <span>THE BUILD LOG · SHUBHAM SINGH</span>
+        <a href="../index.html" style="color: var(--ds-amber-bright);">← Back to Log Index</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../../script.js"></script>
+  <script src="../../motion.js"></script>
+</body>
+</html>

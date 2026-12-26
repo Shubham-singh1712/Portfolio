@@ -108,6 +108,38 @@ function initSplashScreen() {
     const splashWrapper = document.getElementById("splash-wrapper");
     const desktopCta = document.getElementById("desktop-cta");
     const mobileCta = document.getElementById("mobile-cta");
+    const SPLASH_SESSION_KEY = "pf_splash_dismissed";
+
+    const readSplashDismissed = () => {
+        try {
+            return window.sessionStorage.getItem(SPLASH_SESSION_KEY) === "1";
+        } catch {
+            return false;
+        }
+    };
+
+    const markSplashDismissed = () => {
+        try {
+            window.sessionStorage.setItem(SPLASH_SESSION_KEY, "1");
+        } catch {
+            // Ignore storage restrictions
+        }
+    };
+
+    const hasInternalReferrer = () => {
+        if (!document.referrer) return false;
+        try {
+            return new URL(document.referrer).origin === window.location.origin;
+        } catch {
+            return false;
+        }
+    };
+
+    const shouldBypassSplash = () =>
+        document.documentElement.classList.contains("pf-skip-splash") ||
+        readSplashDismissed() ||
+        Boolean(window.location.hash) ||
+        hasInternalReferrer();
 
     if (!splashWrapper || (!desktopCta && !mobileCta)) {
         document.body.classList.remove("splash-active", "splash-locked");
@@ -127,11 +159,23 @@ function initSplashScreen() {
         });
     };
 
-    // If page is loaded with a hash (e.g. #about or #contact), immediately dismiss splash screen
-    if (window.location.hash) {
+    const skipImmediately = () => {
+        markSplashDismissed();
+        document.documentElement.classList.add("pf-skip-splash");
         splashWrapper.remove();
         releasePage();
         revealHero();
+    };
+
+    window.addEventListener("pageshow", () => {
+        if (shouldBypassSplash() && document.getElementById("splash-wrapper")) {
+            skipImmediately();
+        }
+    });
+
+    // Skip splash if returning internally, arriving via hash anchor, or already entered this session
+    if (shouldBypassSplash()) {
+        skipImmediately();
         return;
     }
 
@@ -145,6 +189,7 @@ function initSplashScreen() {
         }
 
         isClosing = true;
+        markSplashDismissed();
         splashWrapper.classList.add("fade-out");
         releasePage();
         revealHero();

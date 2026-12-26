@@ -3,46 +3,49 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Certifications | Shubham Singh</title>
+  <title>Certifications &amp; Achievements | Shubham Singh</title>
+  <meta name="description" content="Verified credentials, Google AI certifications, competition placements, and open-source contributions by Shubham Singh." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Certifications &amp; Achievements | Shubham Singh" />
+  <meta property="og:description" content="Separate archive of technical credentials and competition / open-source milestones." />
+  <meta property="og:image" content="https://shubham1712portfolio.vercel.app/splash-desktop.png" />
   <link rel="stylesheet" href="../styles.css" />
-
-  <!-- Primary Meta Tags -->
-  <meta name="title" content="Shubham Singh | Premium AI Engineer">
-  <meta name="description" content="Computer Science Engineering student at KIIT Bhubaneswar building AI-powered applications.">
-  
-  <!-- Open Graph / Facebook -->
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://shubham1712portfolio.vercel.app/">
-  <meta property="og:title" content="Shubham Singh | Premium AI Engineer">
-  <meta property="og:description" content="Computer Science Engineering student at KIIT Bhubaneswar building AI-powered applications.">
-  <meta property="og:image" content="https://shubham1712portfolio.vercel.app/avatar.jpg">
-
-  <!-- Twitter -->
-  <meta property="twitter:card" content="summary_large_image">
-  <meta property="twitter:url" content="https://shubham1712portfolio.vercel.app/">
-  <meta property="twitter:title" content="Shubham Singh | Premium AI Engineer">
-  <meta property="twitter:description" content="Computer Science Engineering student at KIIT Bhubaneswar building AI-powered applications.">
-  <meta property="twitter:image" content="https://shubham1712portfolio.vercel.app/avatar.jpg">
-
+  <link rel="stylesheet" href="../design-system.css" />
+  <link rel="stylesheet" href="certifications.css" />
 </head>
-<body>
+<body class="cr-body">
 
-  <!-- GLOBAL NAVIGATION -->
-  <nav class="nav-premium">
-    <div class="container">
-      <a href="../index.html" class="nav-logo">S.Singh</a>
-      <div class="nav-links">
-        <a href="../index.html#about">About</a>
-        <a href="../certifications/index.html">Certifications</a>
-        <a href="../projects/index.html">Projects</a>
-        <a href="../journey/index.html">Journey</a>
-        <a href="../blog/index.html">Blog</a>
-        <a href="../index.html#contact">Contact</a>
+  <!-- UNIFIED NAVIGATION -->
+  <nav class="ds-nav" aria-label="Primary Navigation">
+    <div class="ds-container ds-nav-inner">
+      <a href="../index.html#top" class="ds-nav-brand">S.Singh</a>
+
+      <div class="ds-nav-links">
+        <a href="../index.html#top" class="ds-nav-link">Home</a>
+        <a href="../projects/index.html" class="ds-nav-link">Work</a>
+        <a href="../journey/index.html" class="ds-nav-link">Journey</a>
+        <a href="../studio/index.html" class="ds-nav-link is-studio">Studio</a>
+
+        <div class="ds-more-wrap">
+          <button type="button" class="ds-more-btn" id="ds-more-toggle" aria-expanded="false" aria-controls="ds-more-menu" style="color: var(--ds-light);">
+            More
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+              <polyline points="6 9 12 15 18 9"></polyline>
+            </svg>
+          </button>
+          <div class="ds-more-menu" id="ds-more-menu" role="menu">
+            <a href="index.html" class="ds-more-item" role="menuitem"><span>Certifications</span><span class="ds-more-tag">Active</span></a>
+            <a href="../blog/index.html" class="ds-more-item" role="menuitem"><span>The Build Log</span><span class="ds-more-tag">Notes</span></a>
+            <a href="../index.html#about" class="ds-more-item" role="menuitem"><span>About</span><span class="ds-more-tag">Bio</span></a>
+            <a href="../index.html#contact" class="ds-more-item" role="menuitem"><span>Contact</span><span class="ds-more-tag">3 Paths</span></a>
+          </div>
+        </div>
       </div>
-      <div style="display: flex; align-items: center; gap: 1rem;">
-        <a href="../Shubham_singh_Resume.pdf" target="_blank" class="nav-resume-btn">Resume ↗</a>
-        <button class="menu-toggle" aria-label="Toggle Menu">
-          <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+
+      <div class="ds-nav-actions">
+        <a href="../Shubham_singh_Resume.pdf" target="_blank" rel="noopener" class="ds-nav-resume">Resume ↗</a>
+        <button type="button" class="ds-menu-toggle menu-toggle" aria-label="Toggle Mobile Menu" aria-expanded="false" aria-controls="ds-mobile-drawer">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <line x1="3" y1="12" x2="21" y2="12"></line>
             <line x1="3" y1="6" x2="21" y2="6"></line>
             <line x1="3" y1="18" x2="21" y2="18"></line>
@@ -52,110 +55,265 @@
     </div>
   </nav>
 
-  <!-- MOBILE MENU OVERLAY -->
-  <div class="mobile-menu-overlay">
-      <div class="mobile-nav-links">
-        <a href="../index.html#about">About</a>
-        <a href="../certifications/index.html">Certifications</a>
-        <a href="../projects/index.html">Projects</a>
-        <a href="../journey/index.html">Journey</a>
-        <a href="../blog/index.html">Blog</a>
-        <a href="../index.html#contact">Contact</a>
-        <a href="../Shubham_singh_Resume.pdf" target="_blank" style="color: var(--accent-primary);">Resume ↗</a>
-      </div>
+  <!-- MOBILE DRAWER -->
+  <div class="ds-mobile-drawer mobile-menu-overlay" id="ds-mobile-drawer">
+    <div class="ds-mobile-list">
+      <a href="../index.html#top"><span>Home</span><span class="ds-mobile-num">01</span></a>
+      <a href="../projects/index.html"><span>Work</span><span class="ds-mobile-num">02</span></a>
+      <a href="../journey/index.html"><span>Journey</span><span class="ds-mobile-num">03</span></a>
+      <a href="../studio/index.html" style="color: var(--ds-amber-bright);"><span>ALTIORA Studio</span><span class="ds-mobile-num">04</span></a>
+      <a href="index.html"><span>Certifications</span><span class="ds-mobile-num">05</span></a>
+      <a href="../blog/index.html"><span>The Build Log</span><span class="ds-mobile-num">06</span></a>
+      <a href="../index.html#about"><span>About</span><span class="ds-mobile-num">07</span></a>
+      <a href="../index.html#contact"><span>Contact</span><span class="ds-mobile-num">08</span></a>
+    </div>
+    <div style="padding-top: 1.5rem;">
+      <a href="../Shubham_singh_Resume.pdf" target="_blank" rel="noopener" class="ds-btn ds-btn-primary-dark" style="width: 100%;">Open Resume PDF ↗</a>
+    </div>
   </div>
 
-
-  <section class="section-premium" style="min-height: 30vh; display: flex; align-items: center; justify-content: center; text-align: center; padding-top: calc(var(--nav-height) + 2rem); padding-bottom: 2rem;">
-    <div class="container reveal-up">
-      <h1 class="reveal-up" style="font-family: var(--font-display); font-weight: 700; font-size: clamp(2.5rem, 5vw, 4rem); text-transform: none; letter-spacing: -0.01em; margin-bottom: 1rem; color: white;">Certifications</h1>
-      <p class="text-body" style="margin: 0 auto; max-width: 600px; font-size: 1.1rem; color: #a1a1aa;">
-        Official recognition of technical skills and continuous learning.
+  <!-- MASTHEAD -->
+  <header class="cr-masthead">
+    <div class="ds-container">
+      <div class="ds-kicker ds-kicker-dark">Proof &amp; Recognition · 2025 — 2026</div>
+      <h1 class="cr-title">Certifications &amp; <span class="pf-em-gold">Verified Achievements.</span></h1>
+      <p class="ds-lead" style="color: var(--ds-light-secondary); margin-bottom: 1.25rem;">
+        Structured credentials kept clearly distinct from hackathon placements, <span class="pf-nowrap">open-source</span> tracks, and commercial project milestones.
       </p>
-    </div>
-  </section>
-
-  <section class="section-premium" style="padding-top: 0;">
-    <div class="container">
-      
-      <div class="reveal-up" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1.5rem;">
-        
-        <!-- Google Prompting Essentials -->
-        <div class="glass-card" style="padding: 1.5rem; border-radius: 12px; background: rgba(18, 18, 20, 0.4); border: 1px solid var(--border-strong); display: flex; flex-direction: column; transition: transform 0.3s, background 0.3s;">
-          <div class="pill-group" style="margin-bottom: 1rem;"><span class="pill accent" style="font-size: 0.75rem; padding: 0.25rem 0.75rem; border-color: rgba(245, 158, 11, 0.3);">Google</span></div>
-          <h2 style="font-family: 'Inter', sans-serif; font-weight: 600; font-size: 1.15rem; color: white; margin-bottom: 0.5rem; line-height: 1.4;">Google Prompting Essentials Specialization</h2>
-          <p style="font-family: var(--font-mono); font-size: 0.8rem; color: var(--accent-primary); margin-bottom: 1rem;">Prompting Essentials</p>
-          <p style="font-family: 'Inter', sans-serif; font-size: 0.85rem; color: #a1a1aa; margin-bottom: 1.5rem; line-height: 1.5;">
-            Issued Jun 2026<br>Credential ID SUYLM67YKJ45
-          </p>
-          <div style="flex-grow: 1;"></div>
-          <a href="#" class="btn" style="background: transparent; color: white; border: 1px solid var(--border-strong); border-radius: 8px; padding: 0.5rem 1rem; text-align: center; font-size: 0.85rem;">Show credential ↗</a>
-        </div>
-
-        <!-- Google AI Essentials -->
-        <div class="glass-card" style="padding: 1.5rem; border-radius: 12px; background: rgba(18, 18, 20, 0.4); border: 1px solid var(--border-strong); display: flex; flex-direction: column; transition: transform 0.3s, background 0.3s;">
-          <div class="pill-group" style="margin-bottom: 1rem;"><span class="pill accent" style="font-size: 0.75rem; padding: 0.25rem 0.75rem; border-color: rgba(245, 158, 11, 0.3);">Google</span></div>
-          <h2 style="font-family: 'Inter', sans-serif; font-weight: 600; font-size: 1.15rem; color: white; margin-bottom: 0.5rem; line-height: 1.4;">Google AI Essentials Specialization</h2>
-          <p style="font-family: var(--font-mono); font-size: 0.8rem; color: var(--accent-primary); margin-bottom: 1rem;">Google AI Essentials</p>
-          <p style="font-family: 'Inter', sans-serif; font-size: 0.85rem; color: #a1a1aa; margin-bottom: 1.5rem; line-height: 1.5;">
-            Issued Jun 2026<br>Credential ID 9A6MGO79ZPUG
-          </p>
-          <div style="flex-grow: 1;"></div>
-          <a href="#" class="btn" style="background: transparent; color: white; border: 1px solid var(--border-strong); border-radius: 8px; padding: 0.5rem 1rem; text-align: center; font-size: 0.85rem;">Show credential ↗</a>
-        </div>
-
-        <!-- Google Cloud Security -->
-        <div class="glass-card" style="padding: 1.5rem; border-radius: 12px; background: rgba(18, 18, 20, 0.4); border: 1px solid var(--border-strong); display: flex; flex-direction: column; transition: transform 0.3s, background 0.3s;">
-          <div class="pill-group" style="margin-bottom: 1rem;"><span class="pill accent" style="font-size: 0.75rem; padding: 0.25rem 0.75rem; border-color: rgba(245, 158, 11, 0.3);">Google Cloud Security</span></div>
-          <h2 style="font-family: 'Inter', sans-serif; font-weight: 600; font-size: 1.15rem; color: white; margin-bottom: 0.5rem; line-height: 1.4;">Introduction to generative AI</h2>
-          <p style="font-family: 'Inter', sans-serif; font-size: 0.85rem; color: #a1a1aa; margin-bottom: 1rem; line-height: 1.5;">
-            Issued May 2026<br>Credential ID 23955810
-          </p>
-          <p style="font-family: 'Inter', sans-serif; font-size: 0.85rem; color: var(--text-muted); margin-bottom: 1.5rem; line-height: 1.5;">
-            Completed Google's course, gaining foundational knowledge of how generative models work, their applications, and responsible AI.
-          </p>
-          <div style="flex-grow: 1;"></div>
-          <a href="#" class="btn" style="background: transparent; color: white; border: 1px solid var(--border-strong); border-radius: 8px; padding: 0.5rem 1rem; text-align: center; font-size: 0.85rem;">Show credential ↗</a>
-        </div>
-
-        <!-- Google for Education -->
-        <div class="glass-card" style="padding: 1.5rem; border-radius: 12px; background: rgba(18, 18, 20, 0.4); border: 1px solid var(--border-strong); display: flex; flex-direction: column; transition: transform 0.3s, background 0.3s;">
-          <div class="pill-group" style="margin-bottom: 1rem;"><span class="pill accent" style="font-size: 0.75rem; padding: 0.25rem 0.75rem; border-color: rgba(245, 158, 11, 0.3);">Google</span></div>
-          <h2 style="font-family: 'Inter', sans-serif; font-weight: 600; font-size: 1.15rem; color: white; margin-bottom: 0.5rem; line-height: 1.4;">Google for Education Certifications</h2>
-          <p style="font-family: var(--font-mono); font-size: 0.8rem; color: var(--accent-primary); margin-bottom: 1rem;">Gemini certification for K-12</p>
-          <p style="font-family: 'Inter', sans-serif; font-size: 0.85rem; color: #a1a1aa; margin-bottom: 1rem; line-height: 1.5;">
-            Issued May 2026 · Expires May 2029<br>Credential ID 461298098
-          </p>
-          <p style="font-family: 'Inter', sans-serif; font-size: 0.85rem; color: var(--text-muted); margin-bottom: 1.5rem; line-height: 1.5;">
-            Hands-on experience in AI-powered tools, prompt engineering basics, and ethical AI usage. Skills: Prompt Writing, Digital Literacy.
-          </p>
-          <div style="flex-grow: 1;"></div>
-          <a href="#" class="btn" style="background: transparent; color: white; border: 1px solid var(--border-strong); border-radius: 8px; padding: 0.5rem 1rem; text-align: center; font-size: 0.85rem;">Show credential ↗</a>
-        </div>
-
+      <div style="display: flex; gap: 0.65rem; flex-wrap: wrap;">
+        <a href="#credentials" class="ds-btn ds-btn-primary-dark" style="padding: 0.55rem 1rem; font-size: 0.8rem;">01 · Credential Archive</a>
+        <a href="#achievements" class="ds-btn ds-btn-ghost-dark" style="padding: 0.55rem 1rem; font-size: 0.8rem;">02 · Verified Achievements</a>
       </div>
-
     </div>
-  </section>
+  </header>
 
-  <!-- GLOBAL FOOTER -->
-  <footer class="footer-premium" style="border-top: 1px solid var(--border-subtle); padding: 4rem 0; margin-top: 4rem;">
-    <div class="container">
-      <div class="bento-grid-2" style="gap: 2rem; margin-bottom: 2rem;">
-        <div>
-          <h3 style="font-family: var(--font-display); font-size: 1.5rem; font-weight: 600; color: white; margin-bottom: 0.5rem;">Shubham Singh</h3>
-          <p class="text-body" style="font-size: 0.95rem;">Building AI-powered products and intelligent systems.</p>
+  <main>
+
+    <!-- 1. CREDENTIAL ARCHIVE (MATTE OBSIDIAN BAND) -->
+    <section class="ds-band ds-surface-paper" id="credentials">
+      <div class="ds-container">
+        <div class="ds-section-header pf-reveal">
+          <div>
+            <h2 class="ds-section-title">Technical <span class="pf-em-gold">Certifications.</span></h2>
+          </div>
+          <p style="font-size: 0.88rem; color: var(--ds-light-muted); max-width: 44ch;">
+            Issued credential IDs recorded directly from portfolio and resume records. Verification URLs are flagged cleanly where not yet attached.
+          </p>
         </div>
-        <div style="display: flex; gap: 2rem;">
-          <a href="https://github.com/Shubham-singh1712" class="text-body" style="text-decoration: none; transition: color 0.3s;">GitHub</a>
-          <a href="https://www.linkedin.com/in/shubham-singh-579059216/" class="text-body" style="text-decoration: none; transition: color 0.3s;">LinkedIn</a>
-          <a href="mailto:shubham.sin06@gmail.com" class="text-body" style="text-decoration: none; transition: color 0.3s;">Email</a>
+
+        <div class="cr-grid">
+
+          <!-- Cert 1 -->
+          <article class="cr-card pf-reveal" style="--pf-delay: 0ms;">
+            <div>
+              <div style="display: flex; justify-content: space-between; align-items: center; gap: 0.5rem; margin-bottom: 0.75rem;">
+                <span class="cr-issuer-badge">Google</span>
+                <span style="font-family: var(--ds-font-mono); font-size: 0.72rem; color: var(--ds-light-muted);">Jun 2026</span>
+              </div>
+              <h3 style="margin-bottom: 0.5rem;">Google Prompting Essentials Specialization</h3>
+              <div class="cr-meta-list" style="margin-bottom: 0.85rem;">
+                <span><strong>Credential ID:</strong> SUYLM67YKJ45</span>
+                <span><strong>Focus:</strong> Prompt Engineering &amp; Structured AI Tasks</span>
+              </div>
+            </div>
+            <div class="cr-pending-note">
+              Direct verification URL pending attachment (ID: SUYLM67YKJ45).
+            </div>
+          </article>
+
+          <!-- Cert 2 -->
+          <article class="cr-card pf-reveal" style="--pf-delay: 50ms;">
+            <div>
+              <div style="display: flex; justify-content: space-between; align-items: center; gap: 0.5rem; margin-bottom: 0.75rem;">
+                <span class="cr-issuer-badge">Google</span>
+                <span style="font-family: var(--ds-font-mono); font-size: 0.72rem; color: var(--ds-light-muted);">Jun 2026</span>
+              </div>
+              <h3 style="margin-bottom: 0.5rem;">Google AI Essentials Specialization</h3>
+              <div class="cr-meta-list" style="margin-bottom: 0.85rem;">
+                <span><strong>Credential ID:</strong> 9A6MGO79ZPUG</span>
+                <span><strong>Focus:</strong> Applied Generative AI &amp; Productivity Workflows</span>
+              </div>
+            </div>
+            <div class="cr-pending-note">
+              Direct verification URL pending attachment (ID: 9A6MGO79ZPUG).
+            </div>
+          </article>
+
+          <!-- Cert 3 -->
+          <article class="cr-card pf-reveal" style="--pf-delay: 0ms;">
+            <div>
+              <div style="display: flex; justify-content: space-between; align-items: center; gap: 0.5rem; margin-bottom: 0.75rem;">
+                <span class="cr-issuer-badge">Google Cloud Security</span>
+                <span style="font-family: var(--ds-font-mono); font-size: 0.72rem; color: var(--ds-light-muted);">May 2026</span>
+              </div>
+              <h3 style="margin-bottom: 0.5rem;">Introduction to Generative AI</h3>
+              <div class="cr-meta-list" style="margin-bottom: 0.65rem;">
+                <span><strong>Credential ID:</strong> 23955810</span>
+                <span><strong>Focus:</strong> Generative Model Foundations &amp; Responsible AI</span>
+              </div>
+              <p style="font-size: 0.86rem; color: var(--ds-light-secondary); line-height: 1.5; margin-bottom: 0.85rem;">
+                Foundational coursework covering how generative models operate, practical applications, and responsible AI practices.
+              </p>
+            </div>
+            <div class="cr-pending-note">
+              Direct verification URL pending attachment (ID: 23955810).
+            </div>
+          </article>
+
+          <!-- Cert 4 -->
+          <article class="cr-card pf-reveal" style="--pf-delay: 50ms;">
+            <div>
+              <div style="display: flex; justify-content: space-between; align-items: center; gap: 0.5rem; margin-bottom: 0.75rem;">
+                <span class="cr-issuer-badge">Google for Education</span>
+                <span style="font-family: var(--ds-font-mono); font-size: 0.72rem; color: var(--ds-light-muted);">May 2026 – May 2029</span>
+              </div>
+              <h3 style="margin-bottom: 0.5rem;">Gemini Certification for K-12</h3>
+              <div class="cr-meta-list" style="margin-bottom: 0.65rem;">
+                <span><strong>Credential ID:</strong> 461298098</span>
+                <span><strong>Skills:</strong> Prompt Writing, Digital Literacy, Ethical AI</span>
+              </div>
+            </div>
+            <div class="cr-pending-note">
+              Direct verification URL pending attachment (ID: 461298098).
+            </div>
+          </article>
+
+          <!-- Cert 5 (Documented on Resume) -->
+          <article class="cr-card pf-reveal" style="grid-column: 1 / -1;">
+            <div style="display: flex; justify-content: space-between; align-items: flex-start; flex-wrap: wrap; gap: 1rem;">
+              <div>
+                <div style="display: flex; align-items: center; gap: 0.6rem; margin-bottom: 0.6rem;">
+                  <span class="cr-issuer-badge">Microsoft / Certiport</span>
+                  <span style="font-family: var(--ds-font-mono); font-size: 0.7rem; color: var(--ds-light-muted);">Listed on Resume</span>
+                </div>
+                <h3>HTML/CSS Programming</h3>
+                <p style="font-size: 0.88rem; color: var(--ds-light-secondary); margin-top: 0.35rem;">
+                  Frontend markup and styling credential recorded on <a href="../Shubham_singh_Resume.pdf" target="_blank" rel="noopener" style="color: var(--ds-amber-bright); font-weight: 600;">Resume PDF ↗</a>. Issue date and certificate ID pending verification.
+                </p>
+              </div>
+            </div>
+          </article>
+
         </div>
       </div>
-      <p class="text-body" style="font-size: 0.85rem; border-top: 1px solid var(--border-subtle); padding-top: 1.5rem;">&copy; 2026 Shubham Singh. All rights reserved.</p>
+    </section>
+
+    <!-- 2. VERIFIED ACHIEVEMENTS & MILESTONES (DARK CHARCOAL CONTRAST BAND) -->
+    <section class="ds-band ds-surface-charcoal ds-border-top-dark" id="achievements">
+      <div class="ds-container">
+        <div class="ds-section-header pf-reveal">
+          <div>
+            <h2 class="ds-section-title" style="color: var(--ds-light);">Competitions, Open Source <span class="pf-em-gold">&amp; Milestones.</span></h2>
+          </div>
+          <p style="font-size: 0.9rem; color: var(--ds-light-muted); max-width: 50ch; line-height: 1.6; text-wrap: pretty;">
+            Documented outcomes across competitions, national hackathon selection, <span class="pf-nowrap">open source</span>, and commercial execution.
+          </p>
+        </div>
+
+        <div class="cr-achievements-grid">
+
+          <article class="cr-ach-card">
+            <div>
+              <span class="cr-ach-tag">Competition Winner · AutoSpend AI</span>
+              <h3 style="margin: 0.45rem 0;">1st Place — Skill Hunt Tech Challenge</h3>
+              <p>Awarded First Place for building AutoSpend AI's local-first receipt OCR, transaction extraction, and spending review workflow.</p>
+            </div>
+            <a href="../projects/autospend-ai/index.html" style="font-family: var(--ds-font-mono); font-size: 0.76rem; color: var(--ds-amber-bright);">Inspect Case Study →</a>
+          </article>
+
+          <article class="cr-ach-card">
+            <div>
+              <span class="cr-ach-tag">National Hackathon · SIH 2026</span>
+              <h3 style="margin: 0.45rem 0;">Team Lead, Selected — Internal Round</h3>
+              <p>Selected as Team Lead in the Smart India Hackathon (SIH) 2026 Internal Round under the Blockchain &amp; Cybersecurity theme.</p>
+            </div>
+            <a href="../journey/index.html#stage-04" style="font-family: var(--ds-font-mono); font-size: 0.76rem; color: var(--ds-light-secondary);">Journey Timeline →</a>
+          </article>
+
+          <article class="cr-ach-card">
+            <div>
+              <span class="cr-ach-tag">Google for Developers × Hack2Skill</span>
+              <h3 style="margin: 0.45rem 0;">Top 400 Leaderboard — PromptWars Virtual</h3>
+              <p>Ranked on the Top 400 Leaderboard in Challenge 3 with StadiumOS AI and CarbonTwin AI.</p>
+            </div>
+            <a href="../projects/index.html#experiments" style="font-family: var(--ds-font-mono); font-size: 0.76rem; color: var(--ds-light-secondary);">Secondary Archive →</a>
+          </article>
+
+          <article class="cr-ach-card">
+            <div>
+              <span class="cr-ach-tag">Open Source · May 2026 – Present</span>
+              <h3 style="margin: 0.45rem 0;">Contributor — GirlScript Summer of Code (GSSoC)</h3>
+              <p>Selected Open Source Contributor in the AI/Agent track—collaborating on features, code reviews, and agent workflows.</p>
+            </div>
+            <a href="https://github.com/Shubham-singh1712" target="_blank" rel="noopener" style="font-family: var(--ds-font-mono); font-size: 0.76rem; color: var(--ds-light-secondary);">GitHub Profile ↗</a>
+          </article>
+
+          <article class="cr-ach-card">
+            <div>
+              <span class="cr-ach-tag">Campus Entrepreneurship · Jan 2026 – Present</span>
+              <h3 style="margin: 0.45rem 0;">Marketing Executive — FED KIIT</h3>
+              <p>Driving outreach, awareness, and startup event campaigns at KIIT's Federation of Entrepreneurship Development.</p>
+            </div>
+            <a href="../journey/index.html#stage-05" style="font-family: var(--ds-font-mono); font-size: 0.76rem; color: var(--ds-light-secondary);">Timeline Context →</a>
+          </article>
+
+          <article class="cr-ach-card">
+            <div>
+              <span class="cr-ach-tag">Commercial Delivery · ALTIORA</span>
+              <h3 style="margin: 0.45rem 0;">Client Delivery — DORA Global Research</h3>
+              <p>Completed end-to-end website design and frontend delivery for DORA Global Research (`doraglobal.in`) under ALTIORA Studio.</p>
+            </div>
+            <a href="../studio/index.html#dora-global-research" style="font-family: var(--ds-font-mono); font-size: 0.76rem; color: var(--ds-amber-bright);">View Client Work →</a>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- UNIFIED FOOTER -->
+  <footer class="ds-footer">
+    <div class="ds-container">
+      <div class="ds-footer-grid">
+        <div class="ds-footer-col">
+          <div class="ds-nav-brand" style="margin-bottom: 0.6rem;">Shubham Singh</div>
+          <p style="font-size: 0.88rem; color: var(--ds-light-muted); max-width: 34ch; line-height: 1.55;">CS undergraduate at KIIT Bhubaneswar building full-stack products, AI workflows, and digital experiences at ALTIORA.</p>
+        </div>
+        <div class="ds-footer-col">
+          <h4>Destinations</h4>
+          <ul>
+            <li><a href="../index.html#top">Home</a></li>
+            <li><a href="../projects/index.html">Work Archive</a></li>
+            <li><a href="../journey/index.html">Journey</a></li>
+            <li><a href="../studio/index.html">ALTIORA Studio</a></li>
+          </ul>
+        </div>
+        <div class="ds-footer-col">
+          <h4>Journal &amp; Proof</h4>
+          <ul>
+            <li><a href="index.html">Certifications</a></li>
+            <li><a href="../blog/index.html">The Build Log</a></li>
+            <li><a href="../Shubham_singh_Resume.pdf" target="_blank" rel="noopener">Resume PDF ↗</a></li>
+          </ul>
+        </div>
+        <div class="ds-footer-col">
+          <h4>Connect</h4>
+          <ul>
+            <li><a href="mailto:shubham1712.sin@gmail.com">shubham1712.sin@gmail.com</a></li>
+            <li><a href="https://github.com/Shubham-singh1712" target="_blank" rel="noopener">GitHub ↗</a></li>
+            <li><a href="https://www.linkedin.com/in/shubham-singh-579059216/" target="_blank" rel="noopener">LinkedIn ↗</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="ds-footer-bottom">
+        <span>EST. 2026 • STILL BUILDING • STILL LEARNING</span>
+        <span>&copy; 2026 Shubham Singh. All rights reserved.</span>
+      </div>
     </div>
   </footer>
 
   <script src="../script.js"></script>
+  <script src="../motion.js"></script>
 </body>
 </html>

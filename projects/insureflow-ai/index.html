@@ -3,46 +3,45 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>INSUREFLOW AI | Shubham Singh</title>
+  <title>InsureFlow AI — Case Study | Shubham Singh</title>
+  <meta name="description" content="InsureFlow AI Case Study — Next.js App Router, Supabase, Python OCR, and OpenRouter/LLM validation workflows for insurance claims processing." />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="InsureFlow AI — Case Study | Shubham Singh" />
+  <meta property="og:description" content="AI-assisted insurance claim intake, document OCR, and human-in-the-loop review workflows." />
+  <meta property="og:image" content="https://shubham1712portfolio.vercel.app/screenshots/insureflow.png.png" />
   <link rel="stylesheet" href="../../styles.css" />
-
-  <!-- Primary Meta Tags -->
-  <meta name="title" content="Shubham Singh | Premium AI Engineer">
-  <meta name="description" content="Computer Science Engineering student at KIIT Bhubaneswar building AI-powered applications.">
-  
-  <!-- Open Graph / Facebook -->
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://shubham1712portfolio.vercel.app/">
-  <meta property="og:title" content="Shubham Singh | Premium AI Engineer">
-  <meta property="og:description" content="Computer Science Engineering student at KIIT Bhubaneswar building AI-powered applications.">
-  <meta property="og:image" content="https://shubham1712portfolio.vercel.app/avatar.jpg">
-
-  <!-- Twitter -->
-  <meta property="twitter:card" content="summary_large_image">
-  <meta property="twitter:url" content="https://shubham1712portfolio.vercel.app/">
-  <meta property="twitter:title" content="Shubham Singh | Premium AI Engineer">
-  <meta property="twitter:description" content="Computer Science Engineering student at KIIT Bhubaneswar building AI-powered applications.">
-  <meta property="twitter:image" content="https://shubham1712portfolio.vercel.app/avatar.jpg">
-
+  <link rel="stylesheet" href="../../design-system.css" />
+  <link rel="stylesheet" href="../case-study.css" />
 </head>
-<body>
+<body class="cs-body cs-theme-insureflow">
 
-  <!-- GLOBAL NAVIGATION -->
-  <nav class="nav-premium">
-    <div class="container">
-      <a href="../../index.html" class="nav-logo">S.Singh</a>
-      <div class="nav-links">
-        <a href="../../index.html#about">About</a>
-        <a href="../../certifications/index.html">Certifications</a>
-        <a href="../../projects/index.html">Projects</a>
-        <a href="../../journey/index.html">Journey</a>
-        <a href="../../blog/index.html">Blog</a>
-        <a href="../../index.html#contact">Contact</a>
+  <nav class="ds-nav" aria-label="Primary Navigation">
+    <div class="ds-container ds-nav-inner">
+      <a href="../../index.html#top" class="ds-nav-brand">S.Singh</a>
+      <div class="ds-nav-links">
+        <a href="../../index.html#top" class="ds-nav-link">Home</a>
+        <a href="../index.html" class="ds-nav-link is-active">Work</a>
+        <a href="../../journey/index.html" class="ds-nav-link">Journey</a>
+        <a href="../../studio/index.html" class="ds-nav-link is-studio">Studio</a>
+        <div class="ds-more-wrap">
+          <button type="button" class="ds-more-btn" id="ds-more-toggle" aria-expanded="false" aria-controls="ds-more-menu">
+            More
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+              <polyline points="6 9 12 15 18 9"></polyline>
+            </svg>
+          </button>
+          <div class="ds-more-menu" id="ds-more-menu" role="menu">
+            <a href="../../certifications/index.html" class="ds-more-item" role="menuitem"><span>Certifications</span><span class="ds-more-tag">Proof</span></a>
+            <a href="../../blog/index.html" class="ds-more-item" role="menuitem"><span>The Build Log</span><span class="ds-more-tag">Notes</span></a>
+            <a href="../../index.html#about" class="ds-more-item" role="menuitem"><span>About</span><span class="ds-more-tag">Bio</span></a>
+            <a href="../../index.html#contact" class="ds-more-item" role="menuitem"><span>Contact</span><span class="ds-more-tag">3 Paths</span></a>
+          </div>
+        </div>
       </div>
-      <div style="display: flex; align-items: center; gap: 1rem;">
-        <a href="../../Shubham_singh_Resume.pdf" target="_blank" class="nav-resume-btn">Resume ↗</a>
-        <button class="menu-toggle" aria-label="Toggle Menu">
-          <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <div class="ds-nav-actions">
+        <a href="../../Shubham_singh_Resume.pdf" target="_blank" rel="noopener" class="ds-nav-resume">Resume ↗</a>
+        <button type="button" class="ds-menu-toggle menu-toggle" aria-label="Toggle Mobile Menu" aria-expanded="false" aria-controls="ds-mobile-drawer">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <line x1="3" y1="12" x2="21" y2="12"></line>
             <line x1="3" y1="6" x2="21" y2="6"></line>
             <line x1="3" y1="18" x2="21" y2="18"></line>
@@ -52,139 +51,69 @@
     </div>
   </nav>
 
-  <!-- MOBILE MENU OVERLAY -->
-  <div class="mobile-menu-overlay">
-      <div class="mobile-nav-links">
-        <a href="../../index.html#about">About</a>
-        <a href="../../certifications/index.html">Certifications</a>
-        <a href="../../projects/index.html">Projects</a>
-        <a href="../../journey/index.html">Journey</a>
-        <a href="../../blog/index.html">Blog</a>
-        <a href="../../index.html#contact">Contact</a>
-        <a href="../../Shubham_singh_Resume.pdf" target="_blank" style="color: var(--accent-primary);">Resume ↗</a>
-      </div>
+  <div class="ds-mobile-drawer mobile-menu-overlay" id="ds-mobile-drawer">
+    <div class="ds-mobile-list">
+      <a href="../../index.html#top"><span>Home</span><span class="ds-mobile-num">01</span></a>
+      <a href="../index.html"><span>Work</span><span class="ds-mobile-num">02</span></a>
+      <a href="../../journey/index.html"><span>Journey</span><span class="ds-mobile-num">03</span></a>
+      <a href="../../studio/index.html" style="color: var(--ds-amber-bright);"><span>ALTIORA Studio</span><span class="ds-mobile-num">04</span></a>
+      <a href="../../certifications/index.html"><span>Certifications</span><span class="ds-mobile-num">05</span></a>
+      <a href="../../blog/index.html"><span>The Build Log</span><span class="ds-mobile-num">06</span></a>
+      <a href="../../index.html#about"><span>About</span><span class="ds-mobile-num">07</span></a>
+      <a href="../../index.html#contact"><span>Contact</span><span class="ds-mobile-num">08</span></a>
+    </div>
+    <div style="padding-top: 1.5rem;">
+      <a href="../../Shubham_singh_Resume.pdf" target="_blank" rel="noopener" class="ds-btn ds-btn-primary-dark" style="width: 100%;">Open Resume PDF ↗</a>
+    </div>
   </div>
 
+  <main id="cs-dynamic-mount" data-project-id="insureflow-ai">
+    <noscript>Please enable JavaScript to view the InsureFlow AI case study.</noscript>
+  </main>
 
-  <!-- HERO SECTION -->
-  <section class="section-premium" style="padding-top: calc(var(--nav-height) + 4rem); padding-bottom: 2rem;">
-    <div class="container text-center reveal-up">
-      <a href="../index.html" style="display: inline-flex; justify-content: center; align-items: center; gap: 0.5rem; color: var(--text-muted); text-decoration: none; font-family: var(--font-mono); font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 2rem; transition: color 0.3s;" onmouseover="this.style.color='var(--accent-primary)'" onmouseout="this.style.color='var(--text-muted)'">
-        ← Back to Projects
-      </a>
-      <h1 class="heading-massive" style="font-size: clamp(2.5rem, 5vw, 4.5rem); margin-bottom: 1rem; text-transform: none;">INSUREFLOW AI</h1>
-      <h3 style="font-family: var(--font-display); font-size: 1.5rem; color: var(--accent-primary); margin-bottom: 1.5rem;">AI-Powered Claims Automation</h3>
-      <p class="text-body" style="font-size: 1.15rem; max-width: 800px; margin-bottom: 2rem; line-height: 1.8;">
-        An intelligent platform that automates claim validation and review workflows using advanced LLMs and context retrieval.
-      </p>
-      
-      <div class="btn-group" style="gap: 1.5rem;">
-        <a href="https://github.com/Shubham-singh1712/InsureFlow-AI" target="_blank" class="btn" style="background: var(--accent-primary); color: #000; border-radius: 8px; font-weight: 600; padding: 1rem 2rem; border: none;">View Source</a>
-        <a href="#" target="_blank" class="btn" style="background: transparent; color: white; border: 1px solid var(--border-strong); border-radius: 8px; padding: 1rem 2rem;">Live Demo</a>
-      </div>
-    </div>
-  </section>
-
-  <!-- CONTENT -->
-  <section class="section-premium" style="padding-top: 0;">
-    <div class="container">
-      <div style="display: grid; grid-template-columns: 2fr 1fr; gap: 2rem; align-items: start;">
-        
-        <!-- Main Column -->
-        <div style="display: flex; flex-direction: column; gap: 2rem;">
-          
-          <div class="glass-card reveal-up">
-            <h2 class="heading-section" style="font-size: 1.5rem; margin-bottom: 1rem; color: white;">Problem Statement</h2>
-            <p class="text-body" style="line-height: 1.8;">Insurance claim processing is slow, document-heavy, and error-prone. Human reviewers spend hours extracting data from complex PDF forms.</p>
-          </div>
-          
-          <div class="glass-card reveal-up">
-            <h2 class="heading-section" style="font-size: 1.5rem; margin-bottom: 1rem; color: white;">Solution</h2>
-            <p class="text-body" style="line-height: 1.8;">INSUREFLOW AI utilizes RAG (Retrieval-Augmented Generation) and LangChain to automatically parse claims, validate them against policy documents in a Vector DB, and provide instant insights to reviewers.</p>
-          </div>
-
-          <div class="glass-card reveal-up">
-            <h2 class="heading-section" style="font-size: 1.5rem; margin-bottom: 1rem; color: white;">Key Features</h2>
-            <ul style="list-style: none; padding: 0; display: flex; flex-direction: column; gap: 0.75rem;">
-        <li style="display: flex; align-items: start; gap: 0.75rem;">
-          <span style="color: var(--accent-primary);">✦</span>
-          <span class="text-body">Automated PDF Data Extraction</span>
-        </li>
-        <li style="display: flex; align-items: start; gap: 0.75rem;">
-          <span style="color: var(--accent-primary);">✦</span>
-          <span class="text-body">Policy Validation via RAG</span>
-        </li>
-        <li style="display: flex; align-items: start; gap: 0.75rem;">
-          <span style="color: var(--accent-primary);">✦</span>
-          <span class="text-body">Context-Aware Claim Processing</span>
-        </li>
-        <li style="display: flex; align-items: start; gap: 0.75rem;">
-          <span style="color: var(--accent-primary);">✦</span>
-          <span class="text-body">Reviewer Dashboard UI</span>
-        </li></ul>
-          </div>
-
-          <div class="glass-card reveal-up">
-            <h2 class="heading-section" style="font-size: 1.5rem; margin-bottom: 1.5rem; color: white;">Development Journey</h2>
-            <div style="padding-left: 1rem; border-left: 2px solid var(--border-strong); display: flex; flex-direction: column; gap: 1.5rem;">
-              
-        <div style="position: relative;">
-          <div style="position: absolute; left: calc(-1rem - 7px); top: 5px; width: 12px; height: 12px; border-radius: 50%; background: var(--accent-primary);"></div>
-          <p class="text-body" style="font-weight: 600; color: white; margin: 0;">Data Parsing Engine</p>
+  <footer class="ds-footer">
+    <div class="ds-container">
+      <div class="ds-footer-grid">
+        <div class="ds-footer-col">
+          <div class="ds-nav-brand" style="margin-bottom: 0.6rem;">Shubham Singh</div>
+          <p style="font-size: 0.88rem; color: var(--ds-light-muted); max-width: 34ch; line-height: 1.55;">CS undergraduate at KIIT Bhubaneswar building full-stack products, AI workflows, and digital experiences at ALTIORA.</p>
         </div>
-        <div style="position: relative;">
-          <div style="position: absolute; left: calc(-1rem - 7px); top: 5px; width: 12px; height: 12px; border-radius: 50%; background: var(--accent-primary);"></div>
-          <p class="text-body" style="font-weight: 600; color: white; margin: 0;">Vector DB Integration</p>
+        <div class="ds-footer-col">
+          <h4>Destinations</h4>
+          <ul>
+            <li><a href="../../index.html#top">Home</a></li>
+            <li><a href="../index.html">Work Archive</a></li>
+            <li><a href="../../journey/index.html">Journey</a></li>
+            <li><a href="../../studio/index.html">ALTIORA Studio</a></li>
+          </ul>
         </div>
-        <div style="position: relative;">
-          <div style="position: absolute; left: calc(-1rem - 7px); top: 5px; width: 12px; height: 12px; border-radius: 50%; background: var(--accent-primary);"></div>
-          <p class="text-body" style="font-weight: 600; color: white; margin: 0;">RAG Pipeline Setup</p>
+        <div class="ds-footer-col">
+          <h4>Journal &amp; Proof</h4>
+          <ul>
+            <li><a href="../../certifications/index.html">Certifications</a></li>
+            <li><a href="../../blog/index.html">The Build Log</a></li>
+            <li><a href="../../Shubham_singh_Resume.pdf" target="_blank" rel="noopener">Resume PDF ↗</a></li>
+          </ul>
         </div>
-        <div style="position: relative;">
-          <div style="position: absolute; left: calc(-1rem - 7px); top: 5px; width: 12px; height: 12px; border-radius: 50%; background: var(--accent-primary);"></div>
-          <p class="text-body" style="font-weight: 600; color: white; margin: 0;">UI Dashboard Development</p>
-        </div>
-        <div style="position: relative;">
-          <div style="position: absolute; left: calc(-1rem - 7px); top: 5px; width: 12px; height: 12px; border-radius: 50%; background: var(--accent-primary);"></div>
-          <p class="text-body" style="font-weight: 600; color: white; margin: 0;">Performance Optimization</p>
-        </div>
-            </div>
-          </div>
-
-        </div>
-
-        <!-- Sidebar -->
-        <div style="position: sticky; top: calc(var(--nav-height) + 2rem);">
-          <div class="glass-card reveal-up">
-            <h3 style="font-family: var(--font-mono); color: var(--accent-primary); letter-spacing: 0.1em; text-transform: uppercase; font-size: 0.85rem; margin-bottom: 1rem;">Tech Stack</h3>
-            <div class="pill-group" style="gap: 0.5rem; display: flex; flex-wrap: wrap;">
-              <span class="pill">Next.js</span><span class="pill">LangChain</span><span class="pill">Vector DB</span><span class="pill">Python</span><span class="pill">LLMs</span>
-            </div>
-          </div>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- GLOBAL FOOTER -->
-  <footer class="footer-premium" style="border-top: 1px solid var(--border-subtle); padding: 4rem 0; margin-top: 4rem;">
-    <div class="container">
-      <div class="bento-grid-2" style="gap: 2rem; margin-bottom: 2rem;">
-        <div>
-          <h3 style="font-family: var(--font-display); font-size: 1.5rem; font-weight: 600; color: white; margin-bottom: 0.5rem;">Shubham Singh</h3>
-          <p class="text-body" style="font-size: 0.95rem;">Building AI-powered products and intelligent systems.</p>
-        </div>
-        <div style="display: flex; gap: 2rem;">
-          <a href="https://github.com/Shubham-singh1712" class="text-body" style="text-decoration: none; transition: color 0.3s;">GitHub</a>
-          <a href="https://www.linkedin.com/in/shubham-singh-579059216/" class="text-body" style="text-decoration: none; transition: color 0.3s;">LinkedIn</a>
-          <a href="mailto:shubham.sin06@gmail.com" class="text-body" style="text-decoration: none; transition: color 0.3s;">Email</a>
+        <div class="ds-footer-col">
+          <h4>Connect</h4>
+          <ul>
+            <li><a href="mailto:shubham1712.sin@gmail.com">shubham1712.sin@gmail.com</a></li>
+            <li><a href="https://github.com/Shubham-singh1712" target="_blank" rel="noopener">GitHub ↗</a></li>
+            <li><a href="https://www.linkedin.com/in/shubham-singh-579059216/" target="_blank" rel="noopener">LinkedIn ↗</a></li>
+          </ul>
         </div>
       </div>
-      <p class="text-body" style="font-size: 0.85rem; border-top: 1px solid var(--border-subtle); padding-top: 1.5rem;">&copy; 2026 Shubham Singh. All rights reserved.</p>
+      <div class="ds-footer-bottom">
+        <span>EST. 2026 • STILL BUILDING • STILL LEARNING</span>
+        <span>&copy; 2026 Shubham Singh. All rights reserved.</span>
+      </div>
     </div>
   </footer>
 
   <script src="../../script.js"></script>
+  <script src="../../motion.js"></script>
+  <script src="../projects-data.js"></script>
+  <script src="../case-study-engine.js"></script>
 </body>
 </html>

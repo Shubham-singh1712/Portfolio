@@ -1,0 +1,563 @@
+/* ==========================================================================
+   PHASE 3 — FLAGSHIP CASE STUDY STYLESHEET
+   Distinct per-project visual identities paired with consistent editorial IA.
+   Mixed light, muted, and dark bands built on ../design-system.css.
+   ========================================================================== */
+
+.cs-body {
+  background-color: #09090b;
+  background-image: none;
+  color: var(--ds-light);
+}
+
+.cs-body::before {
+  display: none;
+}
+
+/* Per-Flagship Dark Theme Variables (distinct per-project personalities) */
+.cs-theme-insureflow {
+  --cs-hero-bg: #0c1414;
+  --cs-hero-ink: #fafaf9;
+  --cs-hero-muted: #cbd5e1;
+  --cs-accent: #34d399;
+  --cs-accent-soft: rgba(16, 185, 129, 0.14);
+  --cs-accent-border: rgba(52, 211, 153, 0.34);
+  --cs-arch-bg: #101c1b;
+}
+
+.cs-theme-autospend {
+  --cs-hero-bg: #15120c;
+  --cs-hero-ink: #fafaf9;
+  --cs-hero-muted: #d4d4d8;
+  --cs-accent: #fbbf24;
+  --cs-accent-soft: rgba(245, 158, 11, 0.14);
+  --cs-accent-border: rgba(251, 191, 36, 0.34);
+  --cs-arch-bg: #121216;
+}
+
+.cs-theme-roommart {
+  --cs-hero-bg: #0c1322;
+  --cs-hero-ink: #fafaf9;
+  --cs-hero-muted: #cbd5e1;
+  --cs-accent: #60a5fa;
+  --cs-accent-soft: rgba(96, 165, 250, 0.14);
+  --cs-accent-border: rgba(96, 165, 250, 0.34);
+  --cs-arch-bg: #0b111e;
+}
+
+.cs-theme-safar {
+  --cs-hero-bg: #071318;
+  --cs-hero-ink: #fafaf9;
+  --cs-hero-muted: #cbd5e1;
+  --cs-accent: #2dd4bf;
+  --cs-accent-soft: rgba(45, 212, 191, 0.14);
+  --cs-accent-border: rgba(45, 212, 191, 0.34);
+  --cs-arch-bg: #0b1e26;
+}
+
+/* ==========================================================================
+   1. CASE STUDY HERO
+   ========================================================================== */
+
+.cs-hero {
+  position: relative;
+  overflow: hidden;
+  padding-top: calc(var(--nav-height) + clamp(2.25rem, 4.5vw, 3.75rem));
+  padding-bottom: clamp(2.5rem, 5vw, 4rem);
+  background:
+    radial-gradient(ellipse 58% 64% at 76% 40%, var(--cs-accent-soft), transparent 70%),
+    linear-gradient(180deg, var(--cs-hero-bg) 0%, #09090d 100%);
+  color: var(--cs-hero-ink);
+}
+
+.cs-breadcrumb {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-family: var(--ds-font-mono);
+  font-size: 0.74rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--cs-accent);
+  margin-bottom: 1.35rem;
+}
+
+.cs-hero-grid {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: clamp(1.75rem, 3.5vw, 3.25rem);
+  align-items: center;
+}
+
+.cs-status-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-family: var(--ds-font-mono);
+  font-size: 0.68rem;
+  font-weight: 600;
+  padding: 0.28rem 0.75rem;
+  border-radius: 999px;
+  background: var(--cs-accent-soft);
+  border: 1px solid var(--cs-accent-border);
+  color: var(--cs-accent);
+  margin-bottom: 0.85rem;
+}
+
+.cs-theme-roommart .cs-status-pill {
+  color: #93c5fd;
+}
+
+.cs-title {
+  font-family: var(--ds-font-display);
+  font-weight: 700;
+  font-size: clamp(2.2rem, 4.4vw, 3.85rem);
+  line-height: 1.03;
+  letter-spacing: -0.03em;
+  margin-bottom: 0.55rem;
+}
+
+.cs-subtitle {
+  font-size: clamp(1.02rem, 1.35vw, 1.25rem);
+  font-weight: 500;
+  color: var(--cs-hero-muted);
+  margin-bottom: 1rem;
+  line-height: 1.45;
+}
+
+.cs-meta-strip {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.75rem;
+  margin: 1.25rem 0 1.5rem;
+  padding: 0.9rem 0;
+  border-top: 1px solid rgba(128, 128, 128, 0.22);
+  border-bottom: 1px solid rgba(128, 128, 128, 0.22);
+}
+
+.cs-meta-item span {
+  display: block;
+  font-family: var(--ds-font-mono);
+  font-size: 0.64rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--cs-hero-muted);
+  margin-bottom: 0.2rem;
+}
+
+.cs-meta-item strong {
+  font-size: 0.86rem;
+  font-weight: 600;
+}
+
+.cs-device-frame {
+  border-radius: var(--ds-radius-lg);
+  overflow: hidden;
+  border: 1px solid rgba(128, 128, 128, 0.24);
+  background: #09090b;
+  box-shadow: var(--ds-shadow-elevated);
+}
+
+.cs-device-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.5rem 0.9rem;
+  background: rgba(17, 17, 20, 0.92);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  font-family: var(--ds-font-mono);
+  font-size: 0.66rem;
+  color: #a1a1aa;
+}
+
+.cs-device-dots {
+  display: flex;
+  gap: 5px;
+}
+
+.cs-device-dots span {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.22);
+}
+
+.cs-device-frame img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* ==========================================================================
+   2. EDITORIAL BODY BANDS (DARK MATTE-BLACK, CHARCOAL & PROJECT ARCHITECTURE)
+   ========================================================================== */
+
+.cs-paper-band {
+  background:
+    radial-gradient(ellipse 56% 40% at 84% 16%, rgba(245, 158, 11, 0.04), transparent 72%),
+    linear-gradient(180deg, #09090d 0%, #0d0d12 100%);
+  color: var(--ds-light);
+  padding: clamp(2.75rem, 5vw, 4.5rem) 0;
+}
+
+.cs-muted-band {
+  background:
+    radial-gradient(ellipse 52% 45% at 18% 24%, var(--cs-accent-soft), transparent 74%),
+    linear-gradient(180deg, #09090d 0%, #0d0d13 55%, #0a0a0e 100%);
+  color: var(--ds-light);
+  padding: clamp(2.5rem, 4.5vw, 4rem) 0;
+}
+
+.cs-arch-band {
+  background:
+    radial-gradient(ellipse 62% 52% at 50% 0%, var(--cs-accent-soft), transparent 72%),
+    linear-gradient(180deg, var(--cs-arch-bg) 0%, #09090d 100%);
+  color: var(--ds-light);
+  padding: clamp(2.75rem, 5vw, 4.5rem) 0;
+}
+
+.cs-two-col {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: clamp(1.25rem, 3vw, 2.25rem);
+}
+
+.cs-card-light {
+  background: #141419;
+  border: 1px solid var(--ds-border-dark-strong);
+  border-radius: var(--ds-radius-md);
+  padding: clamp(1.25rem, 2.5vw, 1.75rem);
+  box-shadow: var(--ds-shadow-elevated);
+  color: var(--ds-light);
+}
+
+.cs-card-dark {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid var(--ds-border-dark-strong);
+  border-radius: var(--ds-radius-md);
+  padding: clamp(1.25rem, 2.5vw, 1.75rem);
+}
+
+.cs-block-label {
+  font-family: var(--ds-font-mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--cs-accent);
+  display: block;
+  margin-bottom: 0.45rem;
+}
+
+.cs-theme-roommart .cs-paper-band .cs-block-label,
+.cs-theme-roommart .cs-muted-band .cs-block-label {
+  color: #60a5fa;
+}
+
+.cs-theme-autospend .cs-paper-band .cs-block-label {
+  color: #fbbf24;
+}
+
+.cs-theme-insureflow .cs-paper-band .cs-block-label,
+.cs-theme-insureflow .cs-muted-band .cs-block-label {
+  color: #34d399;
+}
+
+.cs-theme-safar .cs-paper-band .cs-block-label,
+.cs-theme-safar .cs-muted-band .cs-block-label {
+  color: #2dd4bf;
+}
+
+.cs-block-heading {
+  font-family: var(--ds-font-display);
+  font-size: clamp(1.25rem, 2vw, 1.6rem);
+  font-weight: 700;
+  line-height: 1.15;
+  margin-bottom: 0.65rem;
+}
+
+.cs-copy {
+  font-size: 0.94rem;
+  line-height: 1.65;
+  opacity: 0.88;
+}
+
+.cs-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-top: 0.45rem;
+}
+
+.cs-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.55rem;
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+/* Product Workflow Strip */
+.cs-workflow-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.cs-workflow-step {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid var(--ds-border-dark);
+  border-radius: var(--ds-radius-md);
+  padding: 1.15rem;
+}
+
+.cs-workflow-num {
+  font-family: var(--ds-font-mono);
+  font-size: 0.68rem;
+  color: var(--cs-accent);
+  display: block;
+  margin-bottom: 0.35rem;
+}
+
+.cs-workflow-step h4 {
+  font-family: var(--ds-font-display);
+  font-size: 1.05rem;
+  color: #ffffff;
+  margin-bottom: 0.3rem;
+}
+
+.cs-workflow-step p {
+  font-size: 0.84rem;
+  color: var(--ds-light-muted);
+  line-height: 1.48;
+}
+
+/* Transparency / Truth Banner */
+.cs-truth-banner {
+  border-radius: var(--ds-radius-md);
+  padding: 1.1rem 1.35rem;
+  background: rgba(245, 158, 11, 0.09);
+  border: 1px solid rgba(245, 158, 11, 0.34);
+  color: #fde68a;
+  font-size: 0.88rem;
+  line-height: 1.55;
+  margin-top: 1.5rem;
+}
+
+/* Related Projects Switcher */
+.cs-related-band {
+  background: #0a0a0e;
+  color: var(--ds-light);
+  padding: 2.5rem 0 3.5rem;
+}
+
+.cs-related-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 0.35rem;
+  background: #141419;
+  border: 1px solid var(--ds-border-dark-strong);
+  border-radius: var(--ds-radius-md);
+  padding: 1.25rem;
+  transition: transform 0.2s var(--ds-ease), border-color 0.2s ease;
+}
+
+.cs-related-card:hover {
+  transform: translateY(-2px);
+  border-color: var(--cs-accent, var(--ds-amber-bright));
+}
+
+/* ==========================================================================
+   RESPONSIVE BREAKPOINTS (1440 -> 1024 -> 768 -> 430 -> 360)
+   ========================================================================== */
+
+@media (max-width: 1024px) {
+  .cs-hero-grid,
+  .cs-two-col {
+    grid-template-columns: 1fr;
+  }
+
+  .cs-workflow-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .cs-meta-strip,
+  .cs-workflow-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ==========================================================================
+   AUTOSPEND INTERACTIVE RECEIPT DEMO (PHASE 7)
+   ========================================================================== */
+
+.as-demo-shell {
+  margin-top: 2rem;
+  background: #141419;
+  border: 1px solid rgba(245, 158, 11, 0.32);
+  border-radius: var(--ds-radius-lg);
+  padding: clamp(1.25rem, 3vw, 2rem);
+  box-shadow: var(--ds-shadow-elevated);
+  color: var(--ds-light);
+}
+
+.as-demo-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 0.85rem;
+  margin-bottom: 1.15rem;
+}
+
+.as-demo-pill {
+  font-family: var(--ds-font-mono);
+  font-size: 0.68rem;
+  font-weight: 600;
+  padding: 0.28rem 0.7rem;
+  border-radius: 999px;
+  background: rgba(245, 158, 11, 0.14);
+  color: var(--ds-amber-bright);
+  border: 1px solid rgba(245, 158, 11, 0.32);
+}
+
+.as-demo-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin-bottom: 1.15rem;
+}
+
+.as-demo-tab {
+  background: #0d0d11;
+  border: 1px solid var(--ds-border-dark-strong);
+  color: var(--ds-light-secondary);
+  font-family: var(--ds-font-mono);
+  font-size: 0.74rem;
+  padding: 0.48rem 0.85rem;
+  border-radius: var(--ds-radius-sm);
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+.as-demo-tab:hover {
+  border-color: rgba(245, 158, 11, 0.55);
+  color: var(--ds-light);
+}
+
+.as-demo-tab.is-active {
+  background: var(--ds-amber-bright);
+  border-color: var(--ds-amber-bright);
+  color: #09090b;
+  font-weight: 600;
+}
+
+.as-demo-grid {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: 1.15rem;
+}
+
+.as-demo-pane {
+  background: #0d0d11;
+  border: 1px solid var(--ds-border-dark);
+  border-radius: var(--ds-radius-md);
+  padding: 1rem 1.15rem;
+}
+
+.as-demo-pane-label {
+  font-family: var(--ds-font-mono);
+  font-size: 0.65rem;
+  letter-spacing: 0.08em;
+  color: var(--ds-light-muted);
+  margin-bottom: 0.5rem;
+}
+
+.as-demo-raw,
+.as-demo-json {
+  font-family: var(--ds-font-mono);
+  font-size: 0.76rem;
+  line-height: 1.55;
+  white-space: pre-wrap;
+  word-break: break-word;
+  background: #070709;
+  color: #e4e4e7;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  padding: 0.85rem;
+  border-radius: var(--ds-radius-sm);
+}
+
+.as-demo-fields {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.6rem;
+  margin-bottom: 0.85rem;
+}
+
+.as-demo-field {
+  background: #16161d;
+  border: 1px solid var(--ds-border-dark);
+  border-radius: var(--ds-radius-sm);
+  padding: 0.55rem 0.7rem;
+}
+
+.as-demo-field span {
+  display: block;
+  font-family: var(--ds-font-mono);
+  font-size: 0.62rem;
+  text-transform: uppercase;
+  color: var(--ds-light-muted);
+}
+
+.as-demo-field strong {
+  font-size: 0.86rem;
+  color: var(--ds-light);
+}
+
+.as-demo-status {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  font-family: var(--ds-font-mono);
+  font-size: 0.74rem;
+  padding: 0.6rem 0.8rem;
+  border-radius: var(--ds-radius-sm);
+  margin-bottom: 0.85rem;
+}
+
+.as-demo-status.is-committed {
+  background: rgba(16, 185, 129, 0.14);
+  border: 1px solid rgba(52, 211, 153, 0.34);
+  color: #34d399;
+}
+
+.as-demo-status.is-review {
+  background: rgba(245, 158, 11, 0.14);
+  border: 1px solid rgba(251, 191, 36, 0.34);
+  color: #fbbf24;
+}
+
+.cs-hero-grid > *,
+.cs-two-col > *,
+.cs-workflow-grid > *,
+.as-demo-grid > *,
+.as-demo-pane {
+  min-width: 0;
+}
+
+@media (max-width: 900px) {
+  .as-demo-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 520px) {
+  .as-demo-fields {
+    grid-template-columns: 1fr;
+  }
+}

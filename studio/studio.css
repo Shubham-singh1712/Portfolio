@@ -1,0 +1,856 @@
+/* ==========================================================================
+   PHASE 4 — ALTIORA STUDIO DESTINATION (.st-*)
+   Matte black & warm gold editorial identity built strictly within
+   studio/studio.css without modifying shared stylesheets.
+   ========================================================================== */
+
+html,
+body.st-body {
+  overflow-x: clip;
+  background-color: #070709;
+  background-image: none;
+  color: var(--ds-light);
+}
+
+.st-body::before {
+  display: none;
+}
+
+.st-body {
+  --st-matte: #070709;
+  --st-charcoal: #0d0d11;
+  --st-panel: #121217;
+  --st-panel-elevated: #17171d;
+  --st-gold: #f59e0b;
+  --st-gold-bright: #fbbf24;
+  --st-gold-soft: rgba(245, 158, 11, 0.11);
+  --st-gold-border: rgba(245, 158, 11, 0.3);
+  --st-line: rgba(255, 255, 255, 0.09);
+  --st-line-strong: rgba(255, 255, 255, 0.18);
+}
+
+/* Shared Eyebrow, Typography & Motion */
+.st-eyebrow {
+  font-family: var(--ds-font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--st-gold-bright);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  margin-bottom: 0.85rem;
+}
+
+.st-gold-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--st-gold-bright);
+  flex-shrink: 0;
+}
+
+.st-btn-gold {
+  background: var(--st-gold);
+  color: #09090b;
+  border-color: var(--st-gold);
+}
+
+.st-btn-gold:hover {
+  background: var(--st-gold-bright);
+  border-color: var(--st-gold-bright);
+  color: #09090b;
+  transform: translateY(-2px);
+}
+
+.st-inline-link {
+  font-family: var(--ds-font-mono);
+  font-size: 0.76rem;
+  color: var(--st-gold-bright);
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.st-inline-link:hover {
+  text-decoration: underline;
+}
+
+.st-reveal {
+  opacity: 0;
+  transform: translate3d(0, 18px, 0);
+  transition:
+    opacity 0.55s var(--ds-ease) var(--st-delay, 0ms),
+    transform 0.55s var(--ds-ease) var(--st-delay, 0ms);
+}
+
+.st-reveal.is-revealed {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+}
+
+/* ==========================================================================
+   1. STUDIO HERO — MATTE BLACK & GOLD MONOLITH
+   ========================================================================== */
+
+.st-hero {
+  position: relative;
+  min-height: clamp(620px, 88svh, 860px);
+  padding-top: calc(var(--nav-height) + clamp(2.5rem, 5vw, 4.5rem));
+  padding-bottom: clamp(3rem, 5.5vw, 4.75rem);
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  isolation: isolate;
+  background: var(--st-matte);
+}
+
+.st-hero-atmosphere {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.st-hero-atmosphere img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 64% 48%;
+  opacity: 0.22;
+  filter: saturate(0.75) contrast(1.08);
+}
+
+.st-hero-scrim {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse 68% 58% at 78% 18%, rgba(245, 158, 11, 0.14), transparent 72%),
+    linear-gradient(180deg, rgba(7, 7, 9, 0.78) 0%, rgba(7, 7, 9, 0.58) 42%, #070709 100%),
+    linear-gradient(90deg, rgba(7, 7, 9, 0.94) 0%, rgba(7, 7, 9, 0.78) 46%, rgba(7, 7, 9, 0.56) 100%);
+}
+
+.st-hero-inner {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+}
+
+.st-hero-grid {
+  display: grid;
+  grid-template-columns: 1.18fr 0.82fr;
+  gap: clamp(2rem, 4.5vw, 4rem);
+  align-items: end;
+}
+
+.st-hero-grid > * {
+  min-width: 0;
+}
+
+.st-wordmark {
+  font-family: 'Syne', var(--ds-font-display), sans-serif;
+  font-weight: 800;
+  font-size: clamp(2.55rem, 6.2vw, 5.2rem);
+  line-height: 0.96;
+  letter-spacing: 0.06em;
+  color: #ffffff;
+  margin-bottom: 1rem;
+  position: relative;
+  display: inline-block;
+}
+
+.st-wordmark::after {
+  content: "";
+  display: block;
+  width: 44%;
+  height: 2px;
+  margin-top: 0.45rem;
+  background: linear-gradient(90deg, var(--st-gold-bright), transparent);
+}
+
+.st-hero-headline {
+  font-family: var(--ds-font-display);
+  font-weight: 700;
+  font-size: clamp(1.55rem, 2.85vw, 2.55rem);
+  line-height: 1.12;
+  letter-spacing: -0.025em;
+  color: var(--ds-light);
+  margin-bottom: 1rem;
+  max-width: 30ch;
+}
+
+.st-hero-headline span {
+  color: var(--st-gold-bright);
+}
+
+.st-hero-lead {
+  font-size: clamp(0.96rem, 1.15vw, 1.08rem);
+  line-height: 1.65;
+  color: var(--ds-light-secondary);
+  max-width: 64ch;
+  margin-bottom: 1.65rem;
+}
+
+.st-hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+}
+
+/* Studio Dossier Panel */
+.st-dossier {
+  background: rgba(14, 14, 19, 0.88);
+  border: 1px solid var(--st-gold-border);
+  border-radius: 14px;
+  padding: clamp(1.25rem, 2.5vw, 1.65rem);
+  backdrop-filter: blur(12px);
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+}
+
+.st-dossier-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.65rem;
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid var(--st-line);
+  font-family: var(--ds-font-mono);
+  font-size: 0.66rem;
+  letter-spacing: 0.12em;
+  color: var(--ds-light-muted);
+}
+
+.st-dossier-pill {
+  font-size: 0.62rem;
+  color: var(--st-gold-bright);
+  background: var(--st-gold-soft);
+  border: 1px solid var(--st-gold-border);
+  border-radius: 999px;
+  padding: 0.2rem 0.6rem;
+  white-space: nowrap;
+}
+
+.st-dossier-row {
+  display: flex;
+  flex-direction: column;
+  gap: 0.22rem;
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid var(--st-line);
+}
+
+.st-dossier-row:last-child {
+  padding-bottom: 0;
+  border-bottom: none;
+}
+
+.st-dossier-key {
+  font-family: var(--ds-font-mono);
+  font-size: 0.62rem;
+  letter-spacing: 0.12em;
+  color: var(--ds-light-muted);
+}
+
+.st-dossier-val {
+  font-size: 0.88rem;
+  line-height: 1.48;
+  color: var(--ds-light);
+}
+
+.st-dossier-val a {
+  color: var(--st-gold-bright);
+  font-weight: 600;
+}
+
+.st-dossier-val a:hover {
+  text-decoration: underline;
+}
+
+/* ==========================================================================
+   BANDS & SHARED HEADERS
+   ========================================================================== */
+
+.st-band {
+  position: relative;
+  overflow-x: clip;
+  padding: clamp(3.25rem, 6vw, 5.25rem) 0;
+}
+
+.st-surface-matte {
+  background:
+    radial-gradient(ellipse 62% 52% at 84% 22%, rgba(245, 158, 11, 0.055), transparent 72%),
+    linear-gradient(180deg, #09090d 0%, #0b0b0f 55%, #0a0a0e 100%);
+}
+
+.st-surface-charcoal {
+  background:
+    radial-gradient(ellipse 58% 48% at 16% 24%, rgba(245, 158, 11, 0.06), transparent 70%),
+    linear-gradient(180deg, #0a0a0e 0%, #0f0f15 55%, #09090d 100%);
+}
+
+.st-section-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  flex-wrap: wrap;
+  gap: 1.25rem 2rem;
+  margin-bottom: clamp(1.75rem, 3.5vw, 2.75rem);
+}
+
+.st-section-title {
+  font-family: var(--ds-font-display);
+  font-weight: 700;
+  font-size: clamp(1.75rem, 3.2vw, 2.7rem);
+  line-height: 1.07;
+  letter-spacing: -0.025em;
+  color: #ffffff;
+  max-width: 34ch;
+}
+
+.st-section-note {
+  font-size: 0.92rem;
+  line-height: 1.6;
+  color: var(--ds-light-muted);
+  max-width: 50ch;
+}
+
+/* ==========================================================================
+   2. THE ORIGIN
+   ========================================================================== */
+
+.st-origin-grid {
+  display: grid;
+  grid-template-columns: 1.08fr 0.92fr;
+  gap: clamp(1.75rem, 4vw, 3.5rem);
+  align-items: start;
+}
+
+.st-origin-grid > * {
+  min-width: 0;
+}
+
+.st-origin-story {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.st-origin-lead {
+  font-size: clamp(1rem, 1.2vw, 1.12rem);
+  line-height: 1.66;
+  color: var(--ds-light);
+}
+
+.st-origin-copy {
+  font-size: 0.95rem;
+  line-height: 1.66;
+  color: var(--ds-light-secondary);
+}
+
+.st-origin-copy strong {
+  color: var(--st-gold-bright);
+  font-weight: 600;
+}
+
+.st-origin-pillars {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.st-origin-card {
+  background: var(--st-panel);
+  border: 1px solid var(--st-line);
+  border-left: 2px solid var(--st-gold);
+  border-radius: 10px;
+  padding: 1.25rem 1.4rem;
+}
+
+.st-card-index {
+  display: block;
+  font-family: var(--ds-font-mono);
+  font-size: 0.64rem;
+  letter-spacing: 0.14em;
+  color: var(--st-gold-bright);
+  margin-bottom: 0.4rem;
+}
+
+.st-origin-card h3 {
+  font-family: var(--ds-font-display);
+  font-size: 1.18rem;
+  color: #ffffff;
+  margin-bottom: 0.35rem;
+}
+
+.st-origin-card p {
+  font-size: 0.88rem;
+  line-height: 1.56;
+  color: var(--ds-light-muted);
+}
+
+/* ==========================================================================
+   3. SERVICES GRID & DELIVERY CADENCE
+   ========================================================================== */
+
+.st-services-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.15rem;
+  margin-bottom: 1.75rem;
+}
+
+.st-service-card {
+  background: var(--st-panel);
+  border: 1px solid var(--st-line);
+  border-radius: 12px;
+  padding: 1.45rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+  transition: border-color 0.25s ease, transform 0.25s var(--ds-ease);
+}
+
+.st-service-card:hover {
+  border-color: var(--st-gold-border);
+  transform: translateY(-2px);
+}
+
+.st-service-num {
+  font-family: var(--ds-font-mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.12em;
+  color: var(--st-gold-bright);
+}
+
+.st-service-card h3 {
+  font-family: var(--ds-font-display);
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #ffffff;
+  line-height: 1.16;
+}
+
+.st-service-card p {
+  font-size: 0.88rem;
+  line-height: 1.56;
+  color: var(--ds-light-muted);
+}
+
+.st-process-bar {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1px;
+  background: var(--st-line);
+  border: 1px solid var(--st-line);
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.st-process-cell {
+  background: var(--st-panel);
+  padding: 1.1rem 1.2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+.st-process-cell span {
+  font-family: var(--ds-font-mono);
+  font-size: 0.64rem;
+  letter-spacing: 0.12em;
+  color: var(--st-gold-bright);
+}
+
+.st-process-cell strong {
+  font-family: var(--ds-font-display);
+  font-size: 1rem;
+  color: #ffffff;
+}
+
+.st-process-cell p {
+  font-size: 0.8rem;
+  line-height: 1.48;
+  color: var(--ds-light-muted);
+}
+
+/* ==========================================================================
+   4. CLIENT WORK — DORA GLOBAL RESEARCH
+   ========================================================================== */
+
+.st-dora-frame {
+  background: var(--st-panel);
+  border: 1px solid var(--st-line-strong);
+  border-radius: 16px;
+  overflow: hidden;
+}
+
+.st-dora-header {
+  padding: clamp(1.35rem, 3vw, 2.25rem);
+  border-bottom: 1px solid var(--st-line);
+  background: linear-gradient(125deg, rgba(245, 158, 11, 0.055) 0%, rgba(18, 18, 23, 0.96) 55%);
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  flex-wrap: wrap;
+  gap: 1.25rem 2rem;
+}
+
+.st-dora-badges {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.55rem 0.9rem;
+  margin-bottom: 0.65rem;
+}
+
+.st-dora-pill {
+  font-family: var(--ds-font-mono);
+  font-size: 0.64rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  padding: 0.26rem 0.7rem;
+  border-radius: 999px;
+  background: rgba(96, 165, 250, 0.14);
+  border: 1px solid rgba(96, 165, 250, 0.34);
+  color: #93c5fd;
+}
+
+.st-dora-owner-note {
+  font-family: var(--ds-font-mono);
+  font-size: 0.68rem;
+  color: var(--st-gold-bright);
+}
+
+.st-dora-title {
+  font-family: var(--ds-font-display);
+  font-size: clamp(1.6rem, 2.8vw, 2.3rem);
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 0.3rem;
+}
+
+.st-dora-domain {
+  font-family: var(--ds-font-mono);
+  font-size: 0.74rem;
+  color: var(--ds-light-muted);
+}
+
+.st-dora-domain a {
+  color: #93c5fd;
+}
+
+.st-dora-domain a:hover {
+  text-decoration: underline;
+}
+
+.st-dora-summary {
+  font-size: 0.92rem;
+  line-height: 1.58;
+  color: var(--ds-light-secondary);
+  max-width: 50ch;
+}
+
+.st-dora-gallery {
+  display: grid;
+  grid-template-columns: 1.12fr 0.88fr;
+  gap: 1.15rem;
+  padding: clamp(1.15rem, 2.5vw, 1.85rem);
+  border-bottom: 1px solid var(--st-line);
+}
+
+.st-dora-shot {
+  margin: 0;
+  border-radius: 10px;
+  border: 1px solid var(--st-line);
+  background: #09090c;
+  overflow: hidden;
+  min-width: 0;
+}
+
+.st-dora-img-wrap {
+  aspect-ratio: 16 / 8.6;
+  background: #f8fafc;
+  overflow: hidden;
+}
+
+.st-dora-img-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center top;
+  display: block;
+}
+
+.st-dora-cap {
+  padding: 0.65rem 0.9rem;
+  border-top: 1px solid var(--st-line);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  font-family: var(--ds-font-mono);
+  font-size: 0.64rem;
+  color: var(--ds-light-muted);
+}
+
+.st-dora-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.15rem;
+  padding: clamp(1.15rem, 2.5vw, 1.85rem);
+}
+
+.st-dora-cell {
+  background: var(--st-panel-elevated);
+  border: 1px solid var(--st-line);
+  border-radius: 10px;
+  padding: 1.25rem;
+  min-width: 0;
+}
+
+.st-dora-cell h4 {
+  font-family: var(--ds-font-mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.14em;
+  color: var(--st-gold-bright);
+  margin-bottom: 0.65rem;
+}
+
+.st-dora-cell ul {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.st-dora-cell li {
+  font-size: 0.87rem;
+  line-height: 1.56;
+  color: var(--ds-light-secondary);
+}
+
+.st-dora-cell strong {
+  color: #ffffff;
+}
+
+.st-dora-cell code {
+  font-family: var(--ds-font-mono);
+  font-size: 0.84em;
+  color: var(--st-gold-bright);
+}
+
+.st-dora-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-bottom: 0.75rem;
+}
+
+.st-dora-tags span {
+  font-family: var(--ds-font-mono);
+  font-size: 0.68rem;
+  padding: 0.25rem 0.6rem;
+  border-radius: 4px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  color: var(--ds-light);
+}
+
+.st-dora-truth {
+  font-family: var(--ds-font-mono);
+  font-size: 0.72rem;
+  line-height: 1.5;
+  color: var(--ds-light-muted);
+}
+
+/* ==========================================================================
+   5. THE VISION & PRINCIPLES
+   ========================================================================== */
+
+.st-vision-grid {
+  display: grid;
+  grid-template-columns: 1.02fr 0.98fr;
+  gap: clamp(1.75rem, 4vw, 3.25rem);
+  align-items: start;
+}
+
+.st-vision-grid > * {
+  min-width: 0;
+}
+
+.st-vision-distinction {
+  margin-top: 1.25rem;
+  border-radius: 10px;
+  border: 1px dashed var(--st-gold-border);
+  background: var(--st-gold-soft);
+  padding: 0.95rem 1.1rem;
+}
+
+.st-vision-distinction span {
+  display: block;
+  font-family: var(--ds-font-mono);
+  font-size: 0.64rem;
+  letter-spacing: 0.12em;
+  color: var(--st-gold-bright);
+  margin-bottom: 0.3rem;
+}
+
+.st-vision-distinction p {
+  font-size: 0.84rem;
+  line-height: 1.52;
+  color: var(--ds-light-secondary);
+}
+
+.st-vision-distinction code {
+  font-family: var(--ds-font-mono);
+  color: var(--st-gold-bright);
+}
+
+.st-principles-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.st-principle-card {
+  background: var(--st-panel);
+  border: 1px solid var(--st-line);
+  border-radius: 10px;
+  padding: 1.25rem;
+}
+
+.st-principle-card h3 {
+  font-family: var(--ds-font-display);
+  font-size: 1.08rem;
+  color: #ffffff;
+  margin: 0.35rem 0;
+}
+
+.st-principle-card p {
+  font-size: 0.84rem;
+  line-height: 1.52;
+  color: var(--ds-light-muted);
+}
+
+/* ==========================================================================
+   6. COLLABORATION CTA
+   ========================================================================== */
+
+.st-contact-band {
+  border-bottom: none;
+}
+
+.st-contact-card {
+  background:
+    radial-gradient(ellipse 65% 80% at 88% 22%, rgba(245, 158, 11, 0.11), transparent 72%),
+    var(--st-panel);
+  border: 1px solid var(--st-gold-border);
+  border-radius: 16px;
+  padding: clamp(1.6rem, 4vw, 2.75rem);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1.75rem;
+}
+
+.st-contact-copy {
+  max-width: 620px;
+  min-width: 0;
+}
+
+.st-contact-title {
+  font-family: var(--ds-font-display);
+  font-weight: 700;
+  font-size: clamp(1.5rem, 2.8vw, 2.25rem);
+  line-height: 1.12;
+  color: #ffffff;
+  margin-bottom: 0.65rem;
+}
+
+.st-contact-sub {
+  font-size: 0.94rem;
+  line-height: 1.58;
+  color: var(--ds-light-secondary);
+  margin-bottom: 1rem;
+}
+
+.st-contact-channels {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem 0.85rem;
+  font-family: var(--ds-font-mono);
+  font-size: 0.74rem;
+  color: var(--ds-light-muted);
+}
+
+.st-contact-channels a {
+  color: var(--st-gold-bright);
+}
+
+.st-contact-channels a:hover {
+  text-decoration: underline;
+}
+
+.st-contact-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+/* Focus Accessibility */
+.st-body a:focus-visible,
+.st-body button:focus-visible {
+  outline: 2px solid var(--st-gold-bright);
+  outline-offset: 2px;
+}
+
+/* ==========================================================================
+   RESPONSIVE RULES (1080 -> 768 -> 600 -> 390 -> 360)
+   ========================================================================== */
+
+@media (max-width: 1080px) {
+  .st-hero-grid,
+  .st-origin-grid,
+  .st-dora-gallery,
+  .st-vision-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .st-services-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .st-process-bar {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 720px) {
+  .st-services-grid,
+  .st-process-bar,
+  .st-dora-grid,
+  .st-principles-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .st-hero-actions .ds-btn,
+  .st-contact-actions .ds-btn {
+    width: 100%;
+  }
+}
+
+/* Reduced Motion */
+@media (prefers-reduced-motion: reduce) {
+  .st-reveal {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+
+  .st-service-card,
+  .st-btn-gold {
+    transition: none !important;
+  }
+}

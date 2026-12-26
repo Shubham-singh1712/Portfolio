@@ -3,48 +3,49 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Journey | Shubham Singh</title>
+  <title>The Journey — Evidence Timeline | Shubham Singh</title>
+  <meta name="description" content="Shubham Singh's engineering journey from C and Python fundamentals to AI systems, competition wins, client deliveries, and founding ALTIORA." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="The Journey | Shubham Singh" />
+  <meta property="og:description" content="Six stages of progression backed by shipped products, competitions, open source, and client work." />
+  <meta property="og:image" content="https://shubham1712portfolio.vercel.app/splash-desktop.png" />
   <link rel="stylesheet" href="../styles.css" />
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
-
-  <!-- Primary Meta Tags -->
-  <meta name="title" content="Shubham Singh | Premium AI Engineer">
-  <meta name="description" content="Computer Science Engineering student at KIIT Bhubaneswar building AI-powered applications.">
-  
-  <!-- Open Graph / Facebook -->
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://shubham1712portfolio.vercel.app/">
-  <meta property="og:title" content="Shubham Singh | Premium AI Engineer">
-  <meta property="og:description" content="Computer Science Engineering student at KIIT Bhubaneswar building AI-powered applications.">
-  <meta property="og:image" content="https://shubham1712portfolio.vercel.app/avatar.jpg">
-
-  <!-- Twitter -->
-  <meta property="twitter:card" content="summary_large_image">
-  <meta property="twitter:url" content="https://shubham1712portfolio.vercel.app/">
-  <meta property="twitter:title" content="Shubham Singh | Premium AI Engineer">
-  <meta property="twitter:description" content="Computer Science Engineering student at KIIT Bhubaneswar building AI-powered applications.">
-  <meta property="twitter:image" content="https://shubham1712portfolio.vercel.app/avatar.jpg">
-
+  <link rel="stylesheet" href="../design-system.css" />
+  <link rel="stylesheet" href="journey.css" />
 </head>
-<body>
+<body class="jn-body">
 
-  <!-- GLOBAL NAVIGATION -->
-  <nav class="nav-premium">
-    <div class="container">
-      <a href="../index.html" class="nav-logo">S.Singh</a>
-      <div class="nav-links">
-        <a href="../index.html#about">About</a>
-        <a href="../certifications/index.html">Certifications</a>
-        <a href="../projects/index.html">Projects</a>
-        <a href="../journey/index.html">Journey</a>
-        <a href="../blog/index.html">Blog</a>
-        <a href="../building-altiora/index.html" style="color: var(--accent-primary);">Altiora</a>
-        <a href="../index.html#contact">Contact</a>
+  <!-- UNIFIED NAVIGATION -->
+  <nav class="ds-nav" aria-label="Primary Navigation">
+    <div class="ds-container ds-nav-inner">
+      <a href="../index.html#top" class="ds-nav-brand">S.Singh</a>
+
+      <div class="ds-nav-links">
+        <a href="../index.html#top" class="ds-nav-link">Home</a>
+        <a href="../projects/index.html" class="ds-nav-link">Work</a>
+        <a href="index.html" class="ds-nav-link is-active">Journey</a>
+        <a href="../studio/index.html" class="ds-nav-link is-studio">Studio</a>
+
+        <div class="ds-more-wrap">
+          <button type="button" class="ds-more-btn" id="ds-more-toggle" aria-expanded="false" aria-controls="ds-more-menu">
+            More
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+              <polyline points="6 9 12 15 18 9"></polyline>
+            </svg>
+          </button>
+          <div class="ds-more-menu" id="ds-more-menu" role="menu">
+            <a href="../certifications/index.html" class="ds-more-item" role="menuitem"><span>Certifications</span><span class="ds-more-tag">Proof</span></a>
+            <a href="../blog/index.html" class="ds-more-item" role="menuitem"><span>The Build Log</span><span class="ds-more-tag">Notes</span></a>
+            <a href="../index.html#about" class="ds-more-item" role="menuitem"><span>About</span><span class="ds-more-tag">Bio</span></a>
+            <a href="../index.html#contact" class="ds-more-item" role="menuitem"><span>Contact</span><span class="ds-more-tag">3 Paths</span></a>
+          </div>
+        </div>
       </div>
-      <div style="display: flex; align-items: center; gap: 1rem;">
-        <a href="../Shubham_singh_Resume.pdf" target="_blank" class="nav-resume-btn">Resume ↗</a>
-        <button class="menu-toggle" aria-label="Toggle Menu">
-          <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+
+      <div class="ds-nav-actions">
+        <a href="../Shubham_singh_Resume.pdf" target="_blank" rel="noopener" class="ds-nav-resume">Resume ↗</a>
+        <button type="button" class="ds-menu-toggle menu-toggle" aria-label="Toggle Mobile Menu" aria-expanded="false" aria-controls="ds-mobile-drawer">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <line x1="3" y1="12" x2="21" y2="12"></line>
             <line x1="3" y1="6" x2="21" y2="6"></line>
             <line x1="3" y1="18" x2="21" y2="18"></line>
@@ -54,118 +55,568 @@
     </div>
   </nav>
 
-  <!-- MOBILE MENU OVERLAY -->
-  <div class="mobile-menu-overlay">
-      <div class="mobile-nav-links">
-        <a href="../index.html#about">About</a>
-        <a href="../certifications/index.html">Certifications</a>
-        <a href="../projects/index.html">Projects</a>
-        <a href="../journey/index.html">Journey</a>
-        <a href="../blog/index.html">Blog</a>
-        <a href="../index.html#contact">Contact</a>
-        <a href="../Shubham_singh_Resume.pdf" target="_blank" style="color: var(--accent-primary);">Resume ↗</a>
-      </div>
+  <!-- MOBILE DRAWER -->
+  <div class="ds-mobile-drawer mobile-menu-overlay" id="ds-mobile-drawer">
+    <div class="ds-mobile-list">
+      <a href="../index.html#top"><span>Home</span><span class="ds-mobile-num">01</span></a>
+      <a href="../projects/index.html"><span>Work</span><span class="ds-mobile-num">02</span></a>
+      <a href="index.html"><span>Journey</span><span class="ds-mobile-num">03</span></a>
+      <a href="../studio/index.html" style="color: var(--ds-amber-bright);"><span>ALTIORA Studio</span><span class="ds-mobile-num">04</span></a>
+      <a href="../certifications/index.html"><span>Certifications</span><span class="ds-mobile-num">05</span></a>
+      <a href="../blog/index.html"><span>The Build Log</span><span class="ds-mobile-num">06</span></a>
+      <a href="../index.html#about"><span>About</span><span class="ds-mobile-num">07</span></a>
+      <a href="../index.html#contact"><span>Contact</span><span class="ds-mobile-num">08</span></a>
+    </div>
+    <div style="padding-top: 1.5rem;">
+      <a href="../Shubham_singh_Resume.pdf" target="_blank" rel="noopener" class="ds-btn ds-btn-primary-dark" style="width: 100%;">Open Resume PDF ↗</a>
+    </div>
   </div>
 
+  <!-- OPENING SCENE (EXACT REUSE OF HOMEPAGE JOURNEY HERO) -->
+  <header class="jn5-opening">
+    <div class="jn5-opening-bg" aria-hidden="true">
+      <img src="../hero-bg.jpg" alt="" loading="eager" width="1024" height="576" />
+      <div class="jn5-opening-scrim"></div>
+    </div>
 
-  <!-- HERO SECTION -->
-  <section class="section-premium" style="padding-top: calc(var(--nav-height) + 4rem); padding-bottom: 2rem;">
-    <div class="container text-center reveal-up">
-      <h1 class="heading-massive" style="font-size: clamp(2.5rem, 5vw, 4.5rem); margin-bottom: 1rem;">The Journey</h1>
-      <p class="text-body" style="font-size: 1.25rem; max-width: 600px; margin: 0 auto;">
-        From writing my first lines of code to building AI-powered products and exploring entrepreneurship.
+    <div class="ds-container jn5-opening-inner jn5-reveal is-revealed">
+      <div class="jn5-opening-eyebrow">
+        <span class="jn5-dot" aria-hidden="true"></span>
+        <span>THE JOURNEY / 2025 — PRESENT</span>
+      </div>
+      <h1 class="jn5-opening-title">Every build<br class="pf-br-desktop" /> has a <span class="pf-em-gold">beginning.</span></h1>
+      <p class="jn5-opening-sub">
+        A journey through learning, experimenting, competing and creating.
       </p>
+      <div class="jn5-opening-meta">
+        <span>06 DOCUMENTARY CHAPTERS</span>
+        <span aria-hidden="true">·</span>
+        <a href="#stage-01" class="jn5-opening-link">Begin With Chapter 01 ↓</a>
+      </div>
     </div>
-  </section>
+  </header>
 
-  <!-- JOURNEY CHAPTERS -->
-  <section class="section-premium" style="padding-top: 0;">
-    <div class="container" style="max-width: 800px;">
-      
-      <!-- Chapter 1 -->
-      <div class="glass-card reveal-up" style="margin-bottom: 2rem; padding: 3rem;">
-        <h4 style="font-family: var(--font-mono); color: var(--accent-primary); letter-spacing: 0.1em; text-transform: uppercase; margin-bottom: 1rem;">Chapter 1</h4>
-        <h2 class="heading-section" style="font-size: clamp(2rem, 3vw, 2.5rem); margin-bottom: 1rem; color: white; font-family: var(--font-display); text-transform: none;">Student (Where It Started)</h2>
-        <p class="text-body" style="font-size: 1.1rem; line-height: 1.8; margin-bottom: 2rem;">
-          Discovered programming through curiosity and became fascinated by solving problems through code. Learning the absolute basics of logic.
-        </p>
-        <h4 style="font-family: var(--font-mono); color: white; font-size: 0.85rem; margin-bottom: 0.5rem; text-transform: uppercase;">Learned</h4>
-        <div class="pill-group"><span class="pill">C</span><span class="pill">Python</span><span class="pill">Logic Building</span></div>
+  <!-- HORIZONTAL CHAPTER NAVIGATION (AUTOMATIC INTRO HOVER TOUR + SCROLL-LINKED ACTIVE STATE) -->
+  <nav class="jn-dial-bar" aria-label="Journey stages dial">
+    <div class="ds-container">
+      <div class="jn-dial-track">
+        <a href="#stage-01" class="jn-dial-node is-active" data-stage="stage-01" aria-current="step">
+          <span class="jn-dial-year">01 · 2025</span>
+          <span class="jn-dial-name">Student</span>
+        </a>
+        <a href="#stage-02" class="jn-dial-node" data-stage="stage-02">
+          <span class="jn-dial-year">02 · 2025–26</span>
+          <span class="jn-dial-name">Developer</span>
+        </a>
+        <a href="#stage-03" class="jn-dial-node" data-stage="stage-03">
+          <span class="jn-dial-year">03 · 2026</span>
+          <span class="jn-dial-name">AI Builder</span>
+        </a>
+        <a href="#stage-04" class="jn-dial-node" data-stage="stage-04">
+          <span class="jn-dial-year">04 · 2026</span>
+          <span class="jn-dial-name">Competitor</span>
+        </a>
+        <a href="#stage-05" class="jn-dial-node" data-stage="stage-05">
+          <span class="jn-dial-year">05 · 2026</span>
+          <span class="jn-dial-name">Freelancer</span>
+        </a>
+        <a href="#stage-06" class="jn-dial-node" data-stage="stage-06">
+          <span class="jn-dial-year">06 · 2026+</span>
+          <span class="jn-dial-name">Founder</span>
+        </a>
       </div>
-
-      <!-- Chapter 2 -->
-      <div class="glass-card reveal-up" style="margin-bottom: 2rem; padding: 3rem;">
-        <h4 style="font-family: var(--font-mono); color: var(--accent-primary); letter-spacing: 0.1em; text-transform: uppercase; margin-bottom: 1rem;">Chapter 2</h4>
-        <h2 class="heading-section" style="font-size: clamp(2rem, 3vw, 2.5rem); margin-bottom: 1rem; color: white; font-family: var(--font-display); text-transform: none;">Developer (Building Real Things)</h2>
-        <p class="text-body" style="font-size: 1.1rem; line-height: 1.8; margin-bottom: 2rem;">
-          Moved past simple scripts to build full-stack applications. Mastered the core building blocks required to write highly efficient, optimized code for complex software.
-        </p>
-        <h4 style="font-family: var(--font-mono); color: white; font-size: 0.85rem; margin-bottom: 0.5rem; text-transform: uppercase;">Learned</h4>
-        <div class="pill-group"><span class="pill">Web Dev</span><span class="pill">DSA</span><span class="pill">Databases</span></div>
-      </div>
-
-      <!-- Chapter 3 -->
-      <div class="glass-card reveal-up" style="margin-bottom: 2rem; padding: 3rem;">
-        <h4 style="font-family: var(--font-mono); color: var(--accent-primary); letter-spacing: 0.1em; text-transform: uppercase; margin-bottom: 1rem;">Chapter 3</h4>
-        <h2 class="heading-section" style="font-size: clamp(2rem, 3vw, 2.5rem); margin-bottom: 1rem; color: white; font-family: var(--font-display); text-transform: none;">AI Builder (The AI Era)</h2>
-        <p class="text-body" style="font-size: 1.1rem; line-height: 1.8; margin-bottom: 2rem;">
-          Realized the potential of Large Language Models. Started building conversational AI systems, RAG applications, and intelligent automation platforms.
-        </p>
-        <h4 style="font-family: var(--font-mono); color: white; font-size: 0.85rem; margin-bottom: 0.5rem; text-transform: uppercase;">Learned</h4>
-        <div class="pill-group"><span class="pill">AI Integration</span><span class="pill">Prompt Engineering</span></div>
-      </div>
-
-      <!-- Chapter 4 -->
-      <div class="glass-card reveal-up" style="margin-bottom: 2rem; padding: 3rem;">
-        <h4 style="font-family: var(--font-mono); color: var(--accent-primary); letter-spacing: 0.1em; text-transform: uppercase; margin-bottom: 1rem;">Chapter 4</h4>
-        <h2 class="heading-section" style="font-size: clamp(2rem, 3vw, 2.5rem); margin-bottom: 1rem; color: white; font-family: var(--font-display); text-transform: none;">Freelancer (Independent Builder)</h2>
-        <p class="text-body" style="font-size: 1.1rem; line-height: 1.8; margin-bottom: 2rem;">
-          Taking my engineering skills to the market. Working directly with clients, scoping requirements, and delivering end-to-end production software.
-        </p>
-        <h4 style="font-family: var(--font-mono); color: white; font-size: 0.85rem; margin-bottom: 0.5rem; text-transform: uppercase;">Learned</h4>
-        <div class="pill-group"><span class="pill">Client Comms</span><span class="pill">Scoping</span><span class="pill">Delivery</span></div>
-      </div>
-
-      <!-- Chapter 5 -->
-      <div class="glass-card reveal-up" style="margin-bottom: 2rem; padding: 3rem;">
-        <h4 style="font-family: var(--font-mono); color: var(--accent-primary); letter-spacing: 0.1em; text-transform: uppercase; margin-bottom: 1rem;">Chapter 5</h4>
-        <h2 class="heading-section" style="font-size: clamp(2rem, 3vw, 2.5rem); margin-bottom: 1rem; color: white; font-family: var(--font-display); text-transform: none;">Future Founder (The Next Chapter)</h2>
-        <p class="text-body" style="font-size: 1.1rem; line-height: 1.8; margin-bottom: 2rem;">
-          Transitioning from just writing code to building products that scale. Focusing on entrepreneurship, value creation, and solving large-scale problems.
-        </p>
-        <h4 style="font-family: var(--font-mono); color: white; font-size: 0.85rem; margin-bottom: 0.5rem; text-transform: uppercase;">Focusing On</h4>
-        <div class="pill-group"><span class="pill">Product Thinking</span><span class="pill">Scaling</span><span class="pill">Entrepreneurship</span></div>
-      </div>
-
     </div>
-  </section>
+  </nav>
 
-  <!-- GLOBAL FOOTER -->
-  <footer class="footer-premium" style="border-top: 1px solid var(--border-subtle); padding: 4rem 0 2rem 0; margin-top: 4rem;">
-    <div class="container">
-      <div class="bento-grid-2" style="gap: 2rem; margin-bottom: 3rem;">
+  <!-- TIMELINE EVIDENCE CARDS -->
+  <main class="jn-timeline-band">
+    <div class="ds-container jn-spine">
+
+      <!-- STAGE 01: STUDENT -->
+      <article class="jn-chapter-card pf-reveal" id="stage-01">
         <div>
-          <h3 style="font-family: var(--font-display); font-size: 1.5rem; font-weight: 600; color: white; margin-bottom: 0.5rem;">Shubham Singh</h3>
-          <p class="text-body" style="font-size: 0.95rem;">Building AI-powered products and intelligent systems.</p>
+          <div class="jn-chapter-head">
+            <span class="jn-chapter-num">CHAPTER 01</span>
+            <span class="jn-chapter-period">2025 · FOUNDATIONS</span>
+          </div>
+          <h2 class="jn-chapter-title">Student — Logic, C &amp; Python</h2>
+          <p class="jn-chapter-copy">
+            Began B.Tech in Computer Science &amp; Engineering at KIIT Bhubaneswar (2025–2029), learning core programming syntax, control flow, memory concepts in C, and scripting fundamentals in Python.
+          </p>
+          <div class="jn-lessons-box">
+            <strong>Key Lesson:</strong> Strong debugging habits and structured data modeling matter far more than chasing frameworks early on.
+          </div>
+          <div class="ds-tags">
+            <span class="ds-tag-light">C Programming</span>
+            <span class="ds-tag-light">Python</span>
+            <span class="ds-tag-light">HTML5 / CSS3</span>
+            <span class="ds-tag-light">DSA Foundations</span>
+          </div>
         </div>
-        <div style="display: flex; flex-wrap: wrap; gap: 1rem;">
-          <a href="https://github.com/Shubham-singh1712" class="text-body" style="text-decoration: none; transition: color 0.3s;">GitHub</a>
-          <a href="https://www.linkedin.com/in/shubham-singh-579059216/" class="text-body" style="text-decoration: none; transition: color 0.3s;">LinkedIn</a>
-          <a href="mailto:shubham.sin06@gmail.com" class="text-body" style="text-decoration: none; transition: color 0.3s;">Email</a>
+
+        <aside class="jn-evidence-col pf-reveal" style="--pf-delay: 100ms;">
+          <span class="jn-evidence-label">Verified Academic &amp; Credential Anchors</span>
+          <div class="jn-evidence-list">
+            <div class="jn-evidence-item">
+              <span>B.Tech CSE — KIIT Bhubaneswar (2025 – 2029)</span>
+              <a href="../Shubham_singh_Resume.pdf" target="_blank" rel="noopener">Resume ↗</a>
+            </div>
+            <div class="jn-evidence-item">
+              <span>HTML/CSS Programming (Microsoft / Certiport)</span>
+              <a href="../certifications/index.html">Archive →</a>
+            </div>
+          </div>
+        </aside>
+      </article>
+
+      <!-- STAGE 02: DEVELOPER -->
+      <article class="jn-chapter-card pf-reveal" id="stage-02">
+        <div>
+          <div class="jn-chapter-head">
+            <span class="jn-chapter-num">CHAPTER 02</span>
+            <span class="jn-chapter-period">2025 — 2026 · FULL-STACK</span>
+          </div>
+          <h2 class="jn-chapter-title">Developer — Interfaces, Databases &amp; Campus Apps</h2>
+          <p class="jn-chapter-copy">
+            Moved beyond isolated scripts into <span class="pf-nowrap">full-stack</span> web interfaces, state management, relational data models, and deployed campus solutions like ROOMMART and Event Planner.
+          </p>
+          <div class="jn-lessons-box">
+            <strong>Key Lesson:</strong> Real users need clarity first — like ROOMMART displaying store open/closed hours and ₹80 delivery vs. pickup rules immediately above the catalog.
+          </div>
+          <div class="ds-tags">
+            <span class="ds-tag-light">React &amp; Next.js</span>
+            <span class="ds-tag-light">TypeScript</span>
+            <span class="ds-tag-light">Node.js / SQLite</span>
+            <span class="ds-tag-light">Vercel Deployments</span>
+          </div>
+        </div>
+
+        <aside class="jn-evidence-col pf-reveal" style="--pf-delay: 100ms;">
+          <span class="jn-evidence-label">Shipped Application Evidence</span>
+          <div class="jn-evidence-grid">
+            <a href="../projects/roommart/index.html" class="jn-proof-thumb pf-img-reveal">
+              <img src="../screenshots/roommart-storefront.png" alt="ROOMMART storefront screenshot" loading="lazy" />
+              <div class="jn-proof-cap"><span>ROOMMART</span><span>Case Study →</span></div>
+            </a>
+            <a href="../projects/safar/index.html" class="jn-proof-thumb pf-img-reveal">
+              <img src="../screenshots/safar-monsoon.jpg" alt="SAFAR train window web experience" loading="lazy" />
+              <div class="jn-proof-cap"><span>SAFAR (सफ़र)</span><span>Case Study →</span></div>
+            </a>
+          </div>
+          <div class="jn-evidence-list">
+            <div class="jn-evidence-item">
+              <span>Event Planner &amp; AI Chatbot System Builds</span>
+              <a href="../projects/index.html#experiments">Work Archive →</a>
+            </div>
+          </div>
+        </aside>
+      </article>
+
+      <!-- STAGE 03: AI BUILDER -->
+      <article class="jn-chapter-card pf-reveal" id="stage-03">
+        <div>
+          <div class="jn-chapter-head">
+            <span class="jn-chapter-num">CHAPTER 03</span>
+            <span class="jn-chapter-period">2026 · DOCUMENT &amp; AGENT AI</span>
+          </div>
+          <h2 class="jn-chapter-title">AI Builder — OCR Pipelines <span class="pf-nowrap">&amp; Structured Review</span></h2>
+          <p class="jn-chapter-copy">
+            Built AI workflows targeting <span class="pf-nowrap">document-heavy</span> pain points: <span class="pf-nowrap">local-first</span> receipt OCR extraction in AutoSpend AI, <span class="pf-nowrap">multi-stage</span> claim PDF validation in InsureFlow AI, and <span class="pf-nowrap">multi-agent</span> prototyping in Civic Lens AI.
+          </p>
+          <div class="jn-lessons-box">
+            <strong>Key Lesson:</strong> Probabilistic LLMs must pair with deterministic schemas and explicit <span class="pf-nowrap">human-review</span> queues rather than <span class="pf-nowrap">auto-committing</span> unverified data.
+          </div>
+          <div class="ds-tags">
+            <span class="ds-tag-light">Python OCR (Tesseract, PyMuPDF)</span>
+            <span class="ds-tag-light">Supabase</span>
+            <span class="ds-tag-light">OpenRouter / LLMs</span>
+            <span class="ds-tag-light">SQLite (autospend.db)</span>
+          </div>
+        </div>
+
+        <aside class="jn-evidence-col pf-reveal" style="--pf-delay: 100ms;">
+          <span class="jn-evidence-label">Product Screenshots &amp; Credentials</span>
+          <div class="jn-evidence-grid">
+            <a href="../projects/insureflow-ai/index.html" class="jn-proof-thumb pf-img-reveal">
+              <img src="../screenshots/insureflow.png.png" alt="InsureFlow AI claims desk UI" loading="lazy" />
+              <div class="jn-proof-cap"><span>InsureFlow AI</span><span>Case Study →</span></div>
+            </a>
+            <a href="../projects/autospend-ai/index.html" class="jn-proof-thumb pf-img-reveal">
+              <img src="../screenshots/autospend.png.png" alt="AutoSpend AI dashboard screenshot" loading="lazy" />
+              <div class="jn-proof-cap"><span>AutoSpend AI</span><span>Case Study →</span></div>
+            </a>
+          </div>
+          <div class="jn-evidence-list">
+            <div class="jn-evidence-item">
+              <span>Google AI, Prompting &amp; Generative AI Credentials (May–Jun 2026)</span>
+              <a href="../certifications/index.html">View Credentials →</a>
+            </div>
+          </div>
+        </aside>
+      </article>
+
+      <!-- STAGE 04: COMPETITOR & OPEN SOURCE -->
+      <article class="jn-chapter-card pf-reveal" id="stage-04">
+        <div>
+          <div class="jn-chapter-head">
+            <span class="jn-chapter-num">CHAPTER 04</span>
+            <span class="jn-chapter-period">2026 · HACKATHONS &amp; OPEN SOURCE</span>
+          </div>
+          <h2 class="jn-chapter-title">Competitor — Testing Builds Under Pressure</h2>
+          <p class="jn-chapter-copy">
+            Put technical <span class="pf-nowrap">problem-solving</span> to the test in public competitions and open source — earning 1st Place at Skill Hunt Tech Challenge, advancing in SIH 2026, ranking Top 400 in PromptWars Virtual, and contributing to GSSoC.
+          </p>
+          <div class="jn-lessons-box">
+            <strong>Key Lesson:</strong> Deadlines force ruthless scoping — shipping a working core workflow beats sketching ten incomplete screens.
+          </div>
+        </div>
+
+        <aside class="jn-evidence-col pf-reveal" style="--pf-delay: 100ms;">
+          <span class="jn-evidence-label">Verified Competition &amp; Open-Source Proof</span>
+          <div class="jn-evidence-list">
+            <div class="jn-evidence-item">
+              <span><strong>1st Place</strong> — Skill Hunt Tech Challenge (AutoSpend AI)</span>
+              <a href="../projects/autospend-ai/index.html">Case Study →</a>
+            </div>
+            <div class="jn-evidence-item">
+              <span><strong>Selected Team Lead</strong> — Smart India Hackathon (SIH) 2026 Internal Round</span>
+              <a href="../certifications/index.html#achievements">Achievements →</a>
+            </div>
+            <div class="jn-evidence-item">
+              <span><strong>Top 400 Leaderboard</strong> — PromptWars Virtual Challenge 3 (StadiumOS AI, CarbonTwin AI)</span>
+              <a href="../projects/index.html#experiments">Builds →</a>
+            </div>
+            <div class="jn-evidence-item">
+              <span><strong>Open Source Contributor</strong> — GirlScript Summer of Code (AI/Agent Track)</span>
+              <a href="https://github.com/Shubham-singh1712" target="_blank" rel="noopener">GitHub ↗</a>
+            </div>
+          </div>
+        </aside>
+      </article>
+
+      <!-- STAGE 05: FREELANCER / INDEPENDENT BUILDER -->
+      <article class="jn-chapter-card pf-reveal" id="stage-05">
+        <div>
+          <div class="jn-chapter-head">
+            <span class="jn-chapter-num">CHAPTER 05</span>
+            <span class="jn-chapter-period">2026 · COMMERCIAL DELIVERY</span>
+          </div>
+          <h2 class="jn-chapter-title">Freelancer — Real Client Scope <span class="pf-nowrap">&amp; Delivery</span></h2>
+          <p class="jn-chapter-copy">
+            Transitioned from personal projects to paid client execution — communicating directly with stakeholders, structuring complex domain offerings, and shipping DORA Global Research live at doraglobal.in.
+          </p>
+          <div class="jn-lessons-box">
+            <strong>Key Lesson:</strong> Client work succeeds on clear information architecture and responsive polish, not developer buzzwords.
+          </div>
+        </div>
+
+        <aside class="jn-evidence-col pf-reveal" style="--pf-delay: 100ms;">
+          <span class="jn-evidence-label">Commercial Delivery &amp; Outreach Evidence</span>
+          <div class="jn-evidence-grid">
+            <a href="../studio/index.html#dora-global-research" class="jn-proof-thumb pf-img-reveal">
+              <img src="../screenshots/dora-hero.jpg" alt="DORA Global Research live homepage" loading="lazy" />
+              <div class="jn-proof-cap"><span>DORA Global Research</span><span>In Studio →</span></div>
+            </a>
+            <a href="../studio/index.html#dora-global-research" class="jn-proof-thumb pf-img-reveal">
+              <img src="../screenshots/dora-services.jpg" alt="DORA Global Research services mega menu" loading="lazy" />
+              <div class="jn-proof-cap"><span>Services Architecture</span><span>doraglobal.in</span></div>
+            </a>
+          </div>
+          <div class="jn-evidence-list">
+            <div class="jn-evidence-item">
+              <span>Marketing Executive — FED KIIT (Entrepreneurship Federation, Jan 2026–Present)</span>
+              <a href="../certifications/index.html#achievements">Role →</a>
+            </div>
+          </div>
+        </aside>
+      </article>
+
+      <!-- STAGE 06: FOUNDER -->
+      <article class="jn-chapter-card pf-reveal" id="stage-06" style="border-top-color: rgba(245, 158, 11, 0.42);">
+        <div>
+          <div class="jn-chapter-head">
+            <span class="jn-chapter-num" style="background: var(--ds-amber-bright); color: #09090b;">CHAPTER 06</span>
+            <span class="jn-chapter-period">2026 — PRESENT · VENTURE</span>
+          </div>
+          <h2 class="jn-chapter-title">Founder — Building ALTIORA</h2>
+          <p class="jn-chapter-copy">
+            Founded ALTIORA as a dedicated digital product and web studio helping hospitality businesses, cafés, hotels, and growing teams build cohesive websites, brand collateral, and <span class="pf-nowrap">AI-enabled</span> workflows.
+          </p>
+          <div class="jn-lessons-box">
+            <strong>Direction Ahead:</strong> Combining deep technical execution with product thinking and visual craft — building useful tools and lasting studio relationships.
+          </div>
+        </div>
+
+        <aside class="jn-evidence-col pf-reveal" style="--pf-delay: 100ms;">
+          <span class="jn-evidence-label">Studio Destination</span>
+          <div class="jn-evidence-list">
+            <div class="jn-evidence-item">
+              <span>ALTIORA Studio — Services, Process &amp; DORA Global Case Study</span>
+              <a href="../studio/index.html">Visit Studio →</a>
+            </div>
+            <div class="jn-evidence-item">
+              <span>Writeups &amp; Engineering Reflections</span>
+              <a href="../blog/index.html">Read Build Log →</a>
+            </div>
+          </div>
+        </aside>
+      </article>
+
+    </div>
+  </main>
+
+  <!-- UNIFIED FOOTER -->
+  <footer class="ds-footer">
+    <div class="ds-container">
+      <div class="ds-footer-grid">
+        <div class="ds-footer-col">
+          <div class="ds-nav-brand" style="margin-bottom: 0.6rem;">Shubham Singh</div>
+          <p style="font-size: 0.88rem; color: var(--ds-light-muted); max-width: 34ch; line-height: 1.55;">CS undergraduate at KIIT Bhubaneswar building full-stack products, AI workflows, and digital experiences at ALTIORA.</p>
+        </div>
+        <div class="ds-footer-col">
+          <h4>Destinations</h4>
+          <ul>
+            <li><a href="../index.html#top">Home</a></li>
+            <li><a href="../projects/index.html">Work Archive</a></li>
+            <li><a href="index.html">Journey</a></li>
+            <li><a href="../studio/index.html">ALTIORA Studio</a></li>
+          </ul>
+        </div>
+        <div class="ds-footer-col">
+          <h4>Journal &amp; Proof</h4>
+          <ul>
+            <li><a href="../certifications/index.html">Certifications</a></li>
+            <li><a href="../blog/index.html">The Build Log</a></li>
+            <li><a href="../Shubham_singh_Resume.pdf" target="_blank" rel="noopener">Resume PDF ↗</a></li>
+          </ul>
+        </div>
+        <div class="ds-footer-col">
+          <h4>Connect</h4>
+          <ul>
+            <li><a href="mailto:shubham1712.sin@gmail.com">shubham1712.sin@gmail.com</a></li>
+            <li><a href="https://github.com/Shubham-singh1712" target="_blank" rel="noopener">GitHub ↗</a></li>
+            <li><a href="https://www.linkedin.com/in/shubham-singh-579059216/" target="_blank" rel="noopener">LinkedIn ↗</a></li>
+          </ul>
         </div>
       </div>
-
-      <div style="border-top: 1px solid var(--border-subtle); padding-top: 2rem; display: flex; flex-direction: column; align-items: center; gap: 1rem; text-align: center;">
-        <!-- SUBTLE BOTTOM SIGNATURE -->
-        <div style="font-family: var(--font-mono); font-size: 0.75rem; letter-spacing: 0.25em; color: var(--text-faint); opacity: 0.5; text-transform: uppercase;">
-          EST. 2026 • STILL BUILDING • STILL LEARNING
-        </div>
-        
-        <p class="text-body" style="font-size: 0.85rem; color: var(--text-faint);">&copy; 2026 Shubham Singh. All rights reserved.</p>
+      <div class="ds-footer-bottom">
+        <span>EST. 2026 • STILL BUILDING • STILL LEARNING</span>
+        <span>&copy; 2026 Shubham Singh. All rights reserved.</span>
       </div>
     </div>
   </footer>
 
   <script src="../script.js"></script>
+  <script src="../motion.js"></script>
+  <script>
+    (function () {
+      const track = document.querySelector(".jn-dial-track");
+      const nodes = [...document.querySelectorAll(".jn-dial-node")];
+      const chapters = [...document.querySelectorAll(".jn-chapter-card")];
+      const startLink = document.querySelector(".jn5-opening-link");
+      if (!track || !nodes.length || !chapters.length) return;
+
+      const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      const initialHash = window.location.hash ? window.location.hash.slice(1) : "";
+      const hasDeepLinkHash = chapters.some((c) => c.id === initialHash);
+
+      let activeId = null;
+      let jumpLockTarget = null;
+      let jumpLockUntil = 0;
+      let rafPending = false;
+
+      // Temporary automatic hover-tour state on fresh entry
+      let introCompleted = reduceMotion || hasDeepLinkHash;
+      let introTimer = null;
+
+      const clearIntroHover = () => {
+        nodes.forEach((n) => n.classList.remove("is-intro-hover"));
+      };
+
+      const stopIntroTour = () => {
+        if (introTimer) {
+          window.clearTimeout(introTimer);
+          introTimer = null;
+        }
+        clearIntroHover();
+        track.classList.remove("is-intro-running");
+        introCompleted = true;
+      };
+
+      // Brief initial neutral rest so Student -> Founder sweeps cleanly with zero initial flash
+      if (!introCompleted) {
+        track.classList.add("is-intro-running");
+      }
+
+      const startIntroTourOnce = () => {
+        if (introCompleted) return;
+        introCompleted = true;
+        track.classList.add("is-intro-running");
+
+        let step = 0;
+        const stepDelayMs = 280;
+        const finalHoldMs = 340;
+
+        const advance = () => {
+          if (!track.classList.contains("is-intro-running")) return;
+          clearIntroHover();
+
+          if (step < nodes.length) {
+            nodes[step].classList.add("is-intro-hover");
+            const dwell = step === nodes.length - 1 ? finalHoldMs : stepDelayMs;
+            step += 1;
+            introTimer = window.setTimeout(advance, dwell);
+          } else {
+            stopIntroTour();
+          }
+        };
+
+        introTimer = window.setTimeout(advance, 160);
+      };
+
+      if (!introCompleted) {
+        if ("IntersectionObserver" in window) {
+          const introObserver = new IntersectionObserver(
+            (entries, obs) => {
+              if (entries.some((entry) => entry.isIntersecting)) {
+                startIntroTourOnce();
+                obs.unobserve(track);
+              }
+            },
+            { threshold: 0.15 }
+          );
+          introObserver.observe(track);
+        } else {
+          startIntroTourOnce();
+        }
+      }
+
+      // Stop automated intro immediately if visitor hovers or clicks any chapter box
+      track.addEventListener("pointerover", stopIntroTour, { once: true });
+      track.addEventListener("focusin", stopIntroTour, { once: true });
+
+      // Active chapter highlight state (scroll-linked)
+      const setActiveStage = (stageId) => {
+        if (!stageId || stageId === activeId) return;
+        const targetNode = nodes.find((n) => n.getAttribute("data-stage") === stageId);
+        if (!targetNode) return;
+
+        activeId = stageId;
+        nodes.forEach((n) => {
+          const match = n === targetNode;
+          n.classList.toggle("is-active", match);
+          if (match) {
+            n.setAttribute("aria-current", "step");
+          } else {
+            n.removeAttribute("aria-current");
+          }
+        });
+      };
+
+      const resolveChapterFromScroll = () => {
+        const atBottom = (window.scrollY + window.innerHeight) >= (document.documentElement.scrollHeight - 28);
+        if (atBottom) return chapters[chapters.length - 1].id;
+
+        const anchorY = window.innerHeight * 0.38;
+        let currentId = chapters[0].id;
+        for (const ch of chapters) {
+          if (ch.getBoundingClientRect().top <= anchorY) {
+            currentId = ch.id;
+          }
+        }
+        return currentId;
+      };
+
+      const syncFromScroll = () => {
+        rafPending = false;
+        const detectedId = resolveChapterFromScroll();
+
+        if (jumpLockTarget && performance.now() < jumpLockUntil) {
+          if (detectedId === jumpLockTarget) {
+            jumpLockTarget = null;
+          } else {
+            return;
+          }
+        } else {
+          jumpLockTarget = null;
+        }
+
+        if (detectedId !== activeId) {
+          setActiveStage(detectedId);
+        }
+      };
+
+      const requestSync = () => {
+        if (!rafPending) {
+          rafPending = true;
+          window.requestAnimationFrame(syncFromScroll);
+        }
+      };
+
+      const clearJumpLockOnUserInput = () => {
+        jumpLockTarget = null;
+      };
+      window.addEventListener("wheel", clearJumpLockOnUserInput, { passive: true });
+      window.addEventListener("touchstart", clearJumpLockOnUserInput, { passive: true });
+
+      if ("IntersectionObserver" in window) {
+        const chapterObserver = new IntersectionObserver(
+          () => {
+            requestSync();
+          },
+          { rootMargin: "-20% 0px -45% 0px", threshold: [0, 0.25, 0.5] }
+        );
+        chapters.forEach((ch) => chapterObserver.observe(ch));
+      }
+
+      // Click & keyboard navigation
+      const navigateToChapter = (stageId) => {
+        stopIntroTour();
+        const targetChapter = chapters.find((c) => c.id === stageId);
+        if (!targetChapter) return;
+
+        jumpLockTarget = stageId;
+        jumpLockUntil = performance.now() + 1400;
+        setActiveStage(stageId);
+
+        targetChapter.scrollIntoView({
+          behavior: reduceMotion ? "auto" : "smooth",
+          block: "start"
+        });
+
+        if (window.history && window.history.replaceState) {
+          window.history.replaceState(null, "", `#${stageId}`);
+        }
+      };
+
+      nodes.forEach((n, idx) => {
+        n.addEventListener("keydown", (e) => {
+          if (e.key !== "ArrowRight" && e.key !== "ArrowLeft") return;
+          e.preventDefault();
+          const target = e.key === "ArrowRight" ? nodes[(idx + 1) % nodes.length] : nodes[(idx - 1 + nodes.length) % nodes.length];
+          target.focus();
+        });
+
+        n.addEventListener("click", (e) => {
+          e.preventDefault();
+          navigateToChapter(n.getAttribute("data-stage"));
+        });
+      });
+
+      if (startLink) {
+        startLink.addEventListener("click", (e) => {
+          e.preventDefault();
+          navigateToChapter("stage-01");
+        });
+      }
+
+      // Initial active chapter sync
+      const initialTarget = hasDeepLinkHash ? initialHash : resolveChapterFromScroll();
+      setActiveStage(initialTarget);
+
+      window.addEventListener("scroll", requestSync, { passive: true });
+      window.addEventListener("resize", requestSync, { passive: true });
+    })();
+  </script>
 </body>
 </html>

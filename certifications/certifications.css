@@ -1,0 +1,146 @@
+/* ==========================================================================
+   PHASE 5 — CREDENTIALS & VERIFIED ACHIEVEMENTS ARCHIVE
+   Strictly separates Credentials (top light band) from Achievements (dark band).
+   Built on ../design-system.css tokens.
+   ========================================================================== */
+
+.cr-body {
+  background: linear-gradient(180deg, #08080b 0%, #0b0b0f 45%, #0e0e14 100%);
+  color: var(--ds-light);
+}
+
+.cr-body::before {
+  display: none;
+}
+
+.cr-masthead {
+  position: relative;
+  overflow: hidden;
+  padding-top: calc(var(--nav-height) + clamp(2.5rem, 5vw, 4.25rem));
+  padding-bottom: clamp(1.75rem, 3vw, 2.5rem);
+  background:
+    radial-gradient(ellipse 64% 68% at 18% 20%, rgba(245, 158, 11, 0.085), transparent 68%);
+  color: var(--ds-light);
+}
+
+.cr-title {
+  font-family: var(--ds-font-display);
+  font-weight: 700;
+  font-size: clamp(2.2rem, 4.5vw, 3.85rem);
+  line-height: 1.04;
+  letter-spacing: -0.03em;
+  margin-bottom: 0.65rem;
+}
+
+.cr-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.25rem;
+}
+
+.cr-card {
+  background: #141418;
+  border: 1px solid var(--ds-border-dark-strong);
+  border-radius: var(--ds-radius-md);
+  padding: 1.5rem;
+  box-shadow: var(--ds-shadow-elevated);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.cr-issuer-badge {
+  display: inline-flex;
+  align-items: center;
+  font-family: var(--ds-font-mono);
+  font-size: 0.68rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  padding: 0.25rem 0.65rem;
+  border-radius: 999px;
+  background: rgba(245, 158, 11, 0.14);
+  border: 1px solid rgba(245, 158, 11, 0.34);
+  color: var(--ds-amber-bright);
+}
+
+.cr-card h3 {
+  font-family: var(--ds-font-display);
+  font-size: 1.32rem;
+  font-weight: 700;
+  color: var(--ds-light);
+  line-height: 1.2;
+}
+
+.cr-meta-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  font-family: var(--ds-font-mono);
+  font-size: 0.74rem;
+  color: var(--ds-light-secondary);
+}
+
+.cr-pending-note {
+  font-family: var(--ds-font-mono);
+  font-size: 0.7rem;
+  padding: 0.55rem 0.75rem;
+  border-radius: var(--ds-radius-sm);
+  background: #101014;
+  border: 1px dashed var(--ds-border-dark-strong);
+  color: var(--ds-light-muted);
+}
+
+/* Achievements Contrast Section */
+.cr-achievements-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.25rem;
+}
+
+.cr-ach-card {
+  background: var(--ds-charcoal-elevated);
+  border: 1px solid var(--ds-border-dark-strong);
+  border-radius: var(--ds-radius-md);
+  padding: 1.45rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 0.85rem;
+}
+
+.cr-ach-tag {
+  font-family: var(--ds-font-mono);
+  font-size: 0.66rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--ds-amber-bright);
+  font-weight: 600;
+}
+
+.cr-ach-card h3 {
+  font-family: var(--ds-font-display);
+  font-size: 1.22rem;
+  color: var(--ds-light);
+  line-height: 1.2;
+}
+
+.cr-ach-card p {
+  font-size: 0.88rem;
+  color: var(--ds-light-muted);
+  line-height: 1.55;
+}
+
+@media (max-width: 1024px) {
+  .cr-achievements-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 720px) {
+  .cr-grid,
+  .cr-achievements-grid {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,33 +1,56 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Shubham Singh | Premium AI Engineer</title>
-  <meta name="description" content="Computer Science Engineering student building AI-powered applications." />
-  
+  <title>Shubham Singh | AI & Full-Stack Builder · Founder, ALTIORA</title>
+  <meta name="description"
+    content="Shubham Singh — Computer Science student at KIIT Bhubaneswar building AI products, full-stack applications, interactive web experiences, and digital products at ALTIORA." />
+
+  <script>
+    (function () {
+      try {
+        if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+          document.documentElement.classList.add("hp-js-anim");
+        }
+        var skip =
+          window.sessionStorage.getItem("pf_splash_dismissed") === "1" ||
+          Boolean(window.location.hash) ||
+          (document.referrer && new URL(document.referrer).origin === window.location.origin);
+        if (skip) {
+          document.documentElement.classList.add("pf-skip-splash");
+          window.sessionStorage.setItem("pf_splash_dismissed", "1");
+        }
+      } catch (e) {}
+    })();
+  </script>
+
   <link rel="stylesheet" href="styles.css" />
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <link rel="stylesheet" href="design-system.css" />
 
   <!-- Primary Meta Tags -->
-  <meta name="title" content="Shubham Singh | Premium AI Engineer">
-  <meta name="description" content="Computer Science Engineering student at KIIT Bhubaneswar building AI-powered applications.">
-  
+  <meta name="title" content="Shubham Singh | AI & Full-Stack Builder · Founder, ALTIORA" />
+  <meta name="description"
+    content="Computer Science Engineering student at KIIT Bhubaneswar building AI-powered products, interactive interfaces, and real-world software." />
+
   <!-- Open Graph / Facebook -->
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://shubham1712portfolio.vercel.app/">
-  <meta property="og:title" content="Shubham Singh | Premium AI Engineer">
-  <meta property="og:description" content="Computer Science Engineering student at KIIT Bhubaneswar building AI-powered applications.">
-  <meta property="og:image" content="https://shubham1712portfolio.vercel.app/avatar.jpg">
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://shubham1712portfolio.vercel.app/" />
+  <meta property="og:title" content="Shubham Singh | AI & Full-Stack Builder · Founder, ALTIORA" />
+  <meta property="og:description"
+    content="Computer Science Engineering student at KIIT Bhubaneswar building AI-powered products, interactive interfaces, and real-world software." />
+  <meta property="og:image" content="https://shubham1712portfolio.vercel.app/splash-desktop.png" />
 
   <!-- Twitter -->
-  <meta property="twitter:card" content="summary_large_image">
-  <meta property="twitter:url" content="https://shubham1712portfolio.vercel.app/">
-  <meta property="twitter:title" content="Shubham Singh | Premium AI Engineer">
-  <meta property="twitter:description" content="Computer Science Engineering student at KIIT Bhubaneswar building AI-powered applications.">
-  <meta property="twitter:image" content="https://shubham1712portfolio.vercel.app/avatar.jpg">
-
+  <meta property="twitter:card" content="summary_large_image" />
+  <meta property="twitter:url" content="https://shubham1712portfolio.vercel.app/" />
+  <meta property="twitter:title" content="Shubham Singh | AI & Full-Stack Builder · Founder, ALTIORA" />
+  <meta property="twitter:description"
+    content="Computer Science Engineering student at KIIT Bhubaneswar building AI-powered products, interactive interfaces, and real-world software." />
+  <meta property="twitter:image" content="https://shubham1712portfolio.vercel.app/splash-desktop.png" />
 </head>
+
 <body class="splash-active splash-locked">
   <div id="splash-wrapper" aria-label="Portfolio introduction splash screen">
     <canvas id="splash-particles" aria-hidden="true"></canvas>
@@ -81,345 +104,1150 @@
     </div>
   </div>
 
+  <!-- ======================================================================
+       POST-SPLASH PORTFOLIO EXPERIENCE (PHASE 1 REDESIGN)
+       ====================================================================== -->
   <div id="page-shell">
-    <!-- NAVIGATION -->
-      <!-- GLOBAL NAVIGATION -->
-  <nav class="nav-premium">
-    <div class="container">
-      <a href="index.html" class="nav-logo">S.Singh</a>
-      <div class="nav-links">
-        <a href="#about">About</a>
-        <a href="certifications/index.html">Certifications</a>
-        <a href="projects/index.html">Projects</a>
-        <a href="journey/index.html">Journey</a>
-        <a href="blog/index.html">Blog</a>
-        <a href="building-altiora/index.html" style="color: var(--accent-primary);">Altiora</a>
-        <a href="#contact">Contact</a>
+
+    <!-- COMPACT GLOBAL NAVIGATION: HOME · WORK · JOURNEY · STUDIO · MORE -->
+    <nav class="ds-nav" aria-label="Primary Navigation">
+      <div class="ds-container ds-nav-inner">
+        <a href="#top" class="ds-nav-brand">S.Singh</a>
+
+        <div class="ds-nav-links">
+          <a href="#top" class="ds-nav-link is-active">Home</a>
+          <a href="projects/index.html" class="ds-nav-link">Work</a>
+          <a href="journey/index.html" class="ds-nav-link">Journey</a>
+          <a href="studio/index.html" class="ds-nav-link is-studio">Studio</a>
+
+          <div class="ds-more-wrap">
+            <button type="button" class="ds-more-btn" id="ds-more-toggle" aria-expanded="false"
+              aria-controls="ds-more-menu">
+              More
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                aria-hidden="true">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </button>
+            <div class="ds-more-menu" id="ds-more-menu" role="menu">
+              <a href="certifications/index.html" class="ds-more-item" role="menuitem">
+                <span>Certifications</span>
+                <span class="ds-more-tag">Proof</span>
+              </a>
+              <a href="blog/index.html" class="ds-more-item" role="menuitem">
+                <span>The Build Log</span>
+                <span class="ds-more-tag">Notes</span>
+              </a>
+              <a href="#about" class="ds-more-item" role="menuitem">
+                <span>About</span>
+                <span class="ds-more-tag">Bio</span>
+              </a>
+              <a href="#contact" class="ds-more-item" role="menuitem">
+                <span>Contact</span>
+                <span class="ds-more-tag">3 Paths</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="ds-nav-actions">
+          <a href="Shubham_singh_Resume.pdf" target="_blank" rel="noopener" class="ds-nav-resume">Resume ↗</a>
+          <button type="button" class="ds-menu-toggle menu-toggle" aria-label="Toggle Mobile Menu" aria-expanded="false"
+            aria-controls="ds-mobile-drawer">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="3" y1="12" x2="21" y2="12"></line>
+              <line x1="3" y1="6" x2="21" y2="6"></line>
+              <line x1="3" y1="18" x2="21" y2="18"></line>
+            </svg>
+          </button>
+        </div>
       </div>
-      <div style="display: flex; align-items: center; gap: 1rem;">
-        <a href="Shubham_singh_Resume.pdf" target="_blank" class="nav-resume-btn">Resume ↗</a>
-        <button class="menu-toggle" aria-label="Toggle Menu">
-          <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <line x1="3" y1="12" x2="21" y2="12"></line>
-            <line x1="3" y1="6" x2="21" y2="6"></line>
-            <line x1="3" y1="18" x2="21" y2="18"></line>
-          </svg>
-        </button>
+    </nav>
+
+    <!-- MOBILE NAVIGATION DRAWER -->
+    <div class="ds-mobile-drawer mobile-menu-overlay" id="ds-mobile-drawer">
+      <div class="ds-mobile-list">
+        <a href="#top"><span>Home</span><span class="ds-mobile-num">01</span></a>
+        <a href="projects/index.html"><span>Work</span><span class="ds-mobile-num">02</span></a>
+        <a href="journey/index.html"><span>Journey</span><span class="ds-mobile-num">03</span></a>
+        <a href="studio/index.html" style="color: var(--ds-amber-bright);"><span>ALTIORA Studio</span><span
+            class="ds-mobile-num">04</span></a>
+        <a href="certifications/index.html"><span>Certifications</span><span class="ds-mobile-num">05</span></a>
+        <a href="blog/index.html"><span>The Build Log</span><span class="ds-mobile-num">06</span></a>
+        <a href="#about"><span>About</span><span class="ds-mobile-num">07</span></a>
+        <a href="#contact"><span>Contact</span><span class="ds-mobile-num">08</span></a>
+      </div>
+      <div style="padding-top: 1.5rem;">
+        <a href="Shubham_singh_Resume.pdf" target="_blank" rel="noopener" class="ds-btn ds-btn-primary-dark"
+          style="width: 100%;">
+          Open Resume PDF ↗
+        </a>
       </div>
     </div>
-  </nav>
 
-  <!-- MOBILE MENU OVERLAY -->
-  <div class="mobile-menu-overlay">
-      <div class="mobile-nav-links">
-        <a href="#about">About</a>
-        <a href="certifications/index.html">Certifications</a>
-        <a href="projects/index.html">Projects</a>
-        <a href="journey/index.html">Journey</a>
-        <a href="blog/index.html">Blog</a>
-        <a href="#contact">Contact</a>
-        <a href="Shubham_singh_Resume.pdf" target="_blank" style="color: var(--accent-primary);">Resume ↗</a>
-      </div>
-  </div>
+    <main id="top">
 
+      <!-- 1. PORTRAIT-LED CINEMATIC HERO (.hero-section-main FOR SPLASH REVEAL) -->
+      <section class="hv4-hero hero-section-main hp-hero" aria-label="Introduction and portrait">
+        <div class="hv4-stage hp-stage">
 
-    <!-- HERO -->
-    <section class="section-premium hero-section-main" style="display: flex; align-items: center; justify-content: center; text-align: center; padding-top: var(--nav-height);">
-      <div class="container reveal-up">
-        
-      <!-- Integrated Avatar -->
-      <div class="avatar-wrapper">
-        <img src="avatar.jpg" alt="Shubham Singh" onerror="this.src='https://api.dicebear.com/7.x/notionists/svg?seed=Shubham&backgroundColor=transparent';" />
-      </div>
-
-      <div class="pill-group" style="justify-content: center; margin-bottom: 2rem;">
-          <span class="pill" style="border: 1px solid var(--accent-secondary); background: transparent; color: var(--accent-primary); padding: 0.5rem 1.5rem; font-family: var(--font-mono); font-size: 0.85rem; border-radius: 50px;">
-            <span style="color: var(--accent-primary); margin-right: 4px;">● ✦</span> Open to Opportunities · Bangalore
-          </span>
-        </div>
-        
-        <h1 class="hero-name">
-          <span>Shubham</span>
-          <span class="outline">Singh</span>
-        </h1>
-        
-        <p class="text-body desktop-description" style="margin: 1.5rem auto 2rem auto; font-family: 'Inter', sans-serif; font-size: 1.15rem; max-width: 850px; color: #a1a1aa; line-height: 1.8;">
-          Computer Science Engineering student at <strong style="color: white; font-weight: 600;">KIIT Bhubaneswar</strong>, driven by a passion for software development, problem-solving, and building innovative applications that make a real impact.
-        </p>
-        
-        <p class="text-body mobile-description" style="margin: 1.5rem auto 2rem auto; font-family: 'Inter', sans-serif; font-size: 1rem; max-width: 850px; color: #a1a1aa; line-height: 1.6; display: none;">
-          Computer Science Engineering student at <strong style="color: white; font-weight: 600;">KIIT Bhubaneswar</strong> building AI-powered products, full-stack applications, and real-world solutions.
-        </p>
-
-        <div class="btn-group" style="justify-content: center; gap: 1.5rem; margin-top: 1.5rem;">
-          <a href="projects/index.html" class="btn btn-view" style="background: var(--accent-primary); color: #000; border-radius: 8px; font-weight: 600; padding: 1rem 2rem; border: none;">View Projects →</a>
-          <a href="#contact" class="btn btn-touch" style="background: transparent; color: white; border: 1px solid var(--border-strong); border-radius: 8px; padding: 1rem 2rem;">Get in Touch</a>
-          <a href="Shubham_singh_Resume.pdf" target="_blank" class="btn btn-res" style="background: transparent; color: white; border: 1px solid var(--border-strong); border-radius: 8px; padding: 1rem 2rem;">Resume</a>
-        </div>
-      </div>
-    </section>
-
-    <!-- METRICS -->
-    <section class="section-premium" style="padding-top: 0;">
-      <div class="container reveal-up">
-        <div class="metrics-grid">
-          <div class="metric-box" style="opacity: 0; transform: translateY(20px);">
-            <div class="metric-num" data-target="20">0+</div>
-            <div class="metric-label">Repositories</div>
+          <!-- BACKGROUND ATMOSPHERE & RESTRAINED GOLDEN HALO -->
+          <div class="hp-atmosphere" aria-hidden="true">
+            <div class="hp-ambient-glow"></div>
+            <div class="hp-ambient-grain"></div>
           </div>
-          <div class="metric-box" style="opacity: 0; transform: translateY(20px);">
-            <div class="metric-num" data-target="20">0+</div>
-            <div class="metric-label">Deployments</div>
-          </div>
-          <div class="metric-box" style="opacity: 0; transform: translateY(20px);">
-            <div class="metric-num" data-target="10">0+</div>
-            <div class="metric-label">Certifications</div>
-          </div>
-          <div class="metric-box" style="opacity: 0; transform: translateY(20px);">
-            <div class="metric-num" data-target="400">0+</div>
-            <div class="metric-label">GitHub Contributions</div>
-          </div>
-        </div>
-      </div>
-    </section>
 
-    <!-- ABOUT -->
-    <section class="section-premium" id="about">
-      <div class="container reveal-up">
-        
-        <div style="max-width: 1000px; margin: 0 auto var(--space-xl) auto; text-align: center; display: flex; flex-direction: column; align-items: center;">
-            <div style="font-family: var(--font-mono); color: var(--accent-primary); letter-spacing: 0.1em; text-transform: uppercase; margin-bottom: 1rem; font-size: 0.9rem;">ABOUT ME</div>
-            
-            <div class="rotating-text-container">
-              <div class="rotating-text">Tech <span style="color: var(--accent-primary);">Explorer</span></div>
-              <div class="rotating-text">AI <span style="color: var(--accent-primary);">Builder</span></div>
-              <div class="rotating-text">Startup <span style="color: var(--accent-primary);">Enthusiast</span></div>
-              <div class="rotating-text">Full Stack <span style="color: var(--accent-primary);">Developer</span></div>
-              <div class="rotating-text">CS <span style="color: var(--accent-primary);">Engineer</span></div>
-            </div>
-            
-            <p class="text-body" style="font-family: 'Inter', sans-serif; font-size: 1.25rem; line-height: 1.8; color: var(--text-muted); max-width: 800px; margin-bottom: 1.5rem;">
-                Hi, I'm Shubham Singh, a Computer Science Engineering student at <strong style="color: white;">KIIT Bhubaneswar</strong> passionate about building AI-powered products, full-stack applications, and software that solves real-world problems.
-            </p>
-            <p class="text-body" style="font-family: 'Inter', sans-serif; font-size: 1.25rem; line-height: 1.8; color: var(--text-muted); max-width: 800px; margin-bottom: 1.5rem;">
-                My journey started with learning C and Python, and has evolved into developing projects such as AutoSpend AI, INSUREFLOW AI, and intelligent chatbot systems. Through these projects, I've explored AI workflows, OCR, automation, backend systems, databases, and modern web development.
-            </p>
-            <p class="text-body" style="font-family: 'Inter', sans-serif; font-size: 1.25rem; line-height: 1.8; color: var(--text-muted); max-width: 800px;">
-                Beyond coding, I'm passionate about entrepreneurship, product thinking, and creating technology that delivers meaningful impact. I'm currently focused on AI applications, full-stack development, cloud technologies, and freelancing opportunities while continuously learning and building, providing all the resources.
-            </p>
-        </div>
+          <!-- V5.1 SCROLL-DRIVEN CHARCOAL TRANSITION VEIL (OPACITY 0 AT REST) -->
+          <div class="hv4-recede-veil" aria-hidden="true"></div>
 
-        <h2 class="reveal-up" style="font-family: var(--font-display); font-weight: 700; font-size: clamp(2rem, 4vw, 3rem); text-transform: none; letter-spacing: -0.01em; margin-bottom: var(--space-lg); color: white;">Why Work With Me</h2>
-        
-        <div class="reveal-up" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 1rem;">
-            
-            <!-- Card 1 -->
-            <div class="glass-card" style="padding: 1.5rem; border-radius: 12px; background: rgba(18, 18, 20, 0.4); border: 1px solid var(--border-strong); transition: transform 0.3s, background 0.3s;">
-                <div style="color: var(--accent-primary); margin-bottom: 1rem;">
-                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="1" x2="12" y2="23"></line><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path></svg>
+          <div class="hp-stage-grid">
+
+            <!-- LEFT — PERSONAL IDENTITY -->
+            <div class="hp-identity">
+              <div class="hp-eyebrow-badge">
+                <span class="hv4-eyebrow-dot" aria-hidden="true"></span>
+                <span>Hello, I'm</span>
+              </div>
+
+              <h1 class="hp-name">
+                <span class="hp-name-first">Shubham</span>
+                <span class="hp-name-last pf-em-gold">Singh</span>
+              </h1>
+
+              <!-- Stationary Spiral-Bound Notepad with Individual 3D Turning Paper Pages -->
+              <div class="hp-notepad" id="hp-notepad" aria-label="Roles: Developer, AI Builder, Product Creator, Founder">
+                <span class="hp-notepad-shadow" aria-hidden="true"></span>
+                <div class="hp-notepad-backing" aria-hidden="true"></div>
+
+                <!-- Stationary Underneath Sheet (Next Role Revealed as Top Page Lifts) -->
+                <div class="hp-notepad-sheet hp-notepad-base-page" aria-hidden="true">
+                  <span class="hp-notepad-holes" aria-hidden="true"></span>
+                  <span class="hp-notepad-accent" aria-hidden="true"></span>
+                  <span class="hp-notepad-cast" aria-hidden="true"></span>
+                  <span class="hp-notepad-text" id="hp-notepad-base">AI Builder</span>
                 </div>
-                <h3 style="font-family: 'Inter', sans-serif; font-weight: 600; font-size: 1.1rem; color: white; margin-bottom: 0.75rem;">Building AI-Powered Products</h3>
-                <p style="font-family: 'Inter', sans-serif; font-size: 0.9rem; color: #a1a1aa; line-height: 1.5;">Bridging the gap between raw LLMs and intuitive user experiences.</p>
-            </div>
 
-            <!-- Card 2 -->
-            <div class="glass-card" style="padding: 1.5rem; border-radius: 12px; background: rgba(18, 18, 20, 0.4); border: 1px solid var(--border-strong); transition: transform 0.3s, background 0.3s;">
-                <div style="color: var(--accent-primary); margin-bottom: 1rem;">
-                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="16" x2="12" y2="12"></line><line x1="12" y1="8" x2="12.01" y2="8"></line></svg>
+                <!-- Active Turning Paper Sheet Hinged at Top Spiral Binding -->
+                <div class="hp-notepad-turn-page" id="hp-notepad-turn-page">
+                  <div class="hp-notepad-sheet hp-notepad-turn-front">
+                    <span class="hp-notepad-holes" aria-hidden="true"></span>
+                    <span class="hp-notepad-accent" aria-hidden="true"></span>
+                    <span class="hp-notepad-fold-light" aria-hidden="true"></span>
+                    <span class="hp-notepad-text" id="hp-notepad-front">Developer</span>
+                  </div>
+                  <div class="hp-notepad-sheet hp-notepad-turn-back" aria-hidden="true">
+                    <span class="hp-notepad-holes" aria-hidden="true"></span>
+                    <span class="hp-notepad-accent" aria-hidden="true"></span>
+                    <span class="hp-notepad-fold-back" aria-hidden="true"></span>
+                  </div>
                 </div>
-                <h3 style="font-family: 'Inter', sans-serif; font-weight: 600; font-size: 1.1rem; color: white; margin-bottom: 0.75rem;">Strong Problem-Solving</h3>
-                <p style="font-family: 'Inter', sans-serif; font-size: 0.9rem; color: #a1a1aa; line-height: 1.5;">Deep focus on Data Structures, Algorithms, and logical architectures.</p>
-            </div>
 
-            <!-- Card 3 -->
-            <div class="glass-card" style="padding: 1.5rem; border-radius: 12px; background: rgba(18, 18, 20, 0.4); border: 1px solid var(--border-strong); transition: transform 0.3s, background 0.3s;">
-                <div style="color: var(--accent-primary); margin-bottom: 1rem;">
-                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg>
-                </div>
-                <h3 style="font-family: 'Inter', sans-serif; font-weight: 600; font-size: 1.1rem; color: white; margin-bottom: 0.75rem;">Full-Stack Experience</h3>
-                <p style="font-family: 'Inter', sans-serif; font-size: 0.9rem; color: #a1a1aa; line-height: 1.5;">From React interfaces to FastAPI backends and PostgreSQL databases.</p>
-            </div>
+                <!-- Stationary Top Spiral Wire Binding Rings -->
+                <svg class="hp-notepad-wire" viewBox="0 0 280 22" preserveAspectRatio="none" aria-hidden="true">
+                  <g fill="none" stroke-linecap="round">
+                    <path d="M21 17C19 7 28 3 27 16" stroke="#a1a1aa" stroke-width="2.5" />
+                    <path d="M22 15C21 7 27 5 26 14" stroke="#f4f4f5" stroke-width="1" />
+                    <path d="M59 17C57 7 66 3 65 16" stroke="#a1a1aa" stroke-width="2.5" />
+                    <path d="M60 15C59 7 65 5 64 14" stroke="#f4f4f5" stroke-width="1" />
+                    <path d="M97 17C95 7 104 3 103 16" stroke="#a1a1aa" stroke-width="2.5" />
+                    <path d="M98 15C97 7 103 5 102 14" stroke="#f4f4f5" stroke-width="1" />
+                    <path d="M137 17C135 7 144 3 143 16" stroke="#a1a1aa" stroke-width="2.5" />
+                    <path d="M138 15C137 7 143 5 142 14" stroke="#f4f4f5" stroke-width="1" />
+                    <path d="M177 17C175 7 184 3 183 16" stroke="#a1a1aa" stroke-width="2.5" />
+                    <path d="M178 15C177 7 183 5 182 14" stroke="#f4f4f5" stroke-width="1" />
+                    <path d="M215 17C213 7 222 3 221 16" stroke="#a1a1aa" stroke-width="2.5" />
+                    <path d="M216 15C215 7 221 5 220 14" stroke="#f4f4f5" stroke-width="1" />
+                    <path d="M253 17C251 7 260 3 259 16" stroke="#a1a1aa" stroke-width="2.5" />
+                    <path d="M254 15C253 7 259 5 258 14" stroke="#f4f4f5" stroke-width="1" />
+                  </g>
+                </svg>
+              </div>
 
-            <!-- Card 4 -->
-            <div class="glass-card" style="padding: 1.5rem; border-radius: 12px; background: rgba(18, 18, 20, 0.4); border: 1px solid var(--border-strong); transition: transform 0.3s, background 0.3s;">
-                <div style="color: var(--accent-primary); margin-bottom: 1rem;">
-                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon></svg>
-                </div>
-                <h3 style="font-family: 'Inter', sans-serif; font-weight: 600; font-size: 1.1rem; color: white; margin-bottom: 0.75rem;">Passion for Entrepreneurship</h3>
-                <p style="font-family: 'Inter', sans-serif; font-size: 0.9rem; color: #a1a1aa; line-height: 1.5;">Driven to build things that solve real user problems and create value.</p>
-            </div>
-
-            <!-- Card 5 -->
-            <div class="glass-card" style="padding: 1.5rem; border-radius: 12px; background: rgba(18, 18, 20, 0.4); border: 1px solid var(--border-strong); transition: transform 0.3s, background 0.3s;">
-                <div style="color: var(--accent-primary); margin-bottom: 1rem;">
-                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path></svg>
-                </div>
-                <h3 style="font-family: 'Inter', sans-serif; font-weight: 600; font-size: 1.1rem; color: white; margin-bottom: 0.75rem;">Continuous Learner</h3>
-                <p style="font-family: 'Inter', sans-serif; font-size: 0.9rem; color: #a1a1aa; line-height: 1.5;">Constantly exploring new tech stacks, cloud services, and system designs.</p>
-            </div>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- FEATURED PROJECTS (SAAS STYLE) -->
-
-
-
-    <section class="section-premium" id="projects">
-      <div class="container">
-        
-        <div class="reveal-up" style="font-family: var(--font-mono); font-size: 0.875rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--accent-primary); margin-bottom: 1rem;">
-          02 FEATURED PROJECTS
-        </div>
-        <h2 class="heading-massive reveal-up" style="font-size: clamp(2.5rem, 5vw, 4rem); margin-bottom: 3rem; text-transform: none;">Things I've built.</h2>
-
-        <div class="bento-grid-2 reveal-up" style="gap: 1.5rem;">
-          
-          <!-- InsureFlow AI Card -->
-          <div class="glass-card" style="padding: 2rem; display: flex; flex-direction: column; justify-content: space-between; gap: 1.5rem; border-radius: 16px;">
-            <div>
-              <div class="label-mono" style="color: var(--accent-primary); margin-bottom: 1rem; font-size: 0.75rem; text-transform: none;">01 InsureFlow AI</div>
-              <h3 style="font-family: var(--font-display); font-size: 1.5rem; font-weight: 700; color: white; margin-bottom: 1rem;">InsureFlow AI</h3>
-              <p class="text-body" style="line-height: 1.6; color: var(--text-muted); font-size: 0.95rem;">
-                AI-powered insurance claims automation accelerating medical document validation and fraud detection using hybrid OCR + LLM pipelines.
+              <p class="hp-intro">
+                Building full-stack products, AI-powered workflows and digital experiences.
               </p>
-              <div class="pill-group" style="margin-top: 1rem; display: flex; flex-wrap: wrap; gap: 0.4rem;">
-                <span class="pill" style="border: 1px solid rgba(245, 158, 11, 0.3); color: var(--accent-primary); background: transparent; font-size: 0.75rem; padding: 0.25rem 0.75rem;">React</span>
-                <span class="pill" style="border: 1px solid rgba(245, 158, 11, 0.3); color: var(--accent-primary); background: transparent; font-size: 0.75rem; padding: 0.25rem 0.75rem;">FastAPI</span>
-                <span class="pill" style="border: 1px solid rgba(245, 158, 11, 0.3); color: var(--accent-primary); background: transparent; font-size: 0.75rem; padding: 0.25rem 0.75rem;">AI Agents</span>
-                <span class="pill" style="border: 1px solid rgba(245, 158, 11, 0.3); color: var(--accent-primary); background: transparent; font-size: 0.75rem; padding: 0.25rem 0.75rem;">OCR</span>
-                <span class="pill" style="border: 1px solid rgba(245, 158, 11, 0.3); color: var(--accent-primary); background: transparent; font-size: 0.75rem; padding: 0.25rem 0.75rem;">Claude API</span>
+
+              <div class="hp-actions">
+                <a href="#builders-canvas" class="ds-btn ds-btn-primary-dark hp-btn-primary">
+                  <span>Explore My Work</span>
+                  <span class="hp-btn-arrow" aria-hidden="true">→</span>
+                </a>
+                <a href="studio/index.html" class="ds-btn ds-btn-ghost-dark hp-btn-secondary">
+                  <span>ALTIORA Studio</span>
+                </a>
               </div>
             </div>
-            <a href="projects/insureflow-ai/index.html" style="color: var(--text-muted); text-decoration: none; font-family: var(--font-mono); font-size: 0.85rem; transition: color 0.3s; margin-top: 0.5rem; display: inline-flex; align-items: center; gap: 0.5rem;" onmouseover="this.style.color='var(--accent-primary)'" onmouseout="this.style.color='var(--text-muted)'">
-              View Case Study ↗
+
+            <!-- RIGHT — SEAMLESS INTERACTIVE MONOCHROME-TO-COLOUR PORTRAIT -->
+            <div class="hp-portrait-stage" id="hp-portrait-stage">
+              <div class="hp-portrait-aura" aria-hidden="true"></div>
+
+              <div class="hp-portrait-wrap" id="hp-portrait-wrap">
+                <img src="portrait-shubham.jpg" alt="Portrait of Shubham Singh"
+                  class="hp-portrait-img hp-portrait-img-mono"
+                  width="1280" height="720" fetchpriority="high" />
+                <img src="portrait-shubham.jpg" alt="" aria-hidden="true"
+                  class="hp-portrait-img hp-portrait-img-color"
+                  width="1280" height="720" fetchpriority="high" />
+                <div class="hp-portrait-feather" aria-hidden="true"></div>
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+      </section>
+
+      <!-- V5.1 ATMOSPHERIC TRANSITION THRESHOLD (DUSK RECESSION -> CHARCOAL STAGE) -->
+      <section class="hs5-threshold" aria-label="Cinematic transition from workspace to selected systems">
+        <div class="hs5-threshold-glow" aria-hidden="true"></div>
+        <div class="ds-container hs5-threshold-inner">
+          <div class="hs5-threshold-statement hs5-reveal">
+            <span class="hs5-threshold-cue">WORKSPACE → SYSTEMS</span>
+            <p class="hs5-threshold-quote">IDEAS BECOME <span>SYSTEMS.</span></p>
+            <span class="hs5-threshold-line" aria-hidden="true"></span>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. SELECTED SYSTEMS (FOUR DOORS · FOUR WORLDS ARCHITECTURAL SHOWCASE) -->
+      <section class="hs5-systems" id="builders-canvas" aria-label="Selected systems and flagship engineering work">
+        <div class="ds-container">
+
+          <header class="hs5-head hs5-reveal">
+            <div class="hs5-head-copy">
+              <div class="hs5-kicker">
+                <span class="hs5-kicker-dot" aria-hidden="true"></span>
+                <span>FOUR DOORS. FOUR WORLDS.</span>
+              </div>
+              <h2 class="hs5-title">Products, systems and experiments built to <span class="pf-em-gold">solve real problems.</span></h2>
+            </div>
+            <a href="projects/index.html" class="hs5-view-all">
+              <span>VIEW ALL</span>
+              <span class="hs5-arrow" aria-hidden="true">→</span>
+            </a>
+          </header>
+
+          <div class="hs5-doors-grid">
+
+            <!-- DOOR 01 — INSUREFLOW AI -->
+            <article class="hs5-door-portal hs5-door-insureflow hs5-reveal" style="--stagger: 0ms;">
+              <div class="hs5-door-frame">
+                <div class="hs5-door-hinge hs5-hinge-a" aria-hidden="true"></div>
+                <div class="hs5-door-hinge hs5-hinge-b" aria-hidden="true"></div>
+                <div class="hs5-door-cavity">
+                  <div class="hs5-door-world">
+                    <div class="hs5-door-backlight" aria-hidden="true"></div>
+                    <img src="screenshots/insureflow.png.png" alt="InsureFlow AI claims validation and triage dashboard"
+                      class="hs5-door-preview" loading="lazy" width="1280" height="800" />
+                    <div class="hs5-door-world-scrim" aria-hidden="true"></div>
+                    <a href="projects/insureflow-ai/index.html" class="hs5-door-hit" tabindex="-1" aria-hidden="true"></a>
+                    <button type="button" class="hs5-door-close" aria-label="Close InsureFlow AI door">×</button>
+                    <div class="hs5-door-world-copy">
+                      <span class="hs5-door-world-cat">01 · AI / INSURTECH</span>
+                      <h3 class="hs5-door-world-title">InsureFlow AI</h3>
+                      <p class="hs5-door-world-desc">AI claims validation and medical PDF triage workflow.</p>
+                      <a href="projects/insureflow-ai/index.html" class="hs5-door-cta">
+                        <span>Explore Case Study</span>
+                        <span class="hs5-door-cta-arrow" aria-hidden="true">→</span>
+                      </a>
+                    </div>
+                  </div>
+
+                  <div class="hs5-door-leaf" role="button" tabindex="0" aria-expanded="false"
+                    aria-label="Open InsureFlow AI door">
+                    <div class="hs5-door-sheen" aria-hidden="true"></div>
+                    <div class="hs5-door-plaque">
+                      <span class="hs5-door-index">01</span>
+                      <span class="hs5-door-name">InsureFlow AI</span>
+                    </div>
+                    <span class="hs5-door-pill hs5-cue-desktop">Hover to enter</span>
+                    <span class="hs5-door-pill hs5-cue-touch">Tap to open</span>
+                    <div class="hs5-door-hardware" aria-hidden="true">
+                      <div class="hs5-lever-set"><span class="hs5-lever-rosette"></span><span class="hs5-lever-arm"></span></div>
+                      <div class="hs5-keyhole-plate"><span class="hs5-keyhole-slot"></span></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="hs5-door-floor-shadow" aria-hidden="true"></div>
+            </article>
+
+            <!-- DOOR 02 — AUTOSPEND AI -->
+            <article class="hs5-door-portal hs5-door-autospend hs5-reveal" style="--stagger: 90ms;">
+              <div class="hs5-door-frame">
+                <div class="hs5-door-hinge hs5-hinge-a" aria-hidden="true"></div>
+                <div class="hs5-door-hinge hs5-hinge-b" aria-hidden="true"></div>
+                <div class="hs5-door-cavity">
+                  <div class="hs5-door-world">
+                    <div class="hs5-door-backlight" aria-hidden="true"></div>
+                    <img src="screenshots/autospend.png.png" alt="AutoSpend AI receipt extraction and spending ledger"
+                      class="hs5-door-preview" loading="lazy" width="1280" height="800" />
+                    <div class="hs5-door-world-scrim" aria-hidden="true"></div>
+                    <a href="projects/autospend-ai/index.html" class="hs5-door-hit" tabindex="-1" aria-hidden="true"></a>
+                    <button type="button" class="hs5-door-close" aria-label="Close AutoSpend AI door">×</button>
+                    <div class="hs5-door-world-copy">
+                      <span class="hs5-door-world-cat">02 · AI / FINTECH · 1ST PLACE</span>
+                      <h3 class="hs5-door-world-title">AutoSpend AI</h3>
+                      <p class="hs5-door-world-desc">Local-first receipt OCR and SQLite spend ledger.</p>
+                      <a href="projects/autospend-ai/index.html" class="hs5-door-cta">
+                        <span>Explore Case Study</span>
+                        <span class="hs5-door-cta-arrow" aria-hidden="true">→</span>
+                      </a>
+                    </div>
+                  </div>
+
+                  <div class="hs5-door-leaf" role="button" tabindex="0" aria-expanded="false"
+                    aria-label="Open AutoSpend AI door">
+                    <div class="hs5-door-sheen" aria-hidden="true"></div>
+                    <div class="hs5-door-plaque">
+                      <span class="hs5-door-index">02</span>
+                      <span class="hs5-door-name">AutoSpend AI</span>
+                    </div>
+                    <span class="hs5-door-pill hs5-cue-desktop">Hover to enter</span>
+                    <span class="hs5-door-pill hs5-cue-touch">Tap to open</span>
+                    <div class="hs5-door-hardware" aria-hidden="true">
+                      <div class="hs5-lever-set"><span class="hs5-lever-rosette"></span><span class="hs5-lever-arm"></span></div>
+                      <div class="hs5-keyhole-plate"><span class="hs5-keyhole-slot"></span></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="hs5-door-floor-shadow" aria-hidden="true"></div>
+            </article>
+
+            <!-- DOOR 03 — ROOMMART -->
+            <article class="hs5-door-portal hs5-door-roommart hs5-reveal" style="--stagger: 180ms;">
+              <div class="hs5-door-frame">
+                <div class="hs5-door-hinge hs5-hinge-a" aria-hidden="true"></div>
+                <div class="hs5-door-hinge hs5-hinge-b" aria-hidden="true"></div>
+                <div class="hs5-door-cavity">
+                  <div class="hs5-door-world">
+                    <div class="hs5-door-backlight" aria-hidden="true"></div>
+                    <img src="screenshots/roommart-storefront.png" alt="ROOMMART late-night hostel convenience storefront"
+                      class="hs5-door-preview" loading="lazy" width="1280" height="800" />
+                    <div class="hs5-door-world-scrim" aria-hidden="true"></div>
+                    <a href="projects/roommart/index.html" class="hs5-door-hit" tabindex="-1" aria-hidden="true"></a>
+                    <button type="button" class="hs5-door-close" aria-label="Close ROOMMART door">×</button>
+                    <div class="hs5-door-world-copy">
+                      <span class="hs5-door-world-cat">03 · HOSTEL COMMERCE</span>
+                      <h3 class="hs5-door-world-title">ROOMMART</h3>
+                      <p class="hs5-door-world-desc">Late-night campus storefront and seller order flow.</p>
+                      <a href="projects/roommart/index.html" class="hs5-door-cta">
+                        <span>Explore Case Study</span>
+                        <span class="hs5-door-cta-arrow" aria-hidden="true">→</span>
+                      </a>
+                    </div>
+                  </div>
+
+                  <div class="hs5-door-leaf" role="button" tabindex="0" aria-expanded="false"
+                    aria-label="Open ROOMMART door">
+                    <div class="hs5-door-sheen" aria-hidden="true"></div>
+                    <div class="hs5-door-plaque">
+                      <span class="hs5-door-index">03</span>
+                      <span class="hs5-door-name">ROOMMART</span>
+                    </div>
+                    <span class="hs5-door-pill hs5-cue-desktop">Hover to enter</span>
+                    <span class="hs5-door-pill hs5-cue-touch">Tap to open</span>
+                    <div class="hs5-door-hardware" aria-hidden="true">
+                      <div class="hs5-lever-set"><span class="hs5-lever-rosette"></span><span class="hs5-lever-arm"></span></div>
+                      <div class="hs5-keyhole-plate"><span class="hs5-keyhole-slot"></span></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="hs5-door-floor-shadow" aria-hidden="true"></div>
+            </article>
+
+            <!-- DOOR 04 — SAFAR -->
+            <article class="hs5-door-portal hs5-door-safar hs5-reveal" style="--stagger: 270ms;">
+              <div class="hs5-door-frame">
+                <div class="hs5-door-hinge hs5-hinge-a" aria-hidden="true"></div>
+                <div class="hs5-door-hinge hs5-hinge-b" aria-hidden="true"></div>
+                <div class="hs5-door-cavity">
+                  <div class="hs5-door-world">
+                    <div class="hs5-door-backlight" aria-hidden="true"></div>
+                    <img src="screenshots/safar-monsoon.jpg" alt="SAFAR Monsoon Night train-window visual storytelling scene"
+                      class="hs5-door-preview" loading="lazy" width="1280" height="800" />
+                    <div class="hs5-door-world-scrim" aria-hidden="true"></div>
+                    <a href="projects/safar/index.html" class="hs5-door-hit" tabindex="-1" aria-hidden="true"></a>
+                    <button type="button" class="hs5-door-close" aria-label="Close SAFAR door">×</button>
+                    <div class="hs5-door-world-copy">
+                      <span class="hs5-door-world-cat">04 · CREATIVE TECH</span>
+                      <h3 class="hs5-door-world-title">SAFAR</h3>
+                      <p class="hs5-door-world-desc">Night-train visual storytelling and ambient soundscapes.</p>
+                      <a href="projects/safar/index.html" class="hs5-door-cta">
+                        <span>Explore Case Study</span>
+                        <span class="hs5-door-cta-arrow" aria-hidden="true">→</span>
+                      </a>
+                    </div>
+                  </div>
+
+                  <div class="hs5-door-leaf" role="button" tabindex="0" aria-expanded="false"
+                    aria-label="Open SAFAR door">
+                    <div class="hs5-door-sheen" aria-hidden="true"></div>
+                    <div class="hs5-door-plaque">
+                      <span class="hs5-door-index">04</span>
+                      <span class="hs5-door-name">SAFAR</span>
+                    </div>
+                    <span class="hs5-door-pill hs5-cue-desktop">Hover to enter</span>
+                    <span class="hs5-door-pill hs5-cue-touch">Tap to open</span>
+                    <div class="hs5-door-hardware hs5-hw-silver" aria-hidden="true">
+                      <div class="hs5-lever-set"><span class="hs5-lever-rosette"></span><span class="hs5-lever-arm"></span></div>
+                      <div class="hs5-keyhole-plate"><span class="hs5-keyhole-slot"></span></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="hs5-door-floor-shadow" aria-hidden="true"></div>
+            </article>
+
+          </div>
+
+        </div>
+      </section>
+
+      <!-- 3. TYPOGRAPHIC IDENTITY SEQUENCE (WARM PAPER CONTRAST) -->
+      <section class="hc-identity-band" aria-label="Identity and engineering disciplines">
+        <div class="ds-container">
+          <div class="hc-role-list">
+            <div class="hc-role-row pf-reveal" style="--pf-delay: 0ms;">
+              <span class="hc-role-num">01</span>
+              <span class="hc-role-word">CS Engineer</span>
+              <span class="hc-role-tag">B.Tech CSE · KIIT Bhubaneswar (2025–2029)</span>
+            </div>
+            <div class="hc-role-row pf-reveal" style="--pf-delay: 50ms;">
+              <span class="hc-role-num">02</span>
+              <span class="hc-role-word">AI Builder</span>
+              <span class="hc-role-tag">OCR Pipelines · Structured Extraction · Agents</span>
+            </div>
+            <div class="hc-role-row pf-reveal" style="--pf-delay: 100ms;">
+              <span class="hc-role-num">03</span>
+              <span class="hc-role-word">Full-Stack Developer</span>
+              <span class="hc-role-tag">Next.js · React · Python · SQLite &amp; Supabase</span>
+            </div>
+            <div class="hc-role-row pf-reveal" style="--pf-delay: 150ms;">
+              <span class="hc-role-num">04</span>
+              <span class="hc-role-word">Tech Explorer</span>
+              <span class="hc-role-tag">GSSoC Open Source · Hackathons · Sensory UI</span>
+            </div>
+            <div class="hc-role-row pf-reveal" style="--pf-delay: 200ms;">
+              <span class="hc-role-num">05</span>
+              <span class="hc-role-word">Founder</span>
+              <span class="hc-role-tag">ALTIORA Studio · Commercial Digital Products</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. CAPABILITIES CONNECTED TO PROJECTS + VERIFIED PROOF (MUTED NEUTRAL BAND) -->
+      <section class="ds-band ds-surface-muted ds-border-top-light" id="about">
+        <div class="ds-container">
+          <div class="ds-section-header pf-reveal">
+            <div>
+              <h2 class="ds-section-title">What I build, backed by <span class="pf-em-amber">shipped systems.</span></h2>
+            </div>
+            <a href="certifications/index.html" class="ds-btn ds-btn-ghost-dark">Credentials &amp; Achievements →</a>
+          </div>
+
+          <div class="hc-cap-grid">
+            <article class="hc-cap-card pf-reveal" style="--pf-delay: 0ms;">
+              <div>
+                <h3>Document AI &amp; Extraction</h3>
+                <p>Turning messy receipts, UPI screenshots, and multi-page medical PDFs into verified relational data
+                  with <span class="pf-nowrap">human-in-the-loop</span> review queues.</p>
+              </div>
+              <div class="hc-cap-proof">
+                Proven in: <a href="projects/insureflow-ai/index.html">InsureFlow AI</a> · <a
+                  href="projects/autospend-ai/index.html">AutoSpend AI</a> · <a
+                  href="projects/civic-lens-ai/index.html">Civic Lens AI</a>
+              </div>
+            </article>
+
+            <article class="hc-cap-card pf-reveal" style="--pf-delay: 70ms;">
+              <div>
+                <h3>Full-Stack Product Workflows</h3>
+                <p>Designing customer storefronts, <span class="pf-nowrap">role-gated</span> dashboards, REST backends, and <span class="pf-nowrap">local-first</span> SQLite or
+                  Supabase stores tailored to concrete constraints.</p>
+              </div>
+              <div class="hc-cap-proof">
+                Proven in: <a href="projects/roommart/index.html">ROOMMART</a> · <a
+                  href="projects/autospend-ai/index.html">AutoSpend AI</a> · <a
+                  href="projects/event-planner/index.html">Event Planner</a>
+              </div>
+            </article>
+
+            <article class="hc-cap-card pf-reveal" style="--pf-delay: 140ms;">
+              <div>
+                <h3>Interactive &amp; Client Web Craft</h3>
+                <p>Balancing atmospheric visual storytelling with crisp corporate information architecture, brand
+                  systems, and accessible responsive interfaces.</p>
+              </div>
+              <div class="hc-cap-proof">
+                Proven in: <a href="projects/safar/index.html">SAFAR</a> · <a
+                  href="studio/index.html#dora-global-research">DORA Global Research (ALTIORA)</a>
+              </div>
+            </article>
+          </div>
+
+          <!-- Compact Verified Achievement Strip (No Fabricated Counters) -->
+          <div class="ds-proof-strip pf-reveal"
+            style="border-radius: var(--ds-radius-md); border: 1px solid var(--ds-border-dark-strong); background: #15151b;">
+            <div class="ds-proof-grid">
+              <div class="ds-proof-cell" style="padding: 1.15rem;">
+                <span class="ds-proof-kicker">1st Place</span>
+                <div class="ds-proof-headline" style="font-size: 1.05rem;">Skill Hunt</div>
+                <p class="ds-proof-sub">AutoSpend AI Tech Challenge Winner.</p>
+              </div>
+              <div class="ds-proof-cell" style="padding: 1.15rem;">
+                <span class="ds-proof-kicker">Team Lead</span>
+                <div class="ds-proof-headline" style="font-size: 1.05rem;">SIH 2026</div>
+                <p class="ds-proof-sub">Internal Round Selected (Blockchain &amp; Security).</p>
+              </div>
+              <div class="ds-proof-cell" style="padding: 1.15rem;">
+                <span class="ds-proof-kicker">Top 400</span>
+                <div class="ds-proof-headline" style="font-size: 1.05rem;">PromptWars</div>
+                <p class="ds-proof-sub">Google for Developers × Hack2Skill.</p>
+              </div>
+              <div class="ds-proof-cell" style="padding: 1.15rem;">
+                <span class="ds-proof-kicker">Open Source</span>
+                <div class="ds-proof-headline" style="font-size: 1.05rem;">GSSoC '26</div>
+                <p class="ds-proof-sub">Contributor — AI / Agent Track.</p>
+              </div>
+              <div class="ds-proof-cell" style="padding: 1.15rem;">
+                <span class="ds-proof-kicker">Client Work</span>
+                <div class="ds-proof-headline" style="font-size: 1.05rem;">doraglobal.in</div>
+                <p class="ds-proof-sub">Delivered under ALTIORA Studio.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="ds-now-box pf-reveal">
+            <div>
+              <div class="ds-kicker ds-kicker-dark" style="margin-bottom: 0.35rem;">About &amp; Technical Direction
+              </div>
+              <p style="font-size: 0.94rem; color: var(--ds-light-secondary); max-width: 74ch;">
+                I started with C and Python logic building and evolved toward <span class="pf-nowrap">full-stack</span> engineering, AI workflows, and
+                independent studio work — combining clean architecture with expressive interfaces.
+              </p>
+            </div>
+            <a href="blog/index.html" class="ds-btn ds-btn-ghost-dark">Read The Build Log →</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. THE JOURNEY — CINEMATIC TEASER (8-STEP CHOREOGRAPHED SEQUENCE + HOVER TOUR) -->
+      <section class="jn5-teaser" id="journey" aria-label="The Journey preview">
+        <div class="jn5-opening-bg jn5-teaser-bg" aria-hidden="true">
+          <img src="hero-bg.jpg" alt="" loading="lazy" width="1024" height="576" />
+          <div class="jn5-teaser-aura" aria-hidden="true"></div>
+          <div class="jn5-opening-scrim jn5-teaser-scrim"></div>
+        </div>
+
+        <div class="ds-container jn5-teaser-inner">
+          <div class="jn5-teaser-top">
+            <div class="jn5-teaser-head">
+              <div class="jn5-opening-eyebrow jn5-teaser-eyebrow">
+                <span class="jn5-dot" aria-hidden="true"></span>
+                <span>THE JOURNEY</span>
+              </div>
+              <h2 class="jn5-teaser-title">
+                <span class="jn5-line-mask"><span class="jn5-line jn5-line-1">From curiosity</span></span>
+                <span class="jn5-line-mask"><span class="jn5-line jn5-line-2">to <span class="pf-em-gold jn5-gold-reveal">shipped craft.</span></span></span>
+              </h2>
+            </div>
+
+            <a href="journey/index.html" class="ds-btn ds-btn-primary-dark jn5-teaser-cta">
+              <span>Explore the Journey</span>
+              <span class="jn5-cta-arrow" aria-hidden="true">↗</span>
             </a>
           </div>
 
-          <!-- AutoSpend AI Card -->
-          <div class="glass-card" style="padding: 2rem; display: flex; flex-direction: column; justify-content: space-between; gap: 1.5rem; border-radius: 16px;">
-            <div>
-              <div class="label-mono" style="color: var(--accent-primary); margin-bottom: 1rem; font-size: 0.75rem; text-transform: none;">02 AutoSpend AI</div>
-              <h3 style="font-family: var(--font-display); font-size: 1.5rem; font-weight: 700; color: white; margin-bottom: 1rem;">AutoSpend AI</h3>
-              <p class="text-body" style="line-height: 1.6; color: var(--text-muted); font-size: 0.95rem;">
-                AI-powered expense management that automatically categorizes transactions from receipts and text inputs with intelligent analytics.
-              </p>
-              <div class="pill-group" style="margin-top: 1rem; display: flex; flex-wrap: wrap; gap: 0.4rem;">
-                <span class="pill" style="border: 1px solid rgba(245, 158, 11, 0.3); color: var(--accent-primary); background: transparent; font-size: 0.75rem; padding: 0.25rem 0.75rem;">React</span>
-                <span class="pill" style="border: 1px solid rgba(245, 158, 11, 0.3); color: var(--accent-primary); background: transparent; font-size: 0.75rem; padding: 0.25rem 0.75rem;">FastAPI</span>
-                <span class="pill" style="border: 1px solid rgba(245, 158, 11, 0.3); color: var(--accent-primary); background: transparent; font-size: 0.75rem; padding: 0.25rem 0.75rem;">PostgreSQL</span>
-                <span class="pill" style="border: 1px solid rgba(245, 158, 11, 0.3); color: var(--accent-primary); background: transparent; font-size: 0.75rem; padding: 0.25rem 0.75rem;">AI</span>
-              </div>
-            </div>
-            <a href="projects/autospend-ai/index.html" style="color: var(--text-muted); text-decoration: none; font-family: var(--font-mono); font-size: 0.85rem; transition: color 0.3s; margin-top: 0.5rem; display: inline-flex; align-items: center; gap: 0.5rem;" onmouseover="this.style.color='var(--accent-primary)'" onmouseout="this.style.color='var(--text-muted)'">
-              View Case Study ↗
+          <div class="jn5-teaser-rule" aria-hidden="true"></div>
+
+          <nav class="jn-dial-track jn5-teaser-dial" aria-label="Six chapters preview">
+            <a href="journey/index.html#stage-01" class="jn-dial-node" data-stage="stage-01">
+              <span class="jn-dial-year">01 · 2025</span>
+              <span class="jn-dial-name">Student</span>
             </a>
+            <a href="journey/index.html#stage-02" class="jn-dial-node" data-stage="stage-02">
+              <span class="jn-dial-year">02 · 2025–26</span>
+              <span class="jn-dial-name">Developer</span>
+            </a>
+            <a href="journey/index.html#stage-03" class="jn-dial-node" data-stage="stage-03">
+              <span class="jn-dial-year">03 · 2026</span>
+              <span class="jn-dial-name">AI Builder</span>
+            </a>
+            <a href="journey/index.html#stage-04" class="jn-dial-node" data-stage="stage-04">
+              <span class="jn-dial-year">04 · 2026</span>
+              <span class="jn-dial-name">Competitor</span>
+            </a>
+            <a href="journey/index.html#stage-05" class="jn-dial-node" data-stage="stage-05">
+              <span class="jn-dial-year">05 · 2026</span>
+              <span class="jn-dial-name">Freelancer</span>
+            </a>
+            <a href="journey/index.html#stage-06" class="jn-dial-node" data-stage="stage-06">
+              <span class="jn-dial-year">06 · 2026+</span>
+              <span class="jn-dial-name">Founder</span>
+            </a>
+          </nav>
+        </div>
+      </section>
+
+      <!-- 6. ALTIORA STUDIO INTRODUCTION + DORA CLIENT PREVIEW (MATTE CHARCOAL & GOLD) -->
+      <section class="ds-band ds-surface-charcoal ds-border-top-dark">
+        <div class="ds-container ds-studio-grid">
+          <div class="pf-reveal">
+            <h2 class="ds-section-title" style="margin-bottom: 1rem;">ALTIORA — Digital Product &amp; <span class="pf-em-gold">Web Studio.</span></h2>
+            <p class="ds-lead" style="color: var(--ds-light-secondary); margin-bottom: 1rem;">
+              ALTIORA grew out of realizing many businesses—from institutional research teams to cafés and hotels—have
+              strong offline craft but outdated digital touchpoints.
+            </p>
+            <p class="ds-lead" style="color: var(--ds-light-muted); font-size: 0.95rem; margin-bottom: 1.5rem;">
+              Rather than treating studio work as another portfolio project card, ALTIORA lives in its own space focused
+              on custom websites, hospitality brand systems, menus/brochures, video assets, and AI workflow automation.
+            </p>
+            <div class="ds-tags" style="margin-bottom: 1.75rem;">
+              <span class="ds-tag-dark">Hospitality &amp; Business Websites</span>
+              <span class="ds-tag-dark">Brand Identity &amp; Menus</span>
+              <span class="ds-tag-dark">Custom Web Apps</span>
+              <span class="ds-tag-dark">AI Workflows</span>
+            </div>
+            <a href="studio/index.html" class="ds-btn ds-btn-primary-dark">Enter ALTIORA Studio →</a>
           </div>
 
+          <aside class="ds-studio-client-card pf-reveal" style="--pf-delay: 80ms;">
+            <div class="ds-studio-client-media pf-img-reveal">
+              <img src="screenshots/dora-hero.jpg"
+                alt="DORA Global Research live website hero delivered under ALTIORA Studio" loading="lazy" />
+            </div>
+            <div class="ds-studio-client-body">
+              <div
+                style="display: flex; justify-content: space-between; align-items: center; gap: 0.5rem; margin-bottom: 0.45rem;">
+                <span class="ds-kicker ds-kicker-dark" style="margin-bottom: 0;">Featured
+                  Client Work Under ALTIORA</span>
+                <span
+                  style="font-family: var(--ds-font-mono); font-size: 0.68rem; color: var(--ds-light-muted);">doraglobal.in</span>
+              </div>
+              <h3
+                style="font-family: var(--ds-font-display); font-size: 1.3rem; font-weight: 700; color: var(--ds-light); margin-bottom: 0.4rem;">
+                DORA Global Research
+              </h3>
+              <p style="font-size: 0.88rem; color: var(--ds-light-muted); line-height: 1.55; margin-bottom: 0.9rem;">
+                Delivered the digital presence for an international market research and language solutions
+                firm—organizing primary, qualitative, and quantitative methodologies alongside linguistic services.
+              </p>
+              <div
+                style="display: flex; gap: 1rem; flex-wrap: wrap; font-family: var(--ds-font-mono); font-size: 0.76rem;">
+                <a href="studio/index.html#dora-global-research" style="color: var(--ds-amber-bright); font-weight: 600;">View in
+                  Studio →</a>
+                <a href="https://www.doraglobal.in/" target="_blank" rel="noopener"
+                  style="color: var(--ds-light-secondary);">Visit Live Site ↗</a>
+              </div>
+            </div>
+          </aside>
         </div>
-        
-        <div class="reveal-up" style="text-align: center; margin-top: 4rem;">
-            <a href="projects/index.html" class="btn" style="border: 1px solid var(--border-strong); background: transparent; color: white; padding: 1rem 2rem;">View All Projects</a>
+      </section>
+
+      <!-- 7. CONTACT CTA — RECRUITERS, FOUNDERS & ALTIORA CLIENTS (DARK OBSIDIAN) -->
+      <section class="ds-band ds-surface-dark ds-border-top-dark" id="contact">
+        <div class="ds-container ds-contact-grid">
+          <div class="pf-reveal">
+            <h2 class="ds-section-title" style="color: var(--ds-light); margin-bottom: 0.85rem;">
+              Let's build something<br class="pf-br-desktop" /> <span class="pf-em-gold">clear and useful.</span>
+            </h2>
+            <p class="ds-lead" style="color: var(--ds-light-muted);">
+              Whether you're hiring for engineering roles, collaborating on an AI or web product, or looking to
+              modernize a business website with ALTIORA, reach out directly.
+            </p>
+
+            <div class="ds-pathway-stack">
+              <div class="ds-pathway-card pf-reveal" style="--pf-delay: 40ms;">
+                <h3>For Recruiters &amp; Engineering Teams</h3>
+                <p>Software engineering / AI product internships and full-stack opportunities. Grab my resume or inspect
+                  code directly.</p>
+              </div>
+              <div class="ds-pathway-card pf-reveal" style="--pf-delay: 90ms;">
+                <h3>For Founders &amp; Fellow Builders</h3>
+                <p>Hackathons, open-source agent projects, and rapid product prototyping.</p>
+              </div>
+              <div class="ds-pathway-card pf-reveal" style="--pf-delay: 140ms;">
+                <h3>For Businesses (ALTIORA Studio)</h3>
+                <p>Websites, hospitality digital branding, brochures, and custom automation systems.</p>
+              </div>
+            </div>
+
+            <div
+              style="display: flex; flex-wrap: wrap; gap: 0.85rem; margin-top: 1.5rem; font-family: var(--ds-font-mono); font-size: 0.78rem;">
+              <a href="mailto:shubham1712.sin@gmail.com"
+                style="color: var(--ds-amber-bright);">shubham1712.sin@gmail.com ↗</a>
+              <span style="color: var(--ds-light-muted);">·</span>
+              <a href="https://github.com/Shubham-singh1712" target="_blank" rel="noopener"
+                style="color: var(--ds-light-secondary);">GitHub ↗</a>
+              <span style="color: var(--ds-light-muted);">·</span>
+              <a href="https://www.linkedin.com/in/shubham-singh-579059216/" target="_blank" rel="noopener"
+                style="color: var(--ds-light-secondary);">LinkedIn ↗</a>
+              <span style="color: var(--ds-light-muted);">·</span>
+              <a href="Shubham_singh_Resume.pdf" target="_blank" rel="noopener"
+                style="color: var(--ds-light-secondary);">Resume ↗</a>
+            </div>
+          </div>
+
+          <form class="ds-contact-form pf-reveal" id="ds-contact-form" style="--pf-delay: 80ms;" novalidate>
+            <div class="ds-field-group">
+              <label for="ds-name">Your Name</label>
+              <input class="ds-input" type="text" id="ds-name" name="name" placeholder="Jane Doe" required />
+            </div>
+
+            <div class="ds-field-group">
+              <label for="ds-email">Email Address</label>
+              <input class="ds-input" type="email" id="ds-email" name="email" placeholder="you@company.com" required />
+            </div>
+
+            <div class="ds-field-group">
+              <label for="ds-intent">What brings you here?</label>
+              <select class="ds-input" id="ds-intent" name="intent">
+                <option value="Internship / Engineering Role">Internship / Engineering Role (Recruiter)</option>
+                <option value="Product / Technical Collaboration">Product / Technical Collaboration (Founder / Builder)
+                </option>
+                <option value="ALTIORA Studio Project">Website / Brand / AI Build (ALTIORA Client)</option>
+              </select>
+            </div>
+
+            <div class="ds-field-group">
+              <label for="ds-message">Message</label>
+              <textarea class="ds-input" id="ds-message" name="message" rows="4"
+                placeholder="Share a bit about the role, project, or business goal..." required></textarea>
+            </div>
+
+            <button type="submit" class="ds-btn ds-btn-primary-dark" style="width: 100%;">
+              Prepare Email Draft →
+            </button>
+            <div class="ds-form-feedback" id="ds-form-feedback" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- 8. CLEAN EDITORIAL FOOTER -->
+    <footer class="ds-footer">
+      <div class="ds-container">
+        <div class="ds-footer-grid">
+          <div class="ds-footer-col">
+            <div class="ds-nav-brand" style="margin-bottom: 0.6rem;">Shubham Singh</div>
+            <p style="font-size: 0.88rem; color: var(--ds-light-muted); max-width: 34ch; line-height: 1.55;">
+              CS undergraduate at KIIT Bhubaneswar building full-stack products, AI workflows, and digital experiences
+              at ALTIORA.
+            </p>
+          </div>
+
+          <div class="ds-footer-col">
+            <h4>Destinations</h4>
+            <ul>
+              <li><a href="#top">Home</a></li>
+              <li><a href="projects/index.html">Work Archive</a></li>
+              <li><a href="journey/index.html">Journey</a></li>
+              <li><a href="studio/index.html">ALTIORA Studio</a></li>
+            </ul>
+          </div>
+
+          <div class="ds-footer-col">
+            <h4>Journal &amp; Proof</h4>
+            <ul>
+              <li><a href="certifications/index.html">Certifications</a></li>
+              <li><a href="blog/index.html">The Build Log</a></li>
+              <li><a href="Shubham_singh_Resume.pdf" target="_blank" rel="noopener">Resume PDF ↗</a></li>
+            </ul>
+          </div>
+
+          <div class="ds-footer-col">
+            <h4>Connect</h4>
+            <ul>
+              <li><a href="mailto:shubham1712.sin@gmail.com">shubham1712.sin@gmail.com</a></li>
+              <li><a href="https://github.com/Shubham-singh1712" target="_blank" rel="noopener">GitHub ↗</a></li>
+              <li><a href="https://www.linkedin.com/in/shubham-singh-579059216/" target="_blank" rel="noopener">LinkedIn
+                  ↗</a></li>
+            </ul>
+          </div>
         </div>
 
+        <div class="ds-footer-bottom">
+          <span>EST. 2026 • STILL BUILDING • STILL LEARNING</span>
+          <span>&copy; 2026 Shubham Singh. All rights reserved.</span>
+        </div>
       </div>
-    </section>
-
-    <!-- CONTACT -->
-    <section class="section-premium" id="contact" style="text-align: center; border-bottom: none; padding-bottom: var(--space-2xl);">
-      <div class="container reveal-up">
-        <h2 class="heading-massive" style="font-size: clamp(2.5rem, 5vw, 4.5rem); margin-bottom: var(--space-md); text-transform: none; line-height: 1;">Let's build<br><span style="color: var(--accent-primary);">something<br>great.</span></h2>
-        <p class="text-body" style="margin: 0 auto var(--space-lg) auto; max-width: 600px; color: #a1a1aa;">
-          Whether it's a project collab, internship opportunity, or just a conversation about<br>AI and code. My inbox is always open.
-        </p>
-        <div class="btn-group" style="justify-content: center; margin-bottom: 4rem;">
-          <a href="mailto:shubham.sin06@gmail.com" class="btn btn-primary" style="border-radius: 8px; text-transform: none; font-weight: 600; padding: 1rem 2rem;">Say Hello →</a>
-          <a href="Shubham_singh_Resume.pdf" target="_blank" class="btn btn-secondary" style="border-radius: 8px; text-transform: none; font-weight: 600; padding: 1rem 2rem; color: white;">View Resume</a>
-        </div>
-        
-        <div style="display: flex; justify-content: center; flex-wrap: wrap; gap: 1rem; font-family: var(--font-mono); color: var(--text-muted); font-size: 0.85rem; padding: 0 1rem; margin-bottom: 2.5rem;">
-            <a href="https://www.linkedin.com/in/shubham-singh-579059216/" target="_blank" style="transition: color 0.3s;" onmouseover="this.style.color='var(--text-main)'" onmouseout="this.style.color='var(--text-muted)'">LinkedIn</a>
-            <span class="dot-separator">·</span>
-            <a href="https://github.com/Shubham-singh1712" target="_blank" style="transition: color 0.3s;" onmouseover="this.style.color='var(--text-main)'" onmouseout="this.style.color='var(--text-muted)'">GitHub</a>
-            <span class="dot-separator">·</span>
-            <a href="certifications/index.html" style="transition: color 0.3s;" onmouseover="this.style.color='var(--text-main)'" onmouseout="this.style.color='var(--text-muted)'">Certifications</a>
-        </div>
-
-        <!-- SUBTLE BOTTOM SIGNATURE -->
-        <div style="font-family: var(--font-mono); font-size: 0.75rem; letter-spacing: 0.25em; color: var(--text-faint); opacity: 0.5; text-transform: uppercase; margin-top: 1rem;">
-          EST. 2026 • STILL BUILDING • STILL LEARNING
-        </div>
-      </div>
-    </section>
+    </footer>
 
   </div>
 
-<!-- SCRIPTS -->
+  <!-- SCRIPTS -->
+  <script src="script.js"></script>
+  <script src="motion.js"></script>
+  <script>
+    (function () {
+      // Validated Contact Form (opens prefilled mailto with clear feedback)
+      const form = document.getElementById("ds-contact-form");
+      const feedback = document.getElementById("ds-form-feedback");
+      if (form && feedback) {
+        form.addEventListener("submit", (e) => {
+          e.preventDefault();
+          const name = document.getElementById("ds-name").value.trim();
+          const email = document.getElementById("ds-email").value.trim();
+          const intent = document.getElementById("ds-intent").value;
+          const message = document.getElementById("ds-message").value.trim();
 
+          if (!name || !email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) || message.length < 10) {
+            feedback.style.color = "#f87171";
+            feedback.textContent = "Please enter your name, a valid email address, and a brief message (10+ characters).";
+            return;
+          }
 
-<script>
-document.addEventListener("DOMContentLoaded", () => {
-  const metricBoxes = document.querySelectorAll('.metric-box');
-  const metricsSection = document.querySelector('.metrics-grid');
+          const subject = encodeURIComponent(`[Portfolio] ${intent} — ${name}`);
+          const body = encodeURIComponent(`From: ${name} (${email})\nInquiry Type: ${intent}\n\n${message}`);
+          feedback.style.color = "#34d399";
+          feedback.textContent = "Validation passed — opening your default email client to send to shubham1712.sin@gmail.com.";
+          window.location.href = `mailto:shubham1712.sin@gmail.com?subject=${subject}&body=${body}`;
+        });
+      }
 
-  if (metricsSection && metricBoxes.length > 0) {
-    const metricsObserver = new IntersectionObserver((entries, observer) => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          observer.unobserve(entry.target);
-          
-          metricBoxes.forEach((box, index) => {
-            // Staggered entrance
-            setTimeout(() => {
-              box.style.transition = 'opacity 600ms ease, transform 600ms ease';
-              box.style.opacity = '1';
-              box.style.transform = 'translateY(0)';
-              
-              // Start count up after entrance
-              setTimeout(() => {
-                const numEl = box.querySelector('.metric-num');
-                const target = parseInt(numEl.getAttribute('data-target'));
-                const duration = 1500; // 1.5 seconds
-                const steps = 60; // 60 fps
-                const stepTime = Math.abs(Math.floor(duration / steps));
-                let current = 0;
-                const increment = target / steps;
-                
-                const timer = setInterval(() => {
-                  current += increment;
-                  if (current >= target) {
-                    current = target;
-                    clearInterval(timer);
-                    numEl.innerText = Math.floor(current) + '+';
-                    
-                    // Micro interaction: scale and glow
-                    box.style.transition = 'transform 300ms cubic-bezier(0.175, 0.885, 0.32, 1.275), box-shadow 300ms ease';
-                    box.style.transform = 'scale(1.05)';
-                    box.style.boxShadow = '0 0 20px rgba(245, 158, 11, 0.3)'; // Orange glow
-                    
-                    setTimeout(() => {
-                      box.style.transform = 'scale(1)';
-                      box.style.boxShadow = 'none';
-                    }, 400);
-                    
-                  } else {
-                    numEl.innerText = Math.floor(current) + '+';
-                  }
-                }, stepTime);
-                
-              }, 600); // Wait for entrance animation to finish
-            }, index * 200); // 200ms stagger
-          });
+      // Hero Portrait Entrance + Subtle Pointer Depth + V5.1 Recession
+      const heroStage = document.querySelector(".hp-stage") || document.querySelector(".hv4-stage");
+      const heroSection = document.querySelector(".hp-hero") || document.querySelector(".hv4-hero");
+      const journeySection = document.getElementById("journey");
+      const journeyDial = journeySection ? journeySection.querySelector(".jn5-teaser-dial") : null;
+      const journeyNodes = journeyDial ? [...journeyDial.querySelectorAll(".jn-dial-node")] : [];
+      const reduceMotionQuery = window.matchMedia("(prefers-reduced-motion: reduce)");
+
+      if (reduceMotionQuery.matches && heroStage) {
+        heroStage.style.setProperty("--hv5-p", "0");
+      }
+
+      // Synchronize 6-step portrait hero entrance with splash dismissal
+      const enterPortraitHero = () => {
+        if (!heroSection || heroSection.classList.contains("is-hero-entered")) return;
+        if (reduceMotionQuery.matches) {
+          heroSection.classList.add("is-hero-entered");
+          return;
         }
-      });
-    }, { threshold: 0.3 });
+        window.requestAnimationFrame(() => {
+          window.requestAnimationFrame(() => {
+            heroSection.classList.add("is-hero-entered");
+          });
+        });
+      };
 
-    metricsObserver.observe(metricsSection);
-  }
-});
-</script>
-<script src="script.js"></script>
+      if (heroSection) {
+        if (!document.body.classList.contains("splash-locked")) {
+          enterPortraitHero();
+        } else {
+          const splashBodyObserver = new MutationObserver(() => {
+            if (!document.body.classList.contains("splash-locked")) {
+              enterPortraitHero();
+              splashBodyObserver.disconnect();
+            }
+          });
+          splashBodyObserver.observe(document.body, { attributes: true, attributeFilter: ["class"] });
+        }
+
+        // Individual Paper Page-Turn Sequence Over Stationary Spiral Notepad
+        const notepadEl = document.getElementById("hp-notepad");
+        const turnPage = document.getElementById("hp-notepad-turn-page");
+        const frontText = document.getElementById("hp-notepad-front");
+        const baseText = document.getElementById("hp-notepad-base");
+        if (notepadEl && turnPage && frontText && baseText) {
+          const roles = ["Developer", "AI Builder", "Product Creator", "Founder"];
+          if (reduceMotionQuery.matches) {
+            frontText.textContent = roles[0];
+            baseText.textContent = roles[1];
+          } else {
+            let roleIdx = 0;
+            let holdTimer = 0;
+            let fallbackTimer = 0;
+            let turning = false;
+
+            frontText.textContent = roles[0];
+            baseText.textContent = roles[1];
+
+            const turnDurationMs = 960;
+            const holdDurationMs = 2150;
+
+            const finishTurn = (nextIdx) => {
+              if (!turning) return;
+              turning = false;
+              window.clearTimeout(fallbackTimer);
+              roleIdx = nextIdx;
+              frontText.textContent = roles[roleIdx];
+              notepadEl.classList.remove("is-turning");
+
+              window.requestAnimationFrame(() => {
+                baseText.textContent = roles[(roleIdx + 1) % roles.length];
+              });
+              scheduleNextTurn(holdDurationMs);
+            };
+
+            const scheduleNextTurn = (delay) => {
+              holdTimer = window.setTimeout(() => {
+                if (turning) return;
+                const nextIdx = (roleIdx + 1) % roles.length;
+                baseText.textContent = roles[nextIdx];
+                turning = true;
+                notepadEl.classList.add("is-turning");
+
+                const onAnimEnd = (e) => {
+                  if (e.target !== turnPage) return;
+                  turnPage.removeEventListener("animationend", onAnimEnd);
+                  finishTurn(nextIdx);
+                };
+                turnPage.addEventListener("animationend", onAnimEnd);
+                fallbackTimer = window.setTimeout(() => {
+                  turnPage.removeEventListener("animationend", onAnimEnd);
+                  finishTurn(nextIdx);
+                }, turnDurationMs + 80);
+              }, delay);
+            };
+
+            scheduleNextTurn(1650);
+            window.addEventListener("pagehide", () => {
+              window.clearTimeout(holdTimer);
+              window.clearTimeout(fallbackTimer);
+            }, { once: true });
+          }
+        }
+
+        // Interactive monochrome-to-colour portrait spotlight (hero stage remains stationary)
+        if (!reduceMotionQuery.matches && window.matchMedia("(pointer: fine)").matches) {
+          const portraitStage = document.getElementById("hp-portrait-stage");
+          const portraitWrap = document.getElementById("hp-portrait-wrap");
+          if (portraitStage && portraitWrap) {
+            let colorActive = false;
+            let goalX = 0;
+            let goalY = 0;
+            let curX = 0;
+            let curY = 0;
+            let maskRaf = 0;
+
+            const updateMaskCoords = (clientX, clientY, immediate) => {
+              const r = portraitWrap.getBoundingClientRect();
+              goalX = clientX - r.left;
+              goalY = clientY - r.top;
+              if (immediate) {
+                curX = goalX;
+                curY = goalY;
+                portraitWrap.style.setProperty("--hp-cx", `${curX.toFixed(1)}px`);
+                portraitWrap.style.setProperty("--hp-cy", `${curY.toFixed(1)}px`);
+              }
+            };
+
+            const animateMask = () => {
+              curX += (goalX - curX) * 0.24;
+              curY += (goalY - curY) * 0.24;
+              portraitWrap.style.setProperty("--hp-cx", `${curX.toFixed(1)}px`);
+              portraitWrap.style.setProperty("--hp-cy", `${curY.toFixed(1)}px`);
+              if (colorActive || Math.abs(goalX - curX) > 0.3 || Math.abs(goalY - curY) > 0.3) {
+                maskRaf = window.requestAnimationFrame(animateMask);
+              } else {
+                maskRaf = 0;
+              }
+            };
+
+            portraitStage.addEventListener("pointerenter", (e) => {
+              colorActive = true;
+              updateMaskCoords(e.clientX, e.clientY, true);
+              portraitStage.classList.add("is-color-active");
+              if (!maskRaf) {
+                maskRaf = window.requestAnimationFrame(animateMask);
+              }
+            }, { passive: true });
+
+            portraitStage.addEventListener("pointermove", (e) => {
+              if (!colorActive) {
+                colorActive = true;
+                updateMaskCoords(e.clientX, e.clientY, true);
+                portraitStage.classList.add("is-color-active");
+              } else {
+                updateMaskCoords(e.clientX, e.clientY, false);
+              }
+              if (!maskRaf) {
+                maskRaf = window.requestAnimationFrame(animateMask);
+              }
+            }, { passive: true });
+
+            portraitStage.addEventListener("pointerleave", () => {
+              colorActive = false;
+              portraitStage.classList.remove("is-color-active");
+            }, { passive: true });
+          }
+        }
+      }
+
+      // Homepage Journey Teaser: coordinated scene entrance + one-time auto hover tour
+      let journeyIntroCompleted = reduceMotionQuery.matches;
+      let journeyIntroTimer = null;
+
+      const clearJourneyIntroHover = () => {
+        journeyNodes.forEach((n) => n.classList.remove("is-intro-hover"));
+      };
+
+      const stopJourneyIntroTour = () => {
+        if (journeyIntroTimer) {
+          window.clearTimeout(journeyIntroTimer);
+          journeyIntroTimer = null;
+        }
+        clearJourneyIntroHover();
+        journeyIntroCompleted = true;
+      };
+
+      const startJourneyIntroTourOnce = () => {
+        if (journeyIntroCompleted || !journeyNodes.length) return;
+        journeyIntroCompleted = true;
+
+        let step = 0;
+        const stepDelayMs = 260;
+        const finalHoldMs = 300;
+
+        const advance = () => {
+          clearJourneyIntroHover();
+          if (step < journeyNodes.length) {
+            journeyNodes[step].classList.add("is-intro-hover");
+            const dwell = step === journeyNodes.length - 1 ? finalHoldMs : stepDelayMs;
+            step += 1;
+            journeyIntroTimer = window.setTimeout(advance, dwell);
+          } else {
+            stopJourneyIntroTour();
+          }
+        };
+
+        // Run step 8 right after divider draw + 6-box sequential entrance complete (~1720ms)
+        journeyIntroTimer = window.setTimeout(advance, 1720);
+      };
+
+      const triggerJourneyScene = () => {
+        if (!journeySection || journeySection.classList.contains("is-scene-visible")) return;
+        journeySection.classList.add("is-scene-visible");
+        startJourneyIntroTourOnce();
+      };
+
+      if (journeySection) {
+        if (journeyDial) {
+          journeyDial.addEventListener("pointerover", stopJourneyIntroTour, { once: true });
+          journeyDial.addEventListener("focusin", stopJourneyIntroTour, { once: true });
+          journeyDial.addEventListener("click", stopJourneyIntroTour, { once: true });
+        }
+
+        if (reduceMotionQuery.matches || !("IntersectionObserver" in window)) {
+          journeySection.classList.add("is-scene-visible");
+        } else {
+          const journeyObserver = new IntersectionObserver(
+            (entries, obs) => {
+              if (entries.some((entry) => entry.isIntersecting)) {
+                triggerJourneyScene();
+                obs.unobserve(journeySection);
+              }
+            },
+            { threshold: 0.14 }
+          );
+          journeyObserver.observe(journeySection);
+        }
+      }
+
+      let scrollRaf = 0;
+      const runUnifiedScrollFrame = () => {
+        scrollRaf = 0;
+        if (!reduceMotionQuery.matches && heroStage && heroSection) {
+          const isDesktopSticky = window.innerWidth > 960;
+          const span = isDesktopSticky
+            ? Math.max(heroSection.offsetHeight - heroStage.offsetHeight * 0.45, 300)
+            : Math.max(heroSection.offsetHeight * 0.6, 260);
+          const progress = Math.min(Math.max(window.scrollY / span, 0), 1);
+          heroStage.style.setProperty("--hv5-p", progress.toFixed(4));
+          heroStage.classList.toggle("is-scrolling", window.scrollY > 4);
+        }
+
+        // Restrained sunset background depth parallax + graceful scroll-away recession inside #journey
+        if (!reduceMotionQuery.matches && journeySection) {
+          const r = journeySection.getBoundingClientRect();
+          const vh = window.innerHeight || 900;
+          if (r.top < vh * 0.92 && r.bottom > 0 && !journeySection.classList.contains("is-scene-visible")) {
+            triggerJourneyScene();
+          }
+          if (r.bottom > 0 && r.top < vh) {
+            const centerOffset = (r.top + r.height * 0.5 - vh * 0.5) / (vh * 0.5 + r.height * 0.5);
+            const py = Math.max(Math.min(centerOffset * -14, 14), -14);
+            const exitFade = r.top < 0 ? Math.min(Math.abs(r.top) / Math.max(r.height, 200), 1) * 0.28 : 0;
+            journeySection.style.setProperty("--jn-parallax-y", `${py.toFixed(2)}px`);
+            journeySection.style.setProperty("--jn-exit-dim", exitFade.toFixed(3));
+          }
+        }
+      };
+
+      const scheduleScrollFrame = () => {
+        if (!scrollRaf) {
+          scrollRaf = window.requestAnimationFrame(runUnifiedScrollFrame);
+        }
+      };
+
+      runUnifiedScrollFrame();
+      window.addEventListener("scroll", scheduleScrollFrame, { passive: true });
+      window.addEventListener("resize", scheduleScrollFrame, { passive: true });
+
+      // Four Doors Interactive Controller (Touch tap-open, Escape/Outside close, Desktop click-safety)
+      const doorPortals = [...document.querySelectorAll(".hs5-door-portal")];
+      if (doorPortals.length) {
+        const closeAllDoors = (exceptPortal) => {
+          doorPortals.forEach((p) => {
+            if (p !== exceptPortal) {
+              p.classList.remove("is-open");
+              const leaf = p.querySelector(".hs5-door-leaf");
+              if (leaf) leaf.setAttribute("aria-expanded", "false");
+            }
+          });
+        };
+
+        doorPortals.forEach((portal) => {
+          const leaf = portal.querySelector(".hs5-door-leaf");
+          const closeBtn = portal.querySelector(".hs5-door-close");
+          if (!leaf) return;
+
+          const toggleDoor = (e) => {
+            e.preventDefault();
+            e.stopPropagation();
+            const willOpen = !portal.classList.contains("is-open");
+            closeAllDoors(portal);
+            portal.classList.toggle("is-open", willOpen);
+            leaf.setAttribute("aria-expanded", String(willOpen));
+          };
+
+          leaf.addEventListener("click", toggleDoor);
+          leaf.addEventListener("keydown", (e) => {
+            if (e.key === "Enter" || e.key === " ") {
+              toggleDoor(e);
+            }
+          });
+
+          if (closeBtn) {
+            closeBtn.addEventListener("click", (e) => {
+              e.preventDefault();
+              e.stopPropagation();
+              portal.classList.remove("is-open");
+              leaf.setAttribute("aria-expanded", "false");
+            });
+          }
+        });
+
+        document.addEventListener("click", (e) => {
+          if (!e.target.closest(".hs5-door-portal")) {
+            closeAllDoors(null);
+          }
+        });
+
+        document.addEventListener("keydown", (e) => {
+          if (e.key === "Escape") closeAllDoors(null);
+        });
+      }
+    })();
+  </script>
 </body>
 
 </html>

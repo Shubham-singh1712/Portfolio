@@ -1,0 +1,385 @@
+/* ==========================================================================
+   PHASE 5 — EDITORIAL JOURNEY TIMELINE STYLESHEET
+   Horizontal chapter/year dial on desktop + accessible evidence timeline.
+   100% readable without JavaScript. Built on ../design-system.css.
+   ========================================================================== */
+
+.jn-body {
+  background:
+    linear-gradient(180deg, #0a0a0d 0%, #0b0b0f 32%, #0e0e14 70%, #09090d 100%);
+  color: var(--ds-light);
+}
+
+.jn-body::before {
+  display: none;
+}
+
+/* Reuse exact homepage .jn5-opening visual treatment below fixed navbar */
+.jn-body .jn5-opening {
+  padding-top: var(--nav-height);
+  min-height: calc(clamp(320px, 46svh, 460px) + var(--nav-height));
+}
+
+/* Subtle film grain on timeline below opening */
+.jn-timeline-band::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.028;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  z-index: 0;
+}
+
+.jn-timeline-band > .ds-container {
+  position: relative;
+  z-index: 1;
+}
+
+/* Horizontal Interactive Chapter Navigation (Intro Hover Tour + Scroll-Linked Active State) */
+.jn-dial-bar {
+  position: sticky;
+  top: var(--nav-height);
+  z-index: 90;
+  background: rgba(10, 10, 13, 0.88);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+  padding: 0.5rem 0;
+}
+
+.jn-dial-track {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 0.45rem;
+}
+
+.jn-dial-node {
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  gap: 0.12rem;
+  padding: 0.52rem 0.72rem;
+  border-radius: 6px;
+  background: rgba(255, 255, 255, 0.02);
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  color: var(--ds-light);
+  white-space: nowrap;
+  transition:
+    border-color 240ms cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 240ms cubic-bezier(0.22, 1, 0.36, 1),
+    color 240ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Smooth amber surface tint layer for pointer hover, guided intro hover, and scroll-active states */
+.jn-dial-node::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(245, 158, 11, 0.16) 0%, rgba(245, 158, 11, 0.08) 100%);
+  opacity: 0;
+  transition: opacity 240ms cubic-bezier(0.22, 1, 0.36, 1);
+  pointer-events: none;
+  z-index: 0;
+}
+
+.jn-dial-node::after {
+  content: "";
+  position: absolute;
+  left: 14%;
+  right: 14%;
+  bottom: 0;
+  height: 2px;
+  border-radius: 999px;
+  background: var(--ds-amber-bright);
+  opacity: 0;
+  transform: scaleX(0.45);
+  transition:
+    opacity 220ms cubic-bezier(0.22, 1, 0.36, 1),
+    transform 240ms cubic-bezier(0.22, 1, 0.36, 1);
+  pointer-events: none;
+  z-index: 2;
+}
+
+.jn-dial-year,
+.jn-dial-name {
+  position: relative;
+  z-index: 1;
+}
+
+.jn-dial-year {
+  font-family: var(--ds-font-mono);
+  font-size: 0.62rem;
+  color: rgba(245, 158, 11, 0.72);
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  transition: color 220ms ease;
+}
+
+.jn-dial-name {
+  font-family: var(--ds-font-display);
+  font-size: 0.86rem;
+  font-weight: 700;
+  color: rgba(241, 240, 236, 0.68);
+  transition: color 220ms ease;
+}
+
+/* Reusable hover visual treatment shared by real mouse hover, automated intro hover, and active chapter */
+.jn-dial-node:hover,
+.jn-dial-node.is-intro-hover,
+.jn-dial-track:not(.is-intro-running) .jn-dial-node.is-active {
+  border-color: rgba(245, 158, 11, 0.56);
+  box-shadow:
+    0 8px 24px -14px rgba(245, 158, 11, 0.48),
+    inset 0 1px 0 rgba(251, 191, 36, 0.18);
+}
+
+.jn-dial-node:hover::before,
+.jn-dial-node.is-intro-hover::before,
+.jn-dial-track:not(.is-intro-running) .jn-dial-node.is-active::before {
+  opacity: 1;
+}
+
+.jn-dial-node:hover::after,
+.jn-dial-node.is-intro-hover::after,
+.jn-dial-track:not(.is-intro-running) .jn-dial-node.is-active::after {
+  opacity: 1;
+  transform: scaleX(1);
+}
+
+.jn-dial-node:hover .jn-dial-year,
+.jn-dial-node.is-intro-hover .jn-dial-year,
+.jn-dial-track:not(.is-intro-running) .jn-dial-node.is-active .jn-dial-year {
+  color: var(--ds-amber-bright);
+}
+
+.jn-dial-node:hover .jn-dial-name,
+.jn-dial-node.is-intro-hover .jn-dial-name,
+.jn-dial-track:not(.is-intro-running) .jn-dial-node.is-active .jn-dial-name {
+  color: #ffffff;
+}
+
+/* Timeline Spine & Flowing Editorial Chapters */
+.jn-timeline-band {
+  position: relative;
+  overflow-x: clip;
+  padding: clamp(2rem, 4.5vw, 3.5rem) 0 clamp(3.5rem, 6vw, 5rem);
+  background:
+    radial-gradient(ellipse 62% 24% at 50% 6%, rgba(245, 158, 11, 0.05), transparent 72%),
+    radial-gradient(ellipse 48% 22% at 84% 52%, rgba(245, 158, 11, 0.04), transparent 70%),
+    radial-gradient(ellipse 52% 24% at 18% 88%, rgba(245, 158, 11, 0.045), transparent 72%);
+}
+
+.jn-timeline-band::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  opacity: 0.35;
+  background: radial-gradient(ellipse 70% 32% at 50% 10%, rgba(245, 158, 11, 0.055), transparent 72%);
+  transition: opacity 900ms var(--ds-ease);
+}
+
+.jn-timeline-band.is-lit::after {
+  opacity: 1;
+}
+
+.jn-spine {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: clamp(2.5rem, 5vw, 4rem);
+}
+
+.jn-chapter-card {
+  background: transparent;
+  border: none;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 0;
+  padding: clamp(2rem, 4vw, 3rem) 0 0;
+  box-shadow: none;
+  display: grid;
+  grid-template-columns: 1.04fr 0.96fr;
+  gap: clamp(1.5rem, 3.5vw, 3rem);
+  align-items: start;
+  scroll-margin-top: calc(var(--nav-height) + 88px);
+}
+
+.jn-chapter-card:first-child {
+  border-top: none;
+  padding-top: 0;
+}
+
+.jn-chapter-head {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 0.75rem;
+}
+
+.jn-chapter-num {
+  font-family: var(--ds-font-mono);
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 0.28rem 0.65rem;
+  border-radius: 999px;
+  background: rgba(245, 158, 11, 0.14);
+  border: 1px solid rgba(245, 158, 11, 0.35);
+  color: var(--ds-amber-bright);
+}
+
+.jn-chapter-period {
+  font-family: var(--ds-font-mono);
+  font-size: 0.72rem;
+  color: var(--ds-amber-bright);
+  font-weight: 600;
+}
+
+.jn-chapter-title {
+  font-family: var(--ds-font-display);
+  font-size: clamp(1.45rem, 2.4vw, 2rem);
+  font-weight: 700;
+  color: var(--ds-light);
+  line-height: 1.1;
+  margin-bottom: 0.65rem;
+}
+
+.jn-chapter-copy {
+  font-size: 0.94rem;
+  line-height: 1.65;
+  color: var(--ds-light-secondary);
+  margin-bottom: 1rem;
+}
+
+.jn-lessons-box {
+  background: #101014;
+  border-left: 3px solid var(--ds-amber-bright);
+  padding: 0.85rem 1rem;
+  border-radius: 0 var(--ds-radius-sm) var(--ds-radius-sm) 0;
+  font-size: 0.86rem;
+  color: var(--ds-light-secondary);
+  line-height: 1.5;
+  margin-bottom: 1rem;
+}
+
+/* Evidence Column */
+.jn-evidence-col {
+  background: rgba(255, 255, 255, 0.02);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: var(--ds-radius-md);
+  padding: 1.15rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+}
+
+.jn-evidence-label {
+  font-family: var(--ds-font-mono);
+  font-size: 0.68rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--ds-light-muted);
+}
+
+.jn-evidence-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.75rem;
+}
+
+.jn-proof-thumb {
+  border-radius: var(--ds-radius-sm);
+  overflow: hidden;
+  border: 1px solid var(--ds-border-dark-strong);
+  background: #18181d;
+}
+
+.jn-proof-thumb img {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  object-position: top center;
+}
+
+.jn-proof-cap {
+  padding: 0.45rem 0.65rem;
+  font-family: var(--ds-font-mono);
+  font-size: 0.66rem;
+  color: var(--ds-light);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.jn-evidence-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.jn-evidence-item {
+  background: #17171c;
+  border: 1px solid var(--ds-border-dark);
+  border-radius: var(--ds-radius-sm);
+  padding: 0.65rem 0.85rem;
+  font-size: 0.84rem;
+  color: var(--ds-light);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.jn-evidence-item a {
+  font-family: var(--ds-font-mono);
+  font-size: 0.72rem;
+  color: var(--ds-amber-bright);
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.jn-dial-track > *,
+.jn-chapter-card > *,
+.jn-evidence-grid > * {
+  min-width: 0;
+}
+
+@media (max-width: 1024px) {
+  .jn-dial-track {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .jn-chapter-card {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .jn-dial-bar {
+    position: static;
+  }
+
+  .jn-dial-track {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .jn-dial-node {
+    min-height: 44px;
+    justify-content: center;
+  }
+
+  .jn-evidence-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .jn-dial-node,
+  .jn-dial-node::before,
+  .jn-dial-node::after {
+    transition: none !important;
+  }
+}

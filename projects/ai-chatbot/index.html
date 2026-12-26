@@ -3,192 +3,80 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>AI Chatbot | Shubham Singh</title>
+  <title>AI Chatbot System — Archive Details | Shubham Singh</title>
+  <meta name="description" content="AI Chatbot System — Context-aware conversational workspace with React, Node.js, and Express." />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%2309090b'/><text x='50%25' y='65%25' text-anchor='middle' font-size='56' font-family='sans-serif' font-weight='bold' fill='%23f59e0b'>S</text></svg>" />
   <link rel="stylesheet" href="../../styles.css" />
-
-  <!-- Primary Meta Tags -->
-  <meta name="title" content="Shubham Singh | Premium AI Engineer">
-  <meta name="description" content="Computer Science Engineering student at KIIT Bhubaneswar building AI-powered applications.">
-  
-  <!-- Open Graph / Facebook -->
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://shubham1712portfolio.vercel.app/">
-  <meta property="og:title" content="Shubham Singh | Premium AI Engineer">
-  <meta property="og:description" content="Computer Science Engineering student at KIIT Bhubaneswar building AI-powered applications.">
-  <meta property="og:image" content="https://shubham1712portfolio.vercel.app/avatar.jpg">
-
-  <!-- Twitter -->
-  <meta property="twitter:card" content="summary_large_image">
-  <meta property="twitter:url" content="https://shubham1712portfolio.vercel.app/">
-  <meta property="twitter:title" content="Shubham Singh | Premium AI Engineer">
-  <meta property="twitter:description" content="Computer Science Engineering student at KIIT Bhubaneswar building AI-powered applications.">
-  <meta property="twitter:image" content="https://shubham1712portfolio.vercel.app/avatar.jpg">
-
+  <link rel="stylesheet" href="../../design-system.css" />
+  <link rel="stylesheet" href="../projects-editorial.css" />
 </head>
-<body>
+<body class="ds-surface-dark">
 
-  <!-- GLOBAL NAVIGATION -->
-  <nav class="nav-premium">
-    <div class="container">
-      <a href="../../index.html" class="nav-logo">S.Singh</a>
-      <div class="nav-links">
-        <a href="../../index.html#about">About</a>
-        <a href="../../certifications/index.html">Certifications</a>
-        <a href="../../projects/index.html">Projects</a>
-        <a href="../../journey/index.html">Journey</a>
-        <a href="../../blog/index.html">Blog</a>
-        <a href="../../index.html#contact">Contact</a>
+  <nav class="ds-nav" aria-label="Primary Navigation">
+    <div class="ds-container ds-nav-inner">
+      <a href="../../index.html#top" class="ds-nav-brand">S.Singh</a>
+      <div class="ds-nav-links">
+        <a href="../../index.html#top" class="ds-nav-link">Home</a>
+        <a href="../index.html" class="ds-nav-link is-active">Work</a>
+        <a href="../../journey/index.html" class="ds-nav-link">Journey</a>
+        <a href="../../studio/index.html" class="ds-nav-link is-studio">Studio</a>
+        <div class="ds-more-wrap">
+          <button type="button" class="ds-more-btn" id="ds-more-toggle" aria-expanded="false" aria-controls="ds-more-menu">More ▾</button>
+          <div class="ds-more-menu" id="ds-more-menu" role="menu">
+            <a href="../../certifications/index.html" class="ds-more-item" role="menuitem"><span>Certifications</span><span class="ds-more-tag">Proof</span></a>
+            <a href="../../blog/index.html" class="ds-more-item" role="menuitem"><span>The Build Log</span><span class="ds-more-tag">Notes</span></a>
+            <a href="../../index.html#about" class="ds-more-item" role="menuitem"><span>About</span><span class="ds-more-tag">Bio</span></a>
+            <a href="../../index.html#contact" class="ds-more-item" role="menuitem"><span>Contact</span><span class="ds-more-tag">3 Paths</span></a>
+          </div>
+        </div>
       </div>
-      <div style="display: flex; align-items: center; gap: 1rem;">
-        <a href="../../Shubham_singh_Resume.pdf" target="_blank" class="nav-resume-btn">Resume ↗</a>
-        <button class="menu-toggle" aria-label="Toggle Menu">
-          <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <line x1="3" y1="12" x2="21" y2="12"></line>
-            <line x1="3" y1="6" x2="21" y2="6"></line>
-            <line x1="3" y1="18" x2="21" y2="18"></line>
+      <div class="ds-nav-actions">
+        <a href="../../Shubham_singh_Resume.pdf" target="_blank" rel="noopener" class="ds-nav-resume">Resume ↗</a>
+        <button type="button" class="ds-menu-toggle menu-toggle" aria-label="Toggle Mobile Menu" aria-expanded="false" aria-controls="ds-mobile-drawer">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line>
           </svg>
         </button>
       </div>
     </div>
   </nav>
 
-  <!-- MOBILE MENU OVERLAY -->
-  <div class="mobile-menu-overlay">
-      <div class="mobile-nav-links">
-        <a href="../../index.html#about">About</a>
-        <a href="../../certifications/index.html">Certifications</a>
-        <a href="../../projects/index.html">Projects</a>
-        <a href="../../journey/index.html">Journey</a>
-        <a href="../../blog/index.html">Blog</a>
-        <a href="../../index.html#contact">Contact</a>
-        <a href="../../Shubham_singh_Resume.pdf" target="_blank" style="color: var(--accent-primary);">Resume ↗</a>
-      </div>
+  <div class="ds-mobile-drawer mobile-menu-overlay" id="ds-mobile-drawer">
+    <div class="ds-mobile-list">
+      <a href="../../index.html#top"><span>Home</span><span class="ds-mobile-num">01</span></a>
+      <a href="../index.html"><span>Work</span><span class="ds-mobile-num">02</span></a>
+      <a href="../../journey/index.html"><span>Journey</span><span class="ds-mobile-num">03</span></a>
+      <a href="../../studio/index.html" style="color: var(--ds-amber-bright);"><span>ALTIORA Studio</span><span class="ds-mobile-num">04</span></a>
+      <a href="../../certifications/index.html"><span>Certifications</span><span class="ds-mobile-num">05</span></a>
+      <a href="../../blog/index.html"><span>The Build Log</span><span class="ds-mobile-num">06</span></a>
+      <a href="../../index.html#about"><span>About</span><span class="ds-mobile-num">07</span></a>
+      <a href="../../index.html#contact"><span>Contact</span><span class="ds-mobile-num">08</span></a>
+    </div>
+    <div style="padding-top: 1.5rem;">
+      <a href="../../Shubham_singh_Resume.pdf" target="_blank" rel="noopener" class="ds-btn ds-btn-primary-dark" style="width: 100%;">Open Resume PDF ↗</a>
+    </div>
   </div>
 
-
-  <!-- HERO SECTION -->
-  <section class="section-premium" style="padding-top: calc(var(--nav-height) + 4rem); padding-bottom: 2rem;">
-    <div class="container text-center reveal-up">
-      <a href="../index.html" style="display: inline-flex; justify-content: center; align-items: center; gap: 0.5rem; color: var(--text-muted); text-decoration: none; font-family: var(--font-mono); font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 2rem; transition: color 0.3s;" onmouseover="this.style.color='var(--accent-primary)'" onmouseout="this.style.color='var(--text-muted)'">
-        ← Back to Projects
-      </a>
-      <h1 class="heading-massive" style="font-size: clamp(2.5rem, 5vw, 4.5rem); margin-bottom: 1rem; text-transform: none;">AI Chatbot</h1>
-      <h3 style="font-family: var(--font-display); font-size: 1.5rem; color: var(--accent-primary); margin-bottom: 1.5rem;">Conversational AI Assistant</h3>
-      <p class="text-body" style="font-size: 1.15rem; max-width: 800px; margin-bottom: 2rem; line-height: 1.8;">
-        Advanced conversational assistant capable of understanding natural language queries, executing API calls, and maintaining long-term context.
-      </p>
-      
-      <div class="btn-group" style="gap: 1.5rem;">
-        <a href="https://github.com/Shubham-singh1712/chatbot" target="_blank" class="btn" style="background: var(--accent-primary); color: #000; border-radius: 8px; font-weight: 600; padding: 1rem 2rem; border: none;">View Source</a>
-        <a href="#" target="_blank" class="btn" style="background: transparent; color: white; border: 1px solid var(--border-strong); border-radius: 8px; padding: 1rem 2rem;">Live Demo</a>
+  <main class="p2-archive-main">
+    <div class="ds-container">
+      <div id="cs-dynamic-mount" data-project-id="ai-chatbot">
+        <noscript>Please enable JavaScript to view project details.</noscript>
       </div>
     </div>
-  </section>
+  </main>
 
-  <!-- CONTENT -->
-  <section class="section-premium" style="padding-top: 0;">
-    <div class="container">
-      <div style="display: grid; grid-template-columns: 2fr 1fr; gap: 2rem; align-items: start;">
-        
-        <!-- Main Column -->
-        <div style="display: flex; flex-direction: column; gap: 2rem;">
-          
-          <div class="glass-card reveal-up">
-            <h2 class="heading-section" style="font-size: 1.5rem; margin-bottom: 1rem; color: white;">Problem Statement</h2>
-            <p class="text-body" style="line-height: 1.8;">Building conversational interfaces from scratch that feel natural and remember previous interactions is a technical hurdle without relying entirely on modern heavy frameworks.</p>
-          </div>
-          
-          <div class="glass-card reveal-up">
-            <h2 class="heading-section" style="font-size: 1.5rem; margin-bottom: 1rem; color: white;">Solution</h2>
-            <p class="text-body" style="line-height: 1.8;">Integrated state-of-the-art LLMs with a custom context-management system to provide a seamless chat experience capable of deep technical Q&A.</p>
-          </div>
-
-          <div class="glass-card reveal-up">
-            <h2 class="heading-section" style="font-size: 1.5rem; margin-bottom: 1rem; color: white;">Key Features</h2>
-            <ul style="list-style: none; padding: 0; display: flex; flex-direction: column; gap: 0.75rem;">
-        <li style="display: flex; align-items: start; gap: 0.75rem;">
-          <span style="color: var(--accent-primary);">✦</span>
-          <span class="text-body">Persistent Memory & Context</span>
-        </li>
-        <li style="display: flex; align-items: start; gap: 0.75rem;">
-          <span style="color: var(--accent-primary);">✦</span>
-          <span class="text-body">External API Tool Execution</span>
-        </li>
-        <li style="display: flex; align-items: start; gap: 0.75rem;">
-          <span style="color: var(--accent-primary);">✦</span>
-          <span class="text-body">Streaming Responses</span>
-        </li>
-        <li style="display: flex; align-items: start; gap: 0.75rem;">
-          <span style="color: var(--accent-primary);">✦</span>
-          <span class="text-body">Technical Q&A Capabilities</span>
-        </li></ul>
-          </div>
-
-          <div class="glass-card reveal-up">
-            <h2 class="heading-section" style="font-size: 1.5rem; margin-bottom: 1.5rem; color: white;">Development Journey</h2>
-            <div style="padding-left: 1rem; border-left: 2px solid var(--border-strong); display: flex; flex-direction: column; gap: 1.5rem;">
-              
-        <div style="position: relative;">
-          <div style="position: absolute; left: calc(-1rem - 7px); top: 5px; width: 12px; height: 12px; border-radius: 50%; background: var(--accent-primary);"></div>
-          <p class="text-body" style="font-weight: 600; color: white; margin: 0;">Basic Rule-Based Bot</p>
-        </div>
-        <div style="position: relative;">
-          <div style="position: absolute; left: calc(-1rem - 7px); top: 5px; width: 12px; height: 12px; border-radius: 50%; background: var(--accent-primary);"></div>
-          <p class="text-body" style="font-weight: 600; color: white; margin: 0;">OpenAI API Integration</p>
-        </div>
-        <div style="position: relative;">
-          <div style="position: absolute; left: calc(-1rem - 7px); top: 5px; width: 12px; height: 12px; border-radius: 50%; background: var(--accent-primary);"></div>
-          <p class="text-body" style="font-weight: 600; color: white; margin: 0;">Conversation Memory State</p>
-        </div>
-        <div style="position: relative;">
-          <div style="position: absolute; left: calc(-1rem - 7px); top: 5px; width: 12px; height: 12px; border-radius: 50%; background: var(--accent-primary);"></div>
-          <p class="text-body" style="font-weight: 600; color: white; margin: 0;">Prompt Engineering</p>
-        </div>
-        <div style="position: relative;">
-          <div style="position: absolute; left: calc(-1rem - 7px); top: 5px; width: 12px; height: 12px; border-radius: 50%; background: var(--accent-primary);"></div>
-          <p class="text-body" style="font-weight: 600; color: white; margin: 0;">Context Handling System</p>
-        </div>
-        <div style="position: relative;">
-          <div style="position: absolute; left: calc(-1rem - 7px); top: 5px; width: 12px; height: 12px; border-radius: 50%; background: var(--accent-primary);"></div>
-          <p class="text-body" style="font-weight: 600; color: white; margin: 0;">Modern LLM Assistant Deployment</p>
-        </div>
-            </div>
-          </div>
-
-        </div>
-
-        <!-- Sidebar -->
-        <div style="position: sticky; top: calc(var(--nav-height) + 2rem);">
-          <div class="glass-card reveal-up">
-            <h3 style="font-family: var(--font-mono); color: var(--accent-primary); letter-spacing: 0.1em; text-transform: uppercase; font-size: 0.85rem; margin-bottom: 1rem;">Tech Stack</h3>
-            <div class="pill-group" style="gap: 0.5rem; display: flex; flex-wrap: wrap;">
-              <span class="pill">React</span><span class="pill">Node.js</span><span class="pill">OpenAI API</span><span class="pill">Context API</span>
-            </div>
-          </div>
-        </div>
-
+  <footer class="ds-footer">
+    <div class="ds-container">
+      <div class="ds-footer-bottom" style="padding-top: 0;">
+        <span>EST. 2026 • STILL BUILDING • STILL LEARNING</span>
+        <a href="../index.html" style="color: var(--ds-amber-bright);">← Back to Work Archive</a>
       </div>
-    </div>
-  </section>
-
-  <!-- GLOBAL FOOTER -->
-  <footer class="footer-premium" style="border-top: 1px solid var(--border-subtle); padding: 4rem 0; margin-top: 4rem;">
-    <div class="container">
-      <div class="bento-grid-2" style="gap: 2rem; margin-bottom: 2rem;">
-        <div>
-          <h3 style="font-family: var(--font-display); font-size: 1.5rem; font-weight: 600; color: white; margin-bottom: 0.5rem;">Shubham Singh</h3>
-          <p class="text-body" style="font-size: 0.95rem;">Building AI-powered products and intelligent systems.</p>
-        </div>
-        <div style="display: flex; gap: 2rem;">
-          <a href="https://github.com/Shubham-singh1712" class="text-body" style="text-decoration: none; transition: color 0.3s;">GitHub</a>
-          <a href="https://www.linkedin.com/in/shubham-singh-579059216/" class="text-body" style="text-decoration: none; transition: color 0.3s;">LinkedIn</a>
-          <a href="mailto:shubham.sin06@gmail.com" class="text-body" style="text-decoration: none; transition: color 0.3s;">Email</a>
-        </div>
-      </div>
-      <p class="text-body" style="font-size: 0.85rem; border-top: 1px solid var(--border-subtle); padding-top: 1.5rem;">&copy; 2026 Shubham Singh. All rights reserved.</p>
     </div>
   </footer>
 
   <script src="../../script.js"></script>
+  <script src="../../motion.js"></script>
+  <script src="../projects-data.js"></script>
+  <script src="../case-study-engine.js"></script>
 </body>
 </html>

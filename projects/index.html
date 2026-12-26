@@ -1,49 +1,90 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Projects | Shubham Singh</title>
+  <title>Work &amp; Selected Systems | Shubham Singh</title>
+  <meta name="description"
+    content="Selected flagship projects by Shubham Singh — InsureFlow AI, AutoSpend AI, ROOMMART, and SAFAR — alongside verified experiments and hackathon builds." />
+  <script>
+    (function () {
+      try {
+        if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+          document.documentElement.classList.add("wk-js-anim");
+        }
+      } catch (e) {}
+    })();
+  </script>
   <link rel="stylesheet" href="../styles.css" />
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <link rel="stylesheet" href="../design-system.css" />
+  <link rel="stylesheet" href="projects-editorial.css" />
 
-  <!-- Primary Meta Tags -->
-  <meta name="title" content="Shubham Singh | Premium AI Engineer">
-  <meta name="description" content="Computer Science Engineering student at KIIT Bhubaneswar building AI-powered applications.">
-  
-  <!-- Open Graph / Facebook -->
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://shubham1712portfolio.vercel.app/">
-  <meta property="og:title" content="Shubham Singh | Premium AI Engineer">
-  <meta property="og:description" content="Computer Science Engineering student at KIIT Bhubaneswar building AI-powered applications.">
-  <meta property="og:image" content="https://shubham1712portfolio.vercel.app/avatar.jpg">
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://shubham1712portfolio.vercel.app/projects/" />
+  <meta property="og:title" content="Work &amp; Selected Systems | Shubham Singh" />
+  <meta property="og:description"
+    content="Flagship builds: InsureFlow AI, AutoSpend AI, ROOMMART, SAFAR, plus verified experiments." />
+  <meta property="og:image" content="https://shubham1712portfolio.vercel.app/splash-desktop.png" />
 
   <!-- Twitter -->
-  <meta property="twitter:card" content="summary_large_image">
-  <meta property="twitter:url" content="https://shubham1712portfolio.vercel.app/">
-  <meta property="twitter:title" content="Shubham Singh | Premium AI Engineer">
-  <meta property="twitter:description" content="Computer Science Engineering student at KIIT Bhubaneswar building AI-powered applications.">
-  <meta property="twitter:image" content="https://shubham1712portfolio.vercel.app/avatar.jpg">
-
+  <meta property="twitter:card" content="summary_large_image" />
+  <meta property="twitter:title" content="Work &amp; Selected Systems | Shubham Singh" />
+  <meta property="twitter:description"
+    content="Flagship builds: InsureFlow AI, AutoSpend AI, ROOMMART, SAFAR, plus verified experiments." />
+  <meta property="twitter:image" content="https://shubham1712portfolio.vercel.app/splash-desktop.png" />
 </head>
-<body>
 
-  <!-- GLOBAL NAVIGATION -->
-  <nav class="nav-premium">
-    <div class="container">
-      <a href="../index.html" class="nav-logo">S.Singh</a>
-      <div class="nav-links">
-        <a href="../index.html#about">About</a>
-        <a href="../certifications/index.html">Certifications</a>
-        <a href="../projects/index.html">Projects</a>
-        <a href="../journey/index.html">Journey</a>
-        <a href="../blog/index.html">Blog</a>
-        <a href="../index.html#contact">Contact</a>
+<body class="wk-page-body">
+
+  <!-- UNIFIED GLOBAL NAVIGATION: HOME · WORK · JOURNEY · STUDIO · MORE -->
+  <nav class="ds-nav" aria-label="Primary Navigation">
+    <div class="ds-container ds-nav-inner">
+      <a href="../index.html#top" class="ds-nav-brand">S.Singh</a>
+
+      <div class="ds-nav-links">
+        <a href="../index.html#top" class="ds-nav-link">Home</a>
+        <a href="index.html" class="ds-nav-link is-active">Work</a>
+        <a href="../journey/index.html" class="ds-nav-link">Journey</a>
+        <a href="../studio/index.html" class="ds-nav-link is-studio">Studio</a>
+
+        <div class="ds-more-wrap">
+          <button type="button" class="ds-more-btn" id="ds-more-toggle" aria-expanded="false"
+            aria-controls="ds-more-menu">
+            More
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+              aria-hidden="true">
+              <polyline points="6 9 12 15 18 9"></polyline>
+            </svg>
+          </button>
+          <div class="ds-more-menu" id="ds-more-menu" role="menu">
+            <a href="../certifications/index.html" class="ds-more-item" role="menuitem">
+              <span>Certifications</span>
+              <span class="ds-more-tag">Proof</span>
+            </a>
+            <a href="../blog/index.html" class="ds-more-item" role="menuitem">
+              <span>The Build Log</span>
+              <span class="ds-more-tag">Notes</span>
+            </a>
+            <a href="../index.html#about" class="ds-more-item" role="menuitem">
+              <span>About</span>
+              <span class="ds-more-tag">Bio</span>
+            </a>
+            <a href="../index.html#contact" class="ds-more-item" role="menuitem">
+              <span>Contact</span>
+              <span class="ds-more-tag">3 Paths</span>
+            </a>
+          </div>
+        </div>
       </div>
-      <div style="display: flex; align-items: center; gap: 1rem;">
-        <a href="../Shubham_singh_Resume.pdf" target="_blank" class="nav-resume-btn">Resume ↗</a>
-        <button class="menu-toggle" aria-label="Toggle Menu">
-          <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+
+      <div class="ds-nav-actions">
+        <a href="../Shubham_singh_Resume.pdf" target="_blank" rel="noopener" class="ds-nav-resume">Resume ↗</a>
+        <button type="button" class="ds-menu-toggle menu-toggle" aria-label="Toggle Mobile Menu" aria-expanded="false"
+          aria-controls="ds-mobile-drawer">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <line x1="3" y1="12" x2="21" y2="12"></line>
             <line x1="3" y1="6" x2="21" y2="6"></line>
             <line x1="3" y1="18" x2="21" y2="18"></line>
@@ -53,129 +94,306 @@
     </div>
   </nav>
 
-  <!-- MOBILE MENU OVERLAY -->
-  <div class="mobile-menu-overlay">
-      <div class="mobile-nav-links">
-        <a href="../index.html#about">About</a>
-        <a href="../certifications/index.html">Certifications</a>
-        <a href="../projects/index.html">Projects</a>
-        <a href="../journey/index.html">Journey</a>
-        <a href="../blog/index.html">Blog</a>
-        <a href="../index.html#contact">Contact</a>
-        <a href="../Shubham_singh_Resume.pdf" target="_blank" style="color: var(--accent-primary);">Resume ↗</a>
-      </div>
+  <!-- MOBILE NAVIGATION DRAWER -->
+  <div class="ds-mobile-drawer mobile-menu-overlay" id="ds-mobile-drawer">
+    <div class="ds-mobile-list">
+      <a href="../index.html#top"><span>Home</span><span class="ds-mobile-num">01</span></a>
+      <a href="index.html"><span>Work</span><span class="ds-mobile-num">02</span></a>
+      <a href="../journey/index.html"><span>Journey</span><span class="ds-mobile-num">03</span></a>
+      <a href="../studio/index.html" style="color: var(--ds-amber-bright);"><span>ALTIORA Studio</span><span
+          class="ds-mobile-num">04</span></a>
+      <a href="../certifications/index.html"><span>Certifications</span><span class="ds-mobile-num">05</span></a>
+      <a href="../blog/index.html"><span>The Build Log</span><span class="ds-mobile-num">06</span></a>
+      <a href="../index.html#about"><span>About</span><span class="ds-mobile-num">07</span></a>
+      <a href="../index.html#contact"><span>Contact</span><span class="ds-mobile-num">08</span></a>
+    </div>
+    <div style="padding-top: 1.5rem;">
+      <a href="../Shubham_singh_Resume.pdf" target="_blank" rel="noopener" class="ds-btn ds-btn-primary-dark"
+        style="width: 100%;">
+        Open Resume PDF ↗
+      </a>
+    </div>
   </div>
 
-
-  <!-- HERO SECTION -->
-  <section class="section-premium" style="padding-top: calc(var(--nav-height) + 4rem); padding-bottom: 2rem;">
-    <div class="container text-center reveal-up">
-      <h1 class="heading-massive" style="font-size: clamp(2.5rem, 5vw, 4.5rem); margin-bottom: 1rem;">Projects</h1>
-      <p class="text-body" style="font-size: 1.25rem; max-width: 600px; margin: 0 auto;">
-        A collection of products, experiments, and AI systems built to solve practical problems.
-      </p>
-    </div>
-  </section>
-
-  <!-- FEATURED PROJECTS -->
-  <section class="section-premium" style="padding-top: 0;">
-    <div class="container">
-      
-      <!-- AutoSpend AI -->
-      <div class="project-showcase reveal-up">
-        <div class="showcase-content">
-          <div class="pill-group"><span class="pill accent">FinTech SaaS</span></div>
-          <h3 class="heading-section" style="font-size: clamp(2rem, 4vw, 3.5rem); margin-bottom: 1rem; text-transform:none;">AutoSpend AI</h3>
-          <h4 style="font-family: 'Inter', sans-serif; font-size: 1.15rem; color: var(--accent-primary); margin-bottom: 1.5rem; font-weight: 500;">Automating Personal Expense Management</h4>
-          
-          <p class="text-body" style="margin-bottom: 1rem;"><strong>Problem:</strong> Expense tracking is manual, inconsistent, and difficult to maintain.</p>
-          <p class="text-body" style="margin-bottom: 2rem;"><strong>Solution:</strong> An AI-powered platform that extracts transactions from receipts, screenshots, and text inputs. Features smart categorization, analytics dashboards, and expense insights.</p>
-          
-          <div class="pill-group" style="margin-bottom: var(--space-md);">
-            <span class="pill">React</span><span class="pill">FastAPI</span><span class="pill">PostgreSQL</span><span class="pill">AI OCR</span>
-          </div>
-          <div class="btn-group">
-            <a href="autospend-ai/index.html" class="btn btn-primary">View Case Study</a>
-            <a href="https://github.com/Shubham-singh1712/AutoSpend-AI" class="btn btn-secondary">GitHub</a>
-          </div>
-        </div>
-        <div class="showcase-visual">
-          <img src="../screenshots/autospend.png.png" alt="Auto Spend AI Interface" onerror="this.src='https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&q=80&w=1000';" />
-        </div>
-      </div>
-
-      <!-- INSUREFLOW AI -->
-      <div class="project-showcase reverse reveal-up" style="margin-top: var(--space-xl);">
-        <div class="showcase-content">
-          <div class="pill-group"><span class="pill accent">InsurTech SaaS</span></div>
-          <h3 class="heading-section" style="font-size: clamp(2rem, 4vw, 3.5rem); margin-bottom: 1rem; text-transform:none;">INSUREFLOW AI</h3>
-          <h4 style="font-family: 'Inter', sans-serif; font-size: 1.15rem; color: var(--accent-primary); margin-bottom: 1.5rem; font-weight: 500;">AI-Powered Claims Automation</h4>
-          
-          <p class="text-body" style="margin-bottom: 1rem;"><strong>Problem:</strong> Insurance claim processing is slow, document-heavy, and error-prone.</p>
-          <p class="text-body" style="margin-bottom: 2rem;"><strong>Solution:</strong> An intelligent platform that automates claim validation and review workflows using advanced LLMs and context retrieval.</p>
-          
-          <div class="pill-group" style="margin-bottom: var(--space-md);">
-            <span class="pill">Next.js</span><span class="pill">LangChain</span><span class="pill">Vector DB</span><span class="pill">Python</span>
-          </div>
-          <div class="btn-group">
-            <a href="insureflow-ai/index.html" class="btn btn-primary">View Case Study</a>
-            <a href="https://github.com/Shubham-singh1712/InsureFlow-AI" class="btn btn-secondary">GitHub</a>
-          </div>
-        </div>
-        <div class="showcase-visual">
-          <img src="../screenshots/insureflow.png.png" alt="InsureFlow AI Interface" onerror="this.src='https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&q=80&w=1000';" />
-        </div>
-      </div>
-
-    </div>
-  </section>
-
-  <!-- EXPERIMENTS & TOOLS -->
-  <section class="section-premium" style="padding-top: var(--space-lg); border-top: 1px solid var(--border-subtle);">
-    <div class="container reveal-up">
-      <h2 class="heading-section" style="margin-bottom: var(--space-lg); text-align: center;">Experiments & Tools</h2>
-      <div class="bento-grid">
-        
-        <div class="glass-card">
-          <h3 style="font-family: var(--font-display); font-size: 1.5rem; color: white; margin-bottom: 0.5rem;">AI Chatbot System</h3>
-          <p class="text-body" style="margin-bottom: 1.5rem;">Advanced conversational AI assistant capable of maintaining context across sessions and executing external API calls.</p>
-          <div class="pill-group" style="margin-bottom: 1.5rem;">
-            <span class="pill">React</span><span class="pill">OpenAI</span>
-          </div>
-          <a href="ai-chatbot/index.html" class="btn btn-secondary" style="width: 100%; text-align: center;">View Case Study</a>
-        </div>
-
-        <div class="glass-card">
-          <h3 style="font-family: var(--font-display); font-size: 1.5rem; color: white; margin-bottom: 0.5rem;">Portfolio V2</h3>
-          <p class="text-body" style="margin-bottom: 1.5rem;">The current iteration of my portfolio, featuring a bespoke design system, Three.js integrations, and fluid animations.</p>
-          <div class="pill-group" style="margin-bottom: 1.5rem;">
-            <span class="pill">HTML/CSS</span><span class="pill">Three.js</span>
-          </div>
-          <a href="portfolio-v2/index.html" class="btn btn-secondary" style="width: 100%; text-align: center;">View Case Study</a>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- GLOBAL FOOTER -->
-  <footer class="footer-premium" style="border-top: 1px solid var(--border-subtle); padding: 4rem 0; margin-top: 4rem;">
-    <div class="container">
-      <div class="bento-grid-2" style="gap: 2rem; margin-bottom: 2rem;">
+  <!-- 1. COMPACT FIRST-VIEWPORT EDITORIAL MASTHEAD (CINEMATIC CHOREOGRAPHY) -->
+  <header class="wk-masthead">
+    <div class="wk-masthead-ambient" aria-hidden="true"></div>
+    <div class="ds-container">
+      <div class="wk-masthead-grid">
         <div>
-          <h3 style="font-family: var(--font-display); font-size: 1.5rem; font-weight: 600; color: white; margin-bottom: 0.5rem;">Shubham Singh</h3>
-          <p class="text-body" style="font-size: 0.95rem;">Building AI-powered products and intelligent systems.</p>
+          <div class="ds-kicker ds-kicker-dark wk-open-kicker">
+            <span class="jn5-dot" aria-hidden="true"></span>
+            <span>Selected Work &amp; Engineering Archive · <span class="pf-nowrap">2025 – 2026</span></span>
+          </div>
+          <h1 class="wk-title">
+            <span class="wk-line-mask"><span class="wk-line wk-line-1">Products, Experiments</span></span>
+            <span class="wk-line-mask"><span class="wk-line wk-line-2"><span class="pf-nowrap">&amp; <span class="pf-em-gold wk-gold-reveal">Systems.</span></span></span></span>
+          </h1>
+          <p class="wk-lead wk-open-lead">
+            Four flagship builds, each shaped around a distinct workflow and visual identity, followed by verified
+            experiments, hackathon systems, and early concepts. Client studio work lives separately under ALTIORA.
+          </p>
         </div>
-        <div style="display: flex; flex-wrap: wrap; gap: 1rem;">
-          <a href="https://github.com/Shubham-singh1712" class="text-body" style="text-decoration: none; transition: color 0.3s;">GitHub</a>
-          <a href="https://www.linkedin.com/in/shubham-singh-579059216/" class="text-body" style="text-decoration: none; transition: color 0.3s;">LinkedIn</a>
-          <a href="mailto:shubham.sin06@gmail.com" class="text-body" style="text-decoration: none; transition: color 0.3s;">Email</a>
+
+        <aside class="wk-index-summary wk-open-stats" aria-label="Work archive summary">
+          <div class="wk-summary-cell" style="--wk-cell-delay: 880ms;">
+            <span class="wk-summary-num" data-count-target="4" data-count-pad="2">04</span>
+            <span class="wk-summary-lbl">Flagship Builds</span>
+          </div>
+          <div class="wk-summary-cell" style="--wk-cell-delay: 955ms;">
+            <span class="wk-summary-num" id="wk-secondary-count" data-count-target="6" data-count-pad="2">06</span>
+            <span class="wk-summary-lbl">Experiments &amp; Concepts</span>
+          </div>
+          <div class="wk-summary-cell is-highlight" style="--wk-cell-delay: 1030ms;">
+            <span class="wk-summary-num">1st</span>
+            <span class="wk-summary-lbl">Skill Hunt Winner</span>
+          </div>
+          <div class="wk-summary-cell" style="--wk-cell-delay: 1105ms;">
+            <span class="wk-summary-num">Studio</span>
+            <span class="wk-summary-lbl">ALTIORA Separate</span>
+          </div>
+        </aside>
+      </div>
+
+      <div class="wk-anchor-bar">
+        <div class="wk-anchor-links">
+          <a href="#flagships" class="wk-anchor-pill" style="--wk-pill-delay: 1040ms;">01 · Flagship Projects (04)</a>
+          <a href="#experiments" class="wk-anchor-pill" style="--wk-pill-delay: 1140ms;">02 · Experiments &amp; Additional Builds</a>
+          <a href="../studio/index.html" class="wk-anchor-pill" style="--wk-pill-delay: 1240ms;">03 · ALTIORA &amp; Client Work ↗</a>
+        </div>
+        <span class="wk-status-note wk-open-status">
+          Statuses reflect verified working state vs. planned scope
+        </span>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- 2. FLAGSHIP ASYMMETRIC SHOWCASE (INSUREFLOW AI · AUTOSPEND AI · ROOMMART · SAFAR) -->
+    <section class="wk-flagships-band" id="flagships" aria-label="Flagship projects">
+      <div class="ds-container">
+        <div class="wk-flagships-head" style="margin-bottom: clamp(1.75rem, 3vw, 2.35rem);">
+          <h2 class="ds-section-title">Four Core <span class="pf-em-gold">Systems.</span></h2>
+          <p class="wk-section-sub">
+            InsureFlow AI, AutoSpend AI, ROOMMART, and SAFAR — each presented with real product captures and explicit implementation notes.
+          </p>
+        </div>
+
+        <div class="wk-flagships-grid" id="wk-flagships-grid">
+          <!-- Populated cleanly from projects-data.js -->
         </div>
       </div>
-      <p class="text-body" style="font-size: 0.85rem; border-top: 1px solid var(--border-subtle); padding-top: 1.5rem;">&copy; 2026 Shubham Singh. All rights reserved.</p>
+    </section>
+
+    <!-- 3. SECONDARY ARCHIVE — EXPERIMENTS & ADDITIONAL BUILDS -->
+    <section class="wk-secondary-band" id="experiments" aria-label="Experiments and additional builds">
+      <div class="ds-container">
+        <div class="pf-reveal" style="margin-bottom: 1.5rem;">
+          <h2 class="ds-section-title">Experiments &amp; <span class="pf-em-gold">Additional Builds.</span></h2>
+          <p class="wk-section-sub" style="color: var(--ds-light-secondary);">
+            Hackathon architectures, completed workspace tools, and early concepts, labeled accurately by stage rather than grouped with flagships.
+          </p>
+        </div>
+
+        <div class="wk-filter-toolbar">
+          <div class="wk-filter-pills" id="wk-status-pills" role="tablist"
+            aria-label="Filter secondary builds by status"></div>
+
+          <div class="wk-search-wrap">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              aria-hidden="true">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+            <input type="search" id="wk-search-input" placeholder="Filter builds or stack..."
+              aria-label="Filter secondary builds" />
+          </div>
+        </div>
+
+        <div class="wk-secondary-grid" id="wk-secondary-grid">
+          <!-- Populated dynamically from projects-data.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. ALTIORA STUDIO HANDOFF (NO DORA / ALTIORA PROJECT CARDS IN WORK) -->
+    <section class="wk-studio-handoff" aria-label="ALTIORA Studio destination">
+      <div class="ds-container wk-handoff-box">
+        <div>
+          <div class="ds-kicker ds-kicker-dark" style="margin-bottom: 0.35rem;">Client Work &amp; Studio Ventures</div>
+          <h2
+            style="font-family: var(--ds-font-display); font-size: clamp(1.5rem, 2.8vw, 2.25rem); font-weight: 700; color: var(--ds-light); margin-bottom: 0.4rem;">
+            Looking for commercial client deliveries like <span class="pf-em-gold">DORA Global Research?</span>
+          </h2>
+          <p style="font-size: 0.94rem; color: var(--ds-light-muted); max-width: 62ch;">
+            Client work and commercial web, hospitality, and brand capabilities live inside the dedicated ALTIORA Studio
+            destination.
+          </p>
+        </div>
+        <a href="../studio/index.html" class="ds-btn ds-btn-primary-dark">Visit ALTIORA Studio →</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- 5. QUICK DOSSIER MODAL (WITH WORKING VS PLANNED SEPARATION) -->
+  <div class="wk-modal-backdrop" id="wk-modal-backdrop" role="dialog" aria-modal="true"
+    aria-labelledby="wk-modal-title">
+    <div class="wk-modal-sheet">
+      <div class="wk-modal-bar">
+        <span id="wk-modal-title"
+          style="font-family: var(--ds-font-mono); font-size: 0.74rem; letter-spacing: 0.08em; color: var(--ds-amber-bright);">
+          PROJECT DOSSIER
+        </span>
+        <button type="button" class="ds-btn ds-btn-ghost-dark" id="wk-modal-close"
+          style="padding: 0.4rem 0.85rem; font-size: 0.74rem;">
+          ← Return to Work (ESC)
+        </button>
+      </div>
+      <div class="wk-modal-body" id="wk-modal-body"></div>
+    </div>
+  </div>
+
+  <!-- UNIFIED EDITORIAL FOOTER -->
+  <footer class="ds-footer">
+    <div class="ds-container">
+      <div class="ds-footer-grid">
+        <div class="ds-footer-col">
+          <div class="ds-nav-brand" style="margin-bottom: 0.6rem;">Shubham Singh</div>
+          <p style="font-size: 0.88rem; color: var(--ds-light-muted); max-width: 34ch; line-height: 1.55;">
+            CS undergraduate at KIIT Bhubaneswar building full-stack products, AI workflows, and digital experiences at
+            ALTIORA.
+          </p>
+        </div>
+
+        <div class="ds-footer-col">
+          <h4>Destinations</h4>
+          <ul>
+            <li><a href="../index.html#top">Home</a></li>
+            <li><a href="index.html">Work Archive</a></li>
+            <li><a href="../journey/index.html">Journey</a></li>
+            <li><a href="../studio/index.html">ALTIORA Studio</a></li>
+          </ul>
+        </div>
+
+        <div class="ds-footer-col">
+          <h4>Journal &amp; Proof</h4>
+          <ul>
+            <li><a href="../certifications/index.html">Certifications</a></li>
+            <li><a href="../blog/index.html">The Build Log</a></li>
+            <li><a href="../Shubham_singh_Resume.pdf" target="_blank" rel="noopener">Resume PDF ↗</a></li>
+          </ul>
+        </div>
+
+        <div class="ds-footer-col">
+          <h4>Connect</h4>
+          <ul>
+            <li><a href="mailto:shubham1712.sin@gmail.com">shubham1712.sin@gmail.com</a></li>
+            <li><a href="https://github.com/Shubham-singh1712" target="_blank" rel="noopener">GitHub ↗</a></li>
+            <li><a href="https://www.linkedin.com/in/shubham-singh-579059216/" target="_blank" rel="noopener">LinkedIn
+                ↗</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="ds-footer-bottom">
+        <span>EST. 2026 • STILL BUILDING • STILL LEARNING</span>
+        <span>&copy; 2026 Shubham Singh. All rights reserved.</span>
+      </div>
     </div>
   </footer>
 
   <script src="../script.js"></script>
+  <script src="../motion.js"></script>
+  <script src="projects-data.js"></script>
+  <script src="projects-archive.js"></script>
+  <script>
+    (function () {
+      const masthead = document.querySelector(".wk-masthead");
+      const flagshipsBand = document.getElementById("flagships");
+      const rootHtml = document.documentElement;
+      if (!masthead) return;
+
+      const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      let archiveUnlocked = false;
+      let archiveTimer = null;
+
+      const runStatisticCountUp = () => {
+        const els = document.querySelectorAll(".wk-summary-num[data-count-target]");
+        els.forEach((el) => {
+          const target = Number(el.getAttribute("data-count-target"));
+          const pad = Number(el.getAttribute("data-count-pad") || "0");
+          if (!Number.isFinite(target) || target <= 0) return;
+
+          const startAt = performance.now();
+          const duration = 480;
+          const format = (val) => String(val).padStart(pad, "0");
+
+          el.textContent = format(0);
+          const tick = (now) => {
+            const p = Math.min((now - startAt) / duration, 1);
+            const eased = 1 - Math.pow(1 - p, 3);
+            el.textContent = format(Math.round(target * eased));
+            if (p < 1) window.requestAnimationFrame(tick);
+            else el.textContent = format(target);
+          };
+          window.requestAnimationFrame(tick);
+        });
+      };
+
+      const unlockArchive = () => {
+        if (archiveUnlocked) return;
+        archiveUnlocked = true;
+        if (archiveTimer) {
+          window.clearTimeout(archiveTimer);
+          archiveTimer = null;
+        }
+        if (flagshipsBand) flagshipsBand.classList.add("is-archive-open");
+      };
+
+      const finishAllEarly = () => {
+        masthead.classList.add("is-opening");
+        unlockArchive();
+      };
+
+      if (reduceMotion) {
+        finishAllEarly();
+      } else {
+        // Trigger Stage 1 -> Stage 6 masthead choreography cleanly after first paint
+        window.requestAnimationFrame(() => {
+          window.requestAnimationFrame(() => {
+            masthead.classList.add("is-opening");
+            window.setTimeout(runStatisticCountUp, 880);
+          });
+        });
+
+        // Reveal Stage 7 (Four Core Systems & initial flagship cards) naturally after masthead completes
+        archiveTimer = window.setTimeout(unlockArchive, 1360);
+
+        // Hard failsafe & non-blocking early interaction release
+        window.setTimeout(finishAllEarly, 2100);
+        window.addEventListener("wheel", finishAllEarly, { once: true, passive: true });
+        window.addEventListener("touchstart", finishAllEarly, { once: true, passive: true });
+      }
+
+      document.querySelectorAll('.wk-anchor-pill[href^="#"]').forEach((link) => {
+        link.addEventListener("click", (e) => {
+          finishAllEarly();
+          const target = document.querySelector(link.getAttribute("href"));
+          if (!target) return;
+          e.preventDefault();
+          target.scrollIntoView({
+            behavior: reduceMotion ? "auto" : "smooth",
+            block: "start"
+          });
+        });
+      });
+
+      // Avoid stale hidden state only when restored from browser Back/Forward cache
+      window.addEventListener("pageshow", (e) => {
+        if (e.persisted && rootHtml.classList.contains("wk-js-anim")) finishAllEarly();
+      });
+    })();
+  </script>
 </body>
+
 </html>
